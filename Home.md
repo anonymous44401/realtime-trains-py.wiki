@@ -1,4 +1,4 @@
-# Official Wiki for **realtime-trains-py**
+# Wiki for **realtime-trains-py**
 
 Welcome to the official wiki for **realtime-trains-py**, a Python package for accessing and working with the RealTime Trains API! Whether you're a developer, data analyst, or train enthusiast, this wiki has everything you need to get started and make the most of the package.
 
