@@ -46,7 +46,7 @@ When you initialise RealtimeTrainsPy(), you can provide between zero (0) and thr
 
 Finally, to start using the package locally, it is recommended that you create a separate folder called `tests` for your code. You should start any new file you create with:
 ```
-from src.main.main import RealtimeTrainsPy
+from [tbc] import [tbc]
 
 your_var = RealtimeTrainsPy()
 ```
