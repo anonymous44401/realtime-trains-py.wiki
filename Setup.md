@@ -12,17 +12,25 @@ Depending on how you want to run the package, there are a few things that you ne
 ---
 ## Setting up the package locally
 
-If you're running the package locally, the first step is to create a new file in the `authentication` folder called `.env`. This will allow the package to reference your username and password without you having it on display in your code. [Don't have a username or password?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
+Running the realtime-trains-py package locally will require you to implement a few things before you can start. 
 
-Set up your file like this:
+To start, you need to initialise the package in your file. To do this, you'll need to make a new python file: `your_file.py`. In this file, you'll need to import `realtime_trains_py` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below.
 
 ```
-api_username = "your_username"
+from [tbc] import [tbc]
 
-api_password = "your_password"
+your_var = RealtimeTrainsPy()
 ```
 
-Ensure you change the respective fields above to contain your username and password, or the package won't work and you'll receive an error.
+When you initialise RealtimeTrainsPy(), you can provide between zero (0) and three (3) arguments. These are:
+
+- Your [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#complexity)
+
+- Your username
+
+- Your password
+
+[Don't have a username or password?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
 > [!CAUTION]
 > Keep your username and password private.
