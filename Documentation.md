@@ -15,7 +15,7 @@ The `get_service()` method takes one (1) or two (2) positional arguments. These 
 - `service_uid` (a string) - like G54072
 - `date` (a string) - like 2024/11/16 (Support for specific times will be added soon)
 
-The `date` argument is optional. I will be defaulted to the current date (UTC) if left blank.
+The `date` argument is optional. It will be defaulted to the current date (UTC) if left blank.
 
 The `get_service()` method returns a list of departures. The amount of data returned will depend on the complexity you specified upon initialising the package. The complexity defaults to “s” (simple) if not specified.
 
