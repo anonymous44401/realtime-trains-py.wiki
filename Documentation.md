@@ -20,6 +20,12 @@ get_departures(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", rows = 
 
 This request will return up to 20 rows of departures for London King's Cross (KNGX) on 16/11/2024, provided they call at Stevenage (STEVNGE).
 
+> [!WARNING]
+> In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
+>
+> However, providing these may not return the desired data as the package may not know how to determine between CRS and TIPLOC codes.
+> 
+> A list of TIPLOC and CRS codes can be found [here]().
 
 ### get_arrivals()
 
