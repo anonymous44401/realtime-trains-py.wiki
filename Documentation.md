@@ -11,7 +11,7 @@ The `get_departures()` method takes between 1 and 4 positional arguments. These 
 
 The `filter`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date will be defaulted to the current date (UTC) and the rows will default to the number of rows returned by the API. 
 
-The `get_departures()` method returns a list of departures. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity you specified upon initialising the package. 
+The `get_departures()` method returns a list of departures. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
 ```
