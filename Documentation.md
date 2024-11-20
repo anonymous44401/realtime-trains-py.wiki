@@ -2,7 +2,24 @@
 
 ### get_departures()
 
-Details...
+The `get_departures()` method takes between 1 and 4 positional arguments. These are:
+
+- `tiploc` (Timing location point) (a string) - like "KNGX"
+- `filter` (a string) - like "STEVNGE"
+- `date` (a string) - like 2024/11/16 (Support for specific times will be added soon)
+- `rows` (an integer) - like 15
+
+The `filter`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date will be defaulted to the current date (UTC) and the rows will default to the number of rows returned by the API. 
+
+The `get_departures()` method returns a list of departures. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity you specified upon initialising the package. 
+
+Here is one request you could provide:
+```
+get_departures(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", rows = 20)
+```
+
+This request will return up to 20 rows of departures for London King's Cross (KNGX) on 16/11/2024, provided they call at Stevenage (STEVNGE).
+
 
 ### get_arrivals()
 
@@ -10,14 +27,22 @@ Details...
 
 ### get_service()
 
-The `get_service()` method takes one (1) or two (2) positional arguments. These are:
+The `get_service()` method takes 1 or 2 positional arguments. These are:
 
 - `service_uid` (a string) - like G54072
 - `date` (a string) - like 2024/11/16 (Support for specific times will be added soon)
 
 The `date` argument is optional. It will be defaulted to the current date (UTC) if left blank.
 
-The `get_service()` method returns a list of departures. The amount of data returned will depend on the complexity you specified upon initialising the package. The complexity defaults to “s” (simple) if not specified.
+The `get_service()` method returns the informtion for the specified. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+
+Here is one request you could provide:
+```
+get_service(service_uid = "G54072", date = "2024/11/16")
+```
+
+This request will return the service information for G54072 on 16/11/2024.
+
 
 ## Errors:
 
