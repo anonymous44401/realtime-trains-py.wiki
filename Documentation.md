@@ -7,7 +7,7 @@ The `get_departures()` method takes between 1 and 4 positional arguments. These 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
 - `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
-- `time` (an integer) - like 1250 (12:50)
+- `time` (a string) - like "1250" (12:50)
 - `rows` (an integer) - like 15
 
 The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
@@ -18,10 +18,10 @@ The `get_departures()` method returns the departures for the station you specifi
 
 Here is one request you could provide:
 ```
-get_departures(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", rows = 20)
+get_departures(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
 ```
 
-This request will return up to 20 rows of departures for London King's Cross (KNGX) on 16/11/2024, provided they call at Stevenage (STEVNGE).
+This request will return up to 20 rows of departures for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call at Stevenage (STEVNGE).
 
 > [!TIP]
 > In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
@@ -36,7 +36,7 @@ Similar to `get_departures()`, the `get_arrivals()` method takes between 1 and 4
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
 - `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
-- `time` (an integer) - like 1250 (12:50)
+- `time` (a string) - like "1250" (12:50)
 - `rows` (an integer) - like 15
 
 The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
@@ -48,10 +48,10 @@ The `get_arrivals()` method returns the arrivals for the station you specified. 
 
 Here is one request you could provide:
 ```
-get_arrivals(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", rows = 20)
+get_arrivals(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
 ```
 
-This request will return up to 20 rows of arrivals for London King's Cross (KNGX) on 16/11/2024, provided they call at Stevenage (STEVNGE).
+This request will return up to 20 rows of arrivals for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call at Stevenage (STEVNGE).
 
 > [!TIP]
 > In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
