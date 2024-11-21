@@ -65,4 +65,4 @@ Running these commands will create two new `.json` files called `PBRO_on_2024.11
 
 As with `get_service()`, you aren't required to specify a date or time. Check out the more detailed documentation for `get_arrivals()`, `get_departures()` and `get_service()` [here](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation).
 
-Running any command with complex mode will create a new `.json` file
+Running any command with complex mode will create a new, formatted `.json` file with the response from the API. 
