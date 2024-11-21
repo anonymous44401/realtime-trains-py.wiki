@@ -6,10 +6,13 @@ The `get_departures()` method takes between 1 and 4 positional arguments. These 
 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
-- `date` (a string) - like 2024/11/16 (Support for specific times will be added soon)
+- `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
+- `time` (an integer) - like 1250 (12:50)
 - `rows` (an integer) - like 15
 
-The `filter`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date will be defaulted to the current date (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
+The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
+
+The time you pass into the function should be an integer of the 24-hour time you need. For example, if departures at 16:55 are needed, the time will be 1655.
 
 The `get_departures()` method returns the departures for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package.
 
@@ -32,10 +35,14 @@ Similar to `get_departures()`, the `get_arrivals()` method takes between 1 and 4
 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
-- `date` (a string) - like 2024/11/16 (Support for specific times will be added soon)
+- `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
+- `time` (an integer) - like 1250 (12:50)
 - `rows` (an integer) - like 15
 
-The `filter`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date will be defaulted to the current date (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
+The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
+
+The time you pass into the function should be an integer of the 24-hour time you need. For example, if departures at 16:55 are needed, the time will be 1655.
+
 
 The `get_arrivals()` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
@@ -57,8 +64,8 @@ This request will return up to 20 rows of arrivals for London King's Cross (KNGX
 
 The `get_service()` method takes 1 or 2 positional arguments. These are:
 
-- `service_uid` (a string) - like G54072
-- `date` (a string) - like 2024/11/16 (Support for specific times will be added soon)
+- `service_uid` (a string) - like "G54072"
+- `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
 
 The `date` argument is optional. It will be defaulted to the current date (UTC) if left blank.
 
