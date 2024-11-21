@@ -57,12 +57,16 @@ To use advanced mode use `complexity = "a"` in your initialising code.
 - Best suited for advanced users familiar with .json files and looking for complete control over the data.
 - Use `complexity = "c"`.
 
+[Read the documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Complex-Mode).
+
 
 Complex Mode offers complete and unrestricted access to all data available through the API, making it the ultimate choice for users who need full control over the information they retrieve. Unlike the other modes, Complex Mode imposes no restrictions on the type or range of data you can access, giving you the freedom to explore every aspect of the API's capabilities.  
 
 One key difference in Complex Mode is that the data is provided in its raw form as a new `.json` file. This means no additional formatting or processing is applied to make the data human-readable. While this offers maximum flexibility and detail, it requires users to be familiar with `.json` files and how to handle or process them effectively.  
 
 This mode is highly recommended for advanced users such as developers, data analysts, or railway enthusiasts with experience working with raw data structures. It’s the perfect option for building custom tools, integrating with advanced systems, or performing in-depth analysis where formatted data might be too restrictive.  
+
+Complex mode is not fully validated by the package and returns very vague and sometimes confusing errors. Ensure you read the separate documentation for [complex mode](https://github.com/anonymous44401/realtime-trains-py/wiki/Complex-Mode) before you start using it.
 
 For those who appreciate the full complexity of the railway data ecosystem and are comfortable navigating JSON files, Complex Mode delivers the ultimate "nerdy train stuff" experience. Just be prepared to handle the raw data and craft your own workflows to extract the insights you need!  
 
