@@ -6,7 +6,7 @@ The `get_departures()` method takes between 1 and 4 positional arguments. These 
 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
-- `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
+- `date` (a string) - like "2024/11/16"
 - `time` (a string) - like "1250" (12:50)
 - `rows` (an integer) - like 15
 
@@ -35,7 +35,7 @@ Similar to `get_departures()`, the `get_arrivals()` method takes between 1 and 4
 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
-- `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
+- `date` (a string) - like "2024/11/16"
 - `time` (a string) - like "1250" (12:50)
 - `rows` (an integer) - like 15
 
