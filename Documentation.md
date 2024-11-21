@@ -9,9 +9,9 @@ The `get_departures()` method takes between 1 and 4 positional arguments. These 
 - `date` (a string) - like 2024/11/16 (Support for specific times will be added soon)
 - `rows` (an integer) - like 15
 
-The `filter`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date will be defaulted to the current date (UTC) and the rows will default to the number of rows returned by the API. 
+The `filter`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date will be defaulted to the current date (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
 
-The `get_departures()` method returns a list of departures. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+The `get_departures()` method returns the departures for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package.
 
 Here is one request you could provide:
 ```
@@ -20,16 +20,38 @@ get_departures(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", rows = 
 
 This request will return up to 20 rows of departures for London King's Cross (KNGX) on 16/11/2024, provided they call at Stevenage (STEVNGE).
 
-> [!WARNING]
+> [!TIP]
 > In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
->
-> However, providing these may not return the desired data as the package may not know how to determine between CRS and TIPLOC codes.
+> However, it is recommended that you use the TIPLOC instead of the CRS
 > 
-> A list of TIPLOC and CRS codes can be found [here]().
+> A list of TIPLOC and CRS codes can be found [here](http://www.railwaycodes.org.uk/crs/crs0.shtm). This site is **not** managed by realtime-trains-py.
 
 ### get_arrivals()
 
-Details...
+Similar to `get_departures()`, the `get_arrivals()` method takes between 1 and 4 positional arguments. These are:
+
+- `tiploc` (Timing location point) (a string) - like "KNGX"
+- `filter` (a string) - like "STEVNGE"
+- `date` (a string) - like 2024/11/16 (Support for specific times will be added soon)
+- `rows` (an integer) - like 15
+
+The `filter`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date will be defaulted to the current date (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
+
+The `get_arrivals()` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+
+Here is one request you could provide:
+```
+get_arrivals(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", rows = 20)
+```
+
+This request will return up to 20 rows of arrivals for London King's Cross (KNGX) on 16/11/2024, provided they call at Stevenage (STEVNGE).
+
+> [!TIP]
+> In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
+> However, it is recommended that you use the TIPLOC instead of the CRS
+> 
+> A list of TIPLOC and CRS codes can be found [here](http://www.railwaycodes.org.uk/crs/crs0.shtm). This site is **not** managed by realtime-trains-py.
+
 
 ### get_service()
 
