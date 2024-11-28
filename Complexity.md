@@ -4,6 +4,8 @@ The realtime-trains-py package uses a simple single-character system to specify 
 
 Please read through this documentation to understand the differences between the levels and select the one that best fits your requirements.
 
+> [!TIP]
+> Complexity selections aren't case-sensitive. 
 
 ## Simple Mode  
 
@@ -26,6 +28,11 @@ We recommend Simple Mode for users who are looking for a clean and straightforwa
 Simple Mode is ideal for beginners, casual users, or anyone who values simplicity and ease of use over technical depth. 
 
 To use simple mode, you can use `complexity = "s"` in your initialising code. However you don't have to do this as complexity defaults to simple if left blank. 
+
+> [!TIP]
+> Simple mode also comes with the addition of "prettier" and "normal" formatting options. You can use `complexity = "s.p"` or `complexity = "s.n"` respectively. The default mode when using `complexity = "s"` is prettier. 
+>
+> This feature only changes your formatting settings and makes things easier for you to read.
 
 
 ## Advanced Mode  
