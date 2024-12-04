@@ -3,12 +3,12 @@
 Depending on how you want to run the package, there are a few things that you need to do before you can start using the package. To get help that's specific to your needs, click one of the links below to get directed to the right place.
 
 [I've forked, cloned or downloaded this repository onto my device](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-locally)
-> Forking, cloning or downloading this repository onto your device allows you to edit the code to suit your own personal needs. This also allows you to contribute to the repository by submitting a pull request. 
-> This setup option is recommended for users that have a good understanding of python. 
+> Forking, cloning or downloading this repository onto your device allows you to edit the code to suit your own needs. This also allows you to contribute to the repository by submitting a pull request. 
+> This setup option is recommended for users who have a good understanding of Python. 
 
 [I've installed the package using pip](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-using-pip)
 > Installing this package using pip is the recommended option, as pip will have the most up-to-date code and be 100% what you see on this repository. 
-> This setup option is recommended for users that do not have a good understand of python.
+> This setup option is recommended for users who do not have a good understanding of Python.
 ---
 ## Setting up the package locally
 
@@ -16,7 +16,7 @@ Running the realtime-trains-py package locally will require you to implement a f
 
 To start, you need to initialise the package in your file. To do this, you'll need to make a new python file: `your_file.py`. In this file, you'll need to import `realtime_trains_py` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below.
 
-```
+```py
 from realtime_trains_py import RealtimeTrainsPy
 
 your_var = RealtimeTrainsPy()
@@ -39,13 +39,13 @@ When you initialise RealtimeTrainsPy(), you can provide between zero (0) and thr
 > If you would like to contribute to this project by submitting a pull request, please ensure that your local copy of the repository is thoroughly reviewed and free of any sensitive or personal information. This includes, but is not limited to, usernames, passwords, API keys, or any other credentials that might compromise your security or the integrity of the repository.  
 > 
 > Keep in mind that all pull requests are public and can be viewed by anyone on the internet once submitted. To protect your privacy and maintain the security of your systems, double-check your code and configuration files before making any changes public.  
-> Not all submitted pull requests will be merged onto the main branch
+> Not all submitted pull requests will be merged into the main branch
 > 
 > By following these guidelines, you help keep the project secure and maintain a professional standard for collaboration within the community. If you are unsure about the process or need assistance, feel free to check the [GitHub documentation on pull requests](https://docs.github.com/pull-requests) or reach out to the repository maintainers for guidance.
 ---
 
 Finally, to start using the package locally, it is recommended that you create a separate folder called `tests` for your code. You should start any new file you create with:
-```
+```py
 from realtime_trains_py import RealtimeTrainsPy
 
 your_var = RealtimeTrainsPy()
@@ -63,7 +63,7 @@ Running the realtime-trains-py package using pip will require you to implement a
 
 To start, you need to initialise the package in your file. To do this, you'll need to make a new python file: `your_file.py`. In this file, you'll need to import `realtime_trains_py` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below.
 
-```
+```py
 from realtime_trains_py import RealtimeTrainsPy
 
 your_var = RealtimeTrainsPy()
@@ -80,7 +80,7 @@ When you initialise RealtimeTrainsPy(), you can provide between zero (0) and thr
 [Don't have a username or password?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
 > [!IMPORTANT]
-> Make sure you provide both your username and password together, or you won't be able to access the API.
+> Make sure you provide both your username and password together or you won't be able to access the API.
 
 > [!CAUTION]
 > Keep your username and password private.
@@ -96,7 +96,7 @@ That's all you need to know to set up the package using pip. Any other queries y
 
 To get a username and password, head over to the [api portal](https://api.rtt.io/) and select register. Follow the appropriate steps on the site.
 Once logged in, you'll be directed to the API home page. This page shows you your API auth credentials - these are the details you'll use to access the API.
-Your username is prefixed with `rttapi_` and your password will be a 40 character hex string. Copy these details and paste them into your code.
+Your username is prefixed with `rttapi_` and your password will be a 40-character hex string. Copy these details and paste them into your code.
 
 > [!CAUTION]
 > Keep your username and password private.
