@@ -12,7 +12,7 @@ The `get_departures_board()` method takes between 1 and 5 arguments. These are:
 
 The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
 
-The time you pass into the function should be an integer of the 24-hour time you need. For example, if arrivals at 16:55 are what you're looking for, the time will be 1655.
+The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
 The `get_departures_board()` method returns the departures for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package.
@@ -44,7 +44,7 @@ Similar to `get_departures_board()`, the `get_arrivals_board()` method takes bet
 
 The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
 
-The time you pass into the function should be an integer of the 24-hour time you need. For example, if arrivals at 16:55 are what you're looking for, the time will be 1655.
+The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
 The `get_arrivals_board()` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
@@ -54,7 +54,7 @@ Here is one request you could provide:
 get_arrivals_board(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
 ```
 
-This request will return up to 20 rows of arrivals for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they called at Stevenage (STEVNGE).
+This request will return up to 20 rows of arrivals for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call at Stevenage (STEVNGE).
 
 > [!TIP]
 > In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
@@ -66,7 +66,10 @@ This request will return up to 20 rows of arrivals for London King's Cross (KNGX
 
 ### Get Station Board
 
-The `get_station_board()` method is a combination of `get_departures_board()` and `get_arrivals_board()`, so similarly takes between 1 and 5 arguments.
+> [!CAUTION]
+> This method is not a fully working product, so may not return the desired data. This method is only available through accessing other branches on this repository. 
+
+The `get_station_board()` method is a combination of `get_departures_board()` and `get_arrivals_board()`, so it similarly takes between 1 and 5 arguments.
 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
@@ -76,7 +79,7 @@ The `get_station_board()` method is a combination of `get_departures_board()` an
 
 The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
 
-The time you pass into the function should be an integer of the 24-hour time you need. For example, if arrivals at 16:55 are what you're looking for, the time will be 1655.
+The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
 The `get_station_board()` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
@@ -105,7 +108,7 @@ The `get_service()` method takes 1 or 2 arguments. These are:
 
 The `date` argument is optional. It will be defaulted to the current date (UTC) if left blank.
 
-The `get_service()` method returns the informtion for the specified. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+The `get_service()` method returns the information for the specified. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
 ```
@@ -125,7 +128,7 @@ This request will return the service information for G54072 on 16/11/2024.
 > Status code: 404
 > ```
 >
-> This error means that the Service UID you entered doesn't match any service on the server. The Service UID should be a 6-character string. It should start with one (1) letter (not case-sensitive) followed by five (5) integers.. For example G54072 - which is the Service UID for 9J35. The package will return the error shown above if you provide the headcode (9J35 in this case). Due to API limitations, Service UIDs must be provided instead.
+> This error means that the Service UID you entered doesn't match any service on the server. The Service UID should be a 6-character string. It should start with one (1) letter (not case-sensitive) followed by five (5) integers. For example G54072 - which is the Service UID for 9J35. The package will return the error shown above if you provide the headcode (9J35 in this case). Due to API limitations, Service UIDs must be provided instead.
 
 ### Access Blocked
 
@@ -145,7 +148,7 @@ This request will return the service information for G54072 on 16/11/2024.
 > ```
 >
 > This error means that a date you provided was not accepted by the system. Your date should be provided in the form dd/mm/yyyy, and not be more than eight (8) days before the current date or more than 80 days after the current date.
-> For example, on the 9th January 2025 (09/01/2025), the earliest date that can be requested is the 2nd January 2025 (02/01/2025) and the latest date is the 30th March 2025 (30/03/2025)
+> For example, on the 9th of January 2025 (09/01/2025), the earliest date that can be requested is the 2nd of January 2025 (02/01/2025) and the latest date is the 30th of March 2025 (30/03/2025)
 
 > [!TIP]
 > Turn on complex mode to bypass this error. Complex mode allows you to access more data.
