@@ -17,7 +17,7 @@ Running the realtime-trains-py package locally will require you to implement a f
 To start, you need to initialise the package in your file. To do this, you'll need to make a new python file: `your_file.py`. In this file, you'll need to import `realtime_trains_py` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below.
 
 ```
-from [tbc] import [tbc]
+from realtime_trains_py import RealtimeTrainsPy
 
 your_var = RealtimeTrainsPy()
 ```
@@ -46,7 +46,7 @@ When you initialise RealtimeTrainsPy(), you can provide between zero (0) and thr
 
 Finally, to start using the package locally, it is recommended that you create a separate folder called `tests` for your code. You should start any new file you create with:
 ```
-from [tbc] import [tbc]
+from realtime_trains_py import RealtimeTrainsPy
 
 your_var = RealtimeTrainsPy()
 ```
@@ -64,7 +64,7 @@ Running the realtime-trains-py package using pip will require you to implement a
 To start, you need to initialise the package in your file. To do this, you'll need to make a new python file: `your_file.py`. In this file, you'll need to import `realtime_trains_py` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below.
 
 ```
-from [tbc] import [tbc]
+from realtime_trains_py import RealtimeTrainsPy
 
 your_var = RealtimeTrainsPy()
 ```
