@@ -55,4 +55,11 @@ Below the line you just wrote, type the following - make sure you change the cre
 rtt = RealtimeTrainsPy(username = "[your_username]", password = "[your_password]", complexity = "[select_type]")
 ```
 
+The whole file should look like this:
+```python
+from realtime_trains_py import RealtimeTrainsPy
+
+rtt = RealtimeTrainsPy(username = "[your_username]", password = "[your_password]", complexity = "[select_type]")
+```
+
 And that's how to set up the realtime-trains-py package in a file. Now you're ready to start crunching the data!
