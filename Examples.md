@@ -9,9 +9,9 @@ Firstly, you need to make sure the package is installed on your machine. Make su
 pip install --upgrade realtime-trains-py
 ```
 
-You may need to install some of the external required packages for the package to work. These include:
-- tabulate
-- requests
+You will need to install some external required packages for the package to work. These include:
+- tabulate (required)
+- requests (required)
 
 To install these, run:
 ```
