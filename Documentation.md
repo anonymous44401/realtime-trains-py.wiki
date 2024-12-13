@@ -1,6 +1,6 @@
 # Documentation
 
-### Get Departures Board
+## Get Departures Board
 
 The `get_departures_board()` method takes between 1 and 5 arguments. These are:
 
@@ -30,9 +30,49 @@ This request will return up to 20 rows of departures for London King's Cross (KN
 > 
 > A list of TIPLOC and CRS codes can be found [here](http://www.railwaycodes.org.uk/crs/crs0.shtm). This site is **not** managed by realtime-trains-py.
 
+### Data Extraction
+
+To get departure data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
+
+Each request you make will return a list of objects, each with the following attributes:
+- x.gbtt_departure -- (The departure time of the service according to the timetable)
+- x.terminus -- (The terminus of the service)
+- x.platform -- (The platform the service will depart from)
+- x.realtime_departure -- (The expected departure of the service)
+- x.service_uid -- (The Unique ID of the service)
+
+For example, to get the terminus of each service the following code can be implemented:
+```python
+departures = get_departures_board(tiploc = "KNGX", filter = "STEVNGE")
+
+for service in departures:
+    print(service.terminus)
+
+```
+
+And here's the example output for the above code:
+```
+Cambridge
+Lincoln Central
+Cambridge
+Leeds
+Cambridge
+York
+Cambridge
+Harrogate
+Cambridge
+Lincoln Central
+Cambridge
+Bradford Forster Square
+Cambridge
+Peterborough
+Cambridge
+Harrogate
+```
+
 ---
 
-### Get Arrivals Board
+## Get Arrivals Board
 
 Similar to `get_departures_board()`, the `get_arrivals_board()` method takes between 1 and 5 arguments. These are:
 
@@ -64,7 +104,7 @@ This request will return up to 20 rows of arrivals for London King's Cross (KNGX
 
 ---
 
-### Get Station Board
+## Get Station Board
 
 > [!CAUTION]
 > This method is not a fully working product, so may not return the desired data. This method is only available through accessing other branches on this repository. 
@@ -99,7 +139,7 @@ This request will return up to 20 rows of arrivals and departures for London Kin
 
 ---
 
-### Get Service
+## Get Service
 
 The `get_service()` method takes 1 or 2 arguments. These are:
 
