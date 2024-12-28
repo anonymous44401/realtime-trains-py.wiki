@@ -1,8 +1,8 @@
 # Documentation
 
-## Get Departures Board
+## Get Departures
 
-The `get_departures_board()` method takes between 1 and 5 arguments. These are:
+The `get_departures` method takes between 1 and 5 arguments. These are:
 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
@@ -15,11 +15,11 @@ The `filter`, `time`, `date` and `rows` arguments are all optional. If left blan
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
-The `get_departures_board()` method returns the departures for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package.
+The `get_departures` method returns the departures for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package.
 
 Here is one request you could provide:
 ```
-get_departures_board(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
+get_departures(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
 ```
 
 This request will return up to 20 rows of departures for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call at Stevenage (STEVNGE).
@@ -43,7 +43,7 @@ Each request you make will return a list of objects, each with the following att
 
 For example, to get the terminus of each service the following code can be implemented:
 ```python
-departures = get_departures_board(tiploc = "KNGX", filter = "STEVNGE")
+departures = get_departures(tiploc = "KNGX", filter = "STEVNGE")
 
 for service in departures:
     print(service.terminus)
@@ -72,9 +72,9 @@ Harrogate
 
 ---
 
-## Get Arrivals Board
+## Get Arrivals
 
-Similar to `get_departures_board()`, the `get_arrivals_board()` method takes between 1 and 5 arguments. These are:
+Similar to `get_departures`, the `get_arrivals` method takes between 1 and 5 arguments. These are:
 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
@@ -87,11 +87,11 @@ The `filter`, `time`, `date` and `rows` arguments are all optional. If left blan
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
-The `get_arrivals_board()` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+The `get_arrivals` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
 ```
-get_arrivals_board(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
+get_arrivals(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
 ```
 
 This request will return up to 20 rows of arrivals for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call at Stevenage (STEVNGE).
@@ -116,7 +116,7 @@ Each request you make will return a list of objects, each with the following att
 
 For example, to get the terminus of each service the following code can be implemented:
 ```python
-arrivals = get_arrivals_board(tiploc = "STEVNGE", filter = "KNGX")
+arrivals = get_arrivals(tiploc = "STEVNGE", filter = "KNGX")
 
 for service in arrivals:
     print(service.terminus)
@@ -146,12 +146,12 @@ London Kings Cross
 
 ---
 
-## Get Station Board
+## Get Station
 
 > [!CAUTION]
-> This method is not a fully working product, so may not return the desired data. This method is only available through accessing other branches on this repository. 
+> This method is not a fully working product, so may not return the desired data. This method is only available with complex mode.
 
-The `get_station_board()` method is a combination of `get_departures_board()` and `get_arrivals_board()`, so it similarly takes between 1 and 5 arguments.
+The `get_station` method is a combination of `get_departures` and `get_arrivals`, so similarly takes between 1 and 5 arguments.
 
 - `tiploc` (Timing location point) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
@@ -164,11 +164,11 @@ The `filter`, `time`, `date` and `rows` arguments are all optional. If left blan
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
-The `get_station_board()` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+The `get_station` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
 ```
-get_station_board(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
+get_station(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
 ```
 
 This request will return up to 20 rows of arrivals and departures for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call or called at Stevenage (STEVNGE).
@@ -183,14 +183,14 @@ This request will return up to 20 rows of arrivals and departures for London Kin
 
 ## Get Service
 
-The `get_service()` method takes 1 or 2 arguments. These are:
+The `get_service` method takes 1 or 2 arguments. These are:
 
 - `service_uid` (a string) - like "G54072"
 - `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
 
 The `date` argument is optional. It will be defaulted to the current date (UTC) if left blank.
 
-The `get_service()` method returns the information for the specified. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+The `get_service` method returns the information for the specified. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
 ```
