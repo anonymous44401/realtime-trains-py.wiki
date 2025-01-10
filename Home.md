@@ -16,8 +16,8 @@ Here’s what you can explore in this wiki:
 - [**Getting Started**](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup): A step-by-step guide to installing and setting up the package.
 - [**Comprehensive Documentation**](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation): Detailed explanations of all the features, modules, and functions within the **realtime-trains-py** package.   
 - [**Examples & Tutorials**](https://github.com/anonymous44401/realtime-trains-py/wiki/Examples): Hands-on examples to help you easily integrate the package into your projects.  
-- **FAQs**: Answers to frequently asked questions to troubleshoot common issues and errors.  
-- **Release Notes**: An in-depth summary of the key changes and new features in each release.
+- [**FAQs**](https://github.com/anonymous44401/realtime-trains-py/wiki/FAQs): Answers to frequently asked questions to troubleshoot common issues and errors.  
+- [**Release Notes**](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes): An in-depth summary of the key changes and new features in each release.
 
 ---
 

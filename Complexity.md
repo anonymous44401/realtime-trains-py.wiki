@@ -11,7 +11,6 @@ Please read through this documentation to understand the differences between the
 
 ### Summary
 - Provides easy-to-read data.
-- Limited to train data from 7 days before the current date to 80 days after.
 - Ideal for users who prefer straightforward and clear information without delving into technical details.
 - Recommended for beginners or casual users who want essential train data presented in an accessible format.
 - Complexity defaults to simple if left blank. 
@@ -19,7 +18,7 @@ Please read through this documentation to understand the differences between the
 
 Simple Mode offers a streamlined way to access key data from the API, making it perfect for those who want straightforward, easy-to-read information without diving into complex technical details.  
 
-With Simple Mode, you can access train data within a limited time frame—up to 7 days before the current date and 80 days after the current date. This ensures you have a manageable amount of data to work with, focusing only on what’s relevant for recent and near-future train schedules. 
+With Simple Mode, you can access train data from any date. It is recommended that you only request data up to 7 days before the current date and 80 days after the current date. This ensures you have a manageable amount of data to work with, focusing only on what’s relevant for recent and near-future train schedules. 
 
 One of the key features of Simple Mode is its user-friendly formatting. Any data retrieved through this mode is automatically organized and displayed in a clear, readable format. This removes the need for additional processing or interpretation, making it accessible to users of all technical skill levels.  
 
@@ -39,13 +38,12 @@ To use simple mode, you can use `complexity = "s"` in your initialising code. Ho
 
 ### Summary 
 - Offers more detailed data compared to Simple Mode.
-- Same time restrictions: 7 days before to 80 days after the current date.
 - Provides richer insights into train schedules and operations for users who want more technical depth.
 - Great for railway enthusiasts and developers interested in exploring the "nerdy train stuff."
 - Use `complexity = "a"`.
 
 
-Advanced Mode unlocks access to the majority of the data offered by the API, providing a more comprehensive view of the information available. Like Simple Mode, Advanced Mode allows you to query train data within a specific timeframe—up to 7 days before the current date and 80 days after the current date. However, the key difference lies in the level of detail and breadth of data provided. 
+Advanced Mode unlocks access to the majority of the data offered by the API, providing a more comprehensive view of the information available. Like Simple Mode, Advanced Mode allows you to access train data from any date. It is recommended that you only request data up to 7 days before the current date and 80 days after the current date. However, the key difference lies in the level of detail and breadth of data provided. 
 
 In this mode, you gain insights into more intricate aspects of train operations, including headcodes, working timetable schedule data, or engineering-specific information along with other technical data. While the data is still formatted for readability, it retains a higher level of granularity compared to Simple Mode, making it suitable for users who enjoy exploring the finer points of railway systems.  
 
@@ -55,26 +53,35 @@ Advanced Mode delivers a more immersive experience by providing richer, more det
 
 To use advanced mode use `complexity = "a"` in your initialising code.
 
+> [!TIP]
+> Like Simple mode, Advanced mode also comes with the addition of "prettier" and "normal" formatting options. You can use `complexity = "a.p"` or `complexity = "a.n"` respectively. The default mode when using `complexity = "a"` is prettier. 
+>
+> This feature only changes your formatting settings and makes things easier for you to read.
+
 ## Complex Mode  
 
 ### Summary
 - Grants full, unrestricted access to all available API data.
 - No time restrictions on the data you can query.
-- Data is returned in raw .json format without any additional formatting.
-- Best suited for advanced users familiar with .json files and looking for complete control over the data.
+- Data is returned in raw `json` format without any additional formatting.
+- Best suited for advanced users familiar with `json` files and looking for complete control over the data.
 - Use `complexity = "c"`.
 
 [Read the documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Complex-Mode).
 
 
-Complex Mode offers complete and unrestricted access to all data available through the API, making it the ultimate choice for users who need full control over the information they retrieve. Unlike the other modes, Complex Mode imposes no restrictions on the type or range of data you can access, giving you the freedom to explore every aspect of the API's capabilities.  
+Complex Mode offers complete and unrestricted access to all data available through the API, making it the ultimate choice for users who need full control over the information they retrieve. 
 
-One key difference in Complex Mode is that the data is provided in its raw form as a new `.json` file. This means no additional formatting or processing is applied to make the data human-readable. While this offers maximum flexibility and detail, it requires users to be familiar with `.json` files and how to handle or process them effectively.  
+Like the other modes, Complex Mode imposes no restrictions on the type or range of data you can access, giving you the freedom to explore every aspect of the API's capabilities.
+
+One key difference in Complex Mode is that the data is provided in its raw form as a new `.json` file. This means no additional formatting or processing is applied to make the data human-readable. While this offers maximum flexibility and detail, it requires users to be familiar with `json` files and how to handle or process them effectively.  
 
 This mode is highly recommended for advanced users such as developers, data analysts, or railway enthusiasts with experience working with raw data structures. It’s the perfect option for building custom tools, integrating with advanced systems, or performing in-depth analysis where formatted data might be too restrictive.  
 
 Complex mode is not fully validated by the package and returns very vague and sometimes confusing errors. Ensure you read the separate documentation for [complex mode](https://github.com/anonymous44401/realtime-trains-py/wiki/Complex-Mode) before you start using it.
 
-For those who appreciate the full complexity of the railway data ecosystem and are comfortable navigating JSON files, Complex Mode delivers the ultimate "nerdy train stuff" experience. Just be prepared to handle the raw data and craft your own workflows to extract the insights you need!  
+Complex mode also ignores some data provided in the queries. For example, the `rows` field will be ignored.
 
-To use complex mode use `complexity = "c"` in your initialising code.
+For those who appreciate the full complexity of the railway data ecosystem and are comfortable navigating `json` files, Complex Mode delivers the ultimate "nerdy train stuff" experience. Just be prepared to handle the raw data and craft your own workflows to extract the insights you need!  
+
+To use complex mode, use `complexity = "c"` in your initialising code.
