@@ -15,7 +15,7 @@ The `filter`, `time`, `date` and `rows` arguments are all optional. If left blan
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
-The `get_departures` method returns the departures for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package.
+The `get_departures` method returns the departures for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package.
 
 Here is one request you could provide:
 ```
@@ -87,7 +87,7 @@ The `filter`, `time`, `date` and `rows` arguments are all optional. If left blan
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
-The `get_arrivals` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+The `get_arrivals` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
 ```
@@ -164,7 +164,7 @@ The `filter`, `time`, `date` and `rows` arguments are all optional. If left blan
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 
-The `get_station` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+The `get_station` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
 ```
@@ -190,7 +190,7 @@ The `get_service` method takes 1 or 2 arguments. These are:
 
 The `date` argument is optional. It will be defaulted to the current date (UTC) if left blank.
 
-The `get_service` method returns the information for the specified. The amount of data returned will depend on the [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
+The `get_service` method returns the information for the specified. The amount of data returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
 ```
@@ -221,7 +221,7 @@ This request will return the service information for G54072 on 16/11/2024.
 >
 > This error means that the credentials you provided when you initialised the package were unable to be verified by the API server. If your credentials are correct and you are unable to access the API, you should contact the API support via the [api portal](https://api.rtt.io/). This error is unlikely to be a problem with realtime-trains-py.
 > If you have recently registered it may take a while for your details to be verified before you can access the API.
-> If this problem persists, visit the [api portal](https://api.rtt.io/) for support. You can also [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+> If this problem persists, visit the [api portal](https://api.rtt.io/) for support. You can also [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
 
 ### Invalid Date
 
@@ -244,8 +244,8 @@ This request will return the service information for G54072 on 16/11/2024.
 > Missing details. Both username and password must be provided. Only one field was provided.
 > ```
 >
-> This error means that you didn't pass in a username and a password when you initialised the package. Make sure you read the [setup guide](https://github.com/anonymous44401/realtime-trains-py/#setup) before running your code.
-> If this problem persists and you have correctly followed the setup guide, [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+> This error means that you didn't pass in a username and a password when you initialised the package. Make sure you read the [setup guide](https://github.com/realtime-trains-lang/realtime-trains-py/#setup) before running your code.
+> If this problem persists and you have correctly followed the setup guide, [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
 
 ### Complexity not Recognised
 
@@ -253,5 +253,5 @@ This request will return the service information for G54072 on 16/11/2024.
 > Complexity not recognised. Select a valid type.
 > ```
 >
-> This error means that you didn't select a valid complexity type when you initialised the package. Make sure you read the [setup guide](https://github.com/anonymous44401/realtime-trains-py/#setup) before running your code.
-> If this problem persists and you have correctly followed the setup guide, [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+> This error means that you didn't select a valid complexity type when you initialised the package. Make sure you read the [setup guide](https://github.com/realtime-trains-lang/realtime-trains-py/#setup) before running your code.
+> If this problem persists and you have correctly followed the setup guide, [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.

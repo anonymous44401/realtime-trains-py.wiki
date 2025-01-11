@@ -23,15 +23,15 @@ Make sure you change `[package]` to either `tabulate` or `requests`. You can als
 ---
 # Initialising
 
-[I've forked, cloned or downloaded this repository onto my device](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-locally)
+[I've forked, cloned or downloaded this repository onto my device](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#setting-up-the-package-locally)
 
 Forking, cloning or downloading this repository onto your device allows you to edit the code to suit your own needs. This also allows you to contribute to the repository by submitting a pull request. This setup option is recommended for users who have a very good understanding of Python. 
 
-[I'm using the package in my terminal](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-in-your-terminal)
+[I'm using the package in my terminal](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#setting-up-the-package-in-your-terminal)
 
 Installing this package using pip in your terminal is a great option, as the pip will have the most up-to-date code and be 100% what you see on this repository. This setup option is recommended for users who have a good understanding of Python.
 
-[I'm using the package in a file](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-in-a-file)
+[I'm using the package in a file](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#setting-up-the-package-in-a-file)
 
 Installing this package using pip is the recommended option, as pip will have the most up-to-date code and be 100% what you see on this repository. This setup option is recommended for users who do not have a good understanding of Python.
 
@@ -50,13 +50,13 @@ from realtime_trains_py import RealtimeTrainsPy
 
 When you initialise RealtimeTrainsPy(), you can provide between 0 and 3 arguments. These are:
 
-- Your [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity)
+- Your [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity)
 
 - Your username
 
 - Your password
 
-[Don't have a username or password?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
+[Don't have a username or password?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
 > [!CAUTION]
 > Keep your username and password private.
@@ -76,9 +76,9 @@ from realtime_trains_py import RealtimeTrainsPy
 
 [your_var] = RealtimeTrainsPy()
 ```
-This will allow you to begin using the package. View our [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this.
+This will allow you to begin using the package. View our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this.
 
-Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
 
 That's all you need to know to set up the package locally on your device. Any other queries you have will likely have answers already on this wiki. If you're still unsure, head to either the discussions or issues page to check for community-created answers.
 
@@ -91,7 +91,7 @@ Start by typing the following line into your terminal. Make sure you click enter
 ```python
 from realtime_trains_py import RealtimeTrainsPy
 ```
-For the next part, you'll need a username and password. [I don't have a username or password](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password).
+For the next part, you'll need a username and password. [I don't have a username or password](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password).
 
 Run the command below - make sure you change the credentials to your ones or you'll get an error when you try running the code later. 
 ```python
@@ -100,13 +100,13 @@ rtt = RealtimeTrainsPy(username = "[your_username]", password = "[your_password]
 
 When you initialise the package, you can provide between 0 and 3 arguments. These are:
 
-- Your [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity)
+- Your [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity)
 
 - Your username
 
 - Your password
 
-[Don't have a username or password?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
+[Don't have a username or password?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
 > [!IMPORTANT]
 > Make sure you provide both your username and password together or you won't be able to access the API.
@@ -114,9 +114,9 @@ When you initialise the package, you can provide between 0 and 3 arguments. Thes
 > [!CAUTION]
 > Keep your username and password private.
 
-This will allow you to begin using the package. View our [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this.
+This will allow you to begin using the package. View our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this.
 
-Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
 
 That's all you need to know to set up the package in a file. Any other queries you have will likely have answers already on this wiki. If you're still unsure, head to either the discussions or issues page to check for community-created answers.
 
@@ -135,13 +135,13 @@ from realtime_trains_py import RealtimeTrainsPy
 
 When you initialise the package, you can provide between 0 and 3 arguments. These are:
 
-- Your [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity)
+- Your [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity)
 
 - Your username
 
 - Your password
 
-[Don't have a username or password?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
+[Don't have a username or password?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
 > [!IMPORTANT]
 > Make sure you provide both your username and password together or you won't be able to access the API.
@@ -149,9 +149,9 @@ When you initialise the package, you can provide between 0 and 3 arguments. Thes
 > [!CAUTION]
 > Keep your username and password private.
 
-This will allow you to begin using the package. View our [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this.
+This will allow you to begin using the package. View our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this.
 
-Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
 
 That's all you need to know to set up the package in a file. Any other queries you have will likely have answers already on this wiki. If you're still unsure, head to either the discussions or issues page to check for community-created answers.
 

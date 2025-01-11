@@ -38,7 +38,7 @@ your_var = RealtimeTrainsPy(complexity = "c", username = "your_username", passwo
 > [!CAUTION]
 > Keep your username and password private.
 
-Once you've done this, you can run your file to make sure you don't run into any errors. If you run into any errors, check out the [errors page](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors) to find a solution to them.
+Once you've done this, you can run your file to make sure you don't run into any errors. If you run into any errors, check out the [errors page](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors) to find a solution to them.
 
 Make sure you create a new folder called `JSONs`. The reason for this is that the package will automatically save all of your requests in JSON format to this folder so that you have easy access to them. If you don't do this, you'll get an error telling you the file couldn't be found.
 
@@ -65,6 +65,6 @@ get_arrivals(tiploc = "KNGX", date = "2024/11/16")
 ```
 Running these commands will create two new `.json` files called `PBRO_on_2024.11.16_dep_board_data.json` and `KNGX_on_2024.11.16_arr_board_data.json` respectively. Once they have been created, you can do whatever you wish with them. Bear in mind that you can't have two files with the same name. For example, if you already have a file called `PBRO_on_2024.11.16_dep_board_data.json`, you can't run `get_departures(tiploc = "PBRO", date = "2024/11/16")` unless you delete or rename the first file.
 
-As with `get_service()`, you aren't required to specify a date or time. Check out the more detailed documentation for `get_arrivals()`, `get_departures()` and `get_service()` [here](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation).
+As with `get_service()`, you aren't required to specify a date or time. Check out the more detailed documentation for `get_arrivals()`, `get_departures()` and `get_service()` [here](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation).
 
 Running any command with complex mode will create a new, formatted `.json` file in the JSONs folder with the response from the API. 
