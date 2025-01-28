@@ -1,23 +1,24 @@
 > [!TIP]
 > 
-> For different example data, head over to the main `branch` on the repository and head to the `/examples` folder. 
+> For different example data, head over to the main branch on the repository and head to the `/examples` folder. 
 > 
 > In this folder, you'll be able to find a whole range of example code you can run and play with to your heart's desire. 
 
 A few examples are provided here:
 
-### Advanced (Prettier)
-```python
+## Advanced (Prettier)
+```py
 # Import the package
 from realtime_trains_py import RealtimeTrainsPy
 
 # Configure the package
 rtt = RealtimeTrainsPy(
-    username = "<your_username>"
-    password = "<your_password>"
-    complexity = "a.p"
+    username="<your_username>"
+    password="<your_password>"
+    complexity="a.p"
 )
 
+# Get the departures
 rtt.get_departures(tiploc = "KNGX")
 ```
 
@@ -117,20 +118,22 @@ The above command was run at 18:12 (UTC) on 10/01/2025 and provided the followin
 ```
 
 ### Simple (Normal)
-```python
+```py
 # Import the package
 from realtime_trains_py import RealtimeTrainsPy
 
 # Configure the package
 rtt = RealtimeTrainsPy(
-    username = "<your_username>"
-    password = "<your_password>"
-    complexity = "s.n"
+    username="<your_username>"
+    password="<your_password>"
+    complexity="s.n"
 )
 
+# Get the arrivals
 arrivals = rtt.get_arrivals(tiploc = "LEEDS", date = "2025/01/10")
 
 for arrival in arrivals:
+    # Print the details
     print(f"{arrival.service_uid} | {arrival.gbtt_arrival} | {arrival.origin} to {arrival.terminus}")
 ```
 
@@ -182,32 +185,5 @@ W50611 | 06:33 | Ilkley to Leeds
 W49210 | 06:40 | Sheffield to Leeds
 W48405 | 06:39 | Hebden Bridge to Leeds
 C58462 | 06:40 | Leeds Bradford Airport to Leeds
-P12962 | 06:38 | Manchester Victoria to Scarborough
-W48010 | 06:44 | Harrogate to Leeds
-P13062 | 06:42 | York to Manchester Airport
-W47137 | 06:46 | Doncaster to Leeds
-P13697 | 06:46 | Liverpool Lime Street to Newcastle
-W48121 | 06:53 | Knottingley to Leeds
-W48941 | 06:52 | Halifax to Hull
-W45831 | 06:55 | York to Blackpool North
-C71194 | 06:51 | Bradford Forster Square to London Kings Cross
-P12800 | 06:58 | Hull to Liverpool Lime Street
-C58466 | 07:02 | Leeds Bradford Airport to Leeds
-W48426 | 07:02 | Skipton to Leeds
-W50549 | 07:07 | Brighouse to Leeds
-W48014 | 07:10 | Harrogate to Leeds
-W50617 | 07:09 | Ilkley to Leeds
-C65975 | 07:08 | York to Plymouth
-P13068 | 07:09 | Manchester Airport to Middlesbrough
-W47141 | 07:15 | Doncaster to Leeds
-W46224 | 07:14 | Sheffield to Leeds
-P12960 | 07:12 | Newcastle to Manchester Victoria
-W49802 | 07:20 | Bradford Forster Square to Leeds
-W46064 | 07:24 | Manchester Victoria to Leeds
-W48432 | 07:23 | Skipton to Leeds
-W49162 | 07:25 | Sheffield to Leeds
-W48015 | 07:26 | Harrogate to Leeds
-C58468 | 07:27 | Leeds Bradford Airport to Leeds
-P12801 | 07:21 | Liverpool Lime Street to Hull
 [... *some output data has been removed due to size*]
 ```

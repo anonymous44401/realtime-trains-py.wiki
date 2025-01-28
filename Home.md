@@ -20,6 +20,15 @@ Here’s what you can explore in this wiki:
 - [**Release Notes**](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes): An in-depth summary of the key changes and new features in each release.
 
 ---
+### Latest Wiki Updates
+- Added an errors page to the wiki.
+- Added extra details to methods in various files.
+- Added more data extraction documentation.
+- Added new code examples.
+- Corrected various spelling and grammar mistakes.
+- Updated terminology to reflect the new update.
+- Updated old code examples.
+
 
 ### How to Contribute  
-This wiki thrives on community collaboration! If you spot an issue, have suggestions, or want to contribute examples or tutorials, feel free to submit a pull request or [open an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) on our [GitHub repository](https://github.com/realtime-trains-lang/realtime-trains-py).  
+This wiki thrives on community collaboration! If you spot an issue, have suggestions, or want to contribute examples or tutorials, feel free to submit a pull request or [open an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) on our [repository](https://github.com/realtime-trains-lang/realtime-trains-py).  

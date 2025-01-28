@@ -1,11 +1,11 @@
 # Complexities:
 
-The realtime-trains-py package uses a simple single-character system to specify the complexity level for processing and returning the data you request. This system allows you to choose how detailed or raw you want the data to be, based on your needs and expertise. Each complexity level is tailored to a specific use case and is explained in detail below.
+The realtime-trains-py package uses a simple single-character and triple-character system to specify the complexity level for processing and returning the data you request. This system allows you to choose how detailed or raw you want the data to be, based on your needs and expertise. Each complexity level is tailored to a specific use case and is explained in detail below.
 
 Please read through this documentation to understand the differences between the levels and select the one that best fits your requirements.
 
 > [!TIP]
-> Complexity selections aren't case-sensitive. 
+> Complexity selections aren't case-sensitive. We use lowercase in our examples.
 
 ## Simple Mode  
 
@@ -26,10 +26,10 @@ We recommend Simple Mode for users who are looking for a clean and straightforwa
 
 Simple Mode is ideal for beginners, casual users, or anyone who values simplicity and ease of use over technical depth. 
 
-To use simple mode, you can use `complexity = "s"` in your initialising code. However you don't have to do this as complexity defaults to simple if left blank. 
+To use simple mode, you can use `complexity="s"` in your initialising code. However you don't have to do this as complexity defaults to simple if left blank. 
 
 > [!TIP]
-> Simple mode also comes with the addition of "prettier" and "normal" formatting options. You can use `complexity = "s.p"` or `complexity = "s.n"` respectively. The default mode when using `complexity = "s"` is prettier. 
+> Simple mode also comes with the addition of "prettier" and "normal" formatting options. You can use `complexity="s.p"` or `complexity="s.n"` respectively. The default mode when using `complexity="s"` is prettier. 
 >
 > This feature only changes your formatting settings and makes things easier for you to read.
 
@@ -40,7 +40,7 @@ To use simple mode, you can use `complexity = "s"` in your initialising code. Ho
 - Offers more detailed data compared to Simple Mode.
 - Provides richer insights into train schedules and operations for users who want more technical depth.
 - Great for railway enthusiasts and developers interested in exploring the "nerdy train stuff."
-- Use `complexity = "a"`.
+- Use `complexity="a"`.
 
 
 Advanced Mode unlocks access to the majority of the data offered by the API, providing a more comprehensive view of the information available. Like Simple Mode, Advanced Mode allows you to access train data from any date. It is recommended that you only request data up to 7 days before the current date and 80 days after the current date. However, the key difference lies in the level of detail and breadth of data provided. 
@@ -51,10 +51,10 @@ We recommend Advanced Mode for users who are comfortable with—or curious about
 
 Advanced Mode delivers a more immersive experience by providing richer, more detailed information. Whether you're building a project, conducting research, or just have a passion for railways, Advanced Mode gives you the tools to explore train data at a deeper level.  
 
-To use advanced mode use `complexity = "a"` in your initialising code.
+To use advanced mode use `complexity="a"` in your initialising code.
 
 > [!TIP]
-> Like Simple mode, Advanced mode also comes with the addition of "prettier" and "normal" formatting options. You can use `complexity = "a.p"` or `complexity = "a.n"` respectively. The default mode when using `complexity = "a"` is prettier. 
+> Like Simple mode, Advanced mode also comes with the addition of "prettier" and "normal" formatting options. You can use `complexity="a.p"` or `complexity="a.n"` respectively. The default mode when using `complexity="a"` is prettier. 
 >
 > This feature only changes your formatting settings and makes things easier for you to read.
 
@@ -65,7 +65,7 @@ To use advanced mode use `complexity = "a"` in your initialising code.
 - No time restrictions on the data you can query.
 - Data is returned in raw `json` format without any additional formatting.
 - Best suited for advanced users familiar with `json` files and looking for complete control over the data.
-- Use `complexity = "c"`.
+- Use `complexity="c"`.
 
 [Read the documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complex-Mode).
 
@@ -84,4 +84,4 @@ Complex mode also ignores some data provided in the queries. For example, the `r
 
 For those who appreciate the full complexity of the railway data ecosystem and are comfortable navigating `json` files, Complex Mode delivers the ultimate "nerdy train stuff" experience. Just be prepared to handle the raw data and craft your own workflows to extract the insights you need!  
 
-To use complex mode, use `complexity = "c"` in your initialising code.
+To use complex mode, use `complexity="c"` in your initialising code.

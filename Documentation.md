@@ -10,7 +10,7 @@ The `get_departures` method takes between 1 and 5 arguments. These are:
 - `time` (a string) - like "1250" (12:50)
 - `rows` (an integer) - like 15
 
-The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
+The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time and the rows will default to the number of rows returned by the API. `rows` will be ignored if you're using complex mode.
 
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
@@ -18,15 +18,16 @@ The time you pass into the function should be an integer of the 24-hour time you
 The `get_departures` method returns the departures for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package.
 
 Here is one request you could provide:
-```
-get_departures(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
+```py
+get_departures(tiploc="KNGX", filter="STEVNGE", date="2024/11/16", time="1250", rows=20)
 ```
 
 This request will return up to 20 rows of departures for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call at Stevenage (STEVNGE).
 
 > [!TIP]
-> In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
-> However, it is recommended that you use the TIPLOC instead of the CRS.
+>
+> In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location) code.
+> However, it is recommended that you use the TIPLOC codes instead of the CRS.
 > 
 > A list of TIPLOC and CRS codes can be found [here](http://www.railwaycodes.org.uk/crs/crs0.shtm). This site is **not** managed by realtime-trains-py.
 
@@ -42,8 +43,8 @@ Each request you make will return a list of objects, each with the following att
 - x.service_uid -- (The Unique ID of the service)
 
 For example, to get the terminus of each service the following code can be implemented:
-```python
-departures = get_departures(tiploc = "KNGX", filter = "STEVNGE")
+```py
+departures = get_departures(tiploc="KNGX", filter="STEVNGE")
 
 for service in departures:
     print(service.terminus)
@@ -82,7 +83,7 @@ Similar to `get_departures`, the `get_arrivals` method takes between 1 and 5 arg
 - `time` (a string) - like "1250" (12:50)
 - `rows` (an integer) - like 15
 
-The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
+The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time and the rows will default to the number of rows returned by the API. `rows` will be ignored if you're using complex mode.
 
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
@@ -90,21 +91,22 @@ The time you pass into the function should be an integer of the 24-hour time you
 The `get_arrivals` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
-```
-get_arrivals(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
+```py
+get_arrivals(tiploc="STEVNGE", filter="KNGX", date="2024/11/16", time="1250", rows=20)
 ```
 
-This request will return up to 20 rows of arrivals for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call at Stevenage (STEVNGE).
+This request will return up to 20 rows of arrivals for Stevenage (STEVNGE) on 16/11/2024 around 12:50, provided they call at London King's Cross (KNGX).
 
 > [!TIP]
-> In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
-> However, it is recommended that you use the TIPLOC instead of the CRS.
+> 
+> In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location) code.
+> However, it is recommended that you use the TIPLOC codes instead of the CRS.
 > 
 > A list of TIPLOC and CRS codes can be found [here](http://www.railwaycodes.org.uk/crs/crs0.shtm). This site is **not** managed by realtime-trains-py.
 
 ### Data Extraction
 
-To get departure data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
+To get arrival data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
 
 Each request you make will return a list of objects, each with the following attributes:
 - x.gbtt_arrival -- (The arrival time of the service according to the timetable)
@@ -115,8 +117,8 @@ Each request you make will return a list of objects, each with the following att
 - x.service_uid -- (The Unique ID of the service)
 
 For example, to get the terminus of each service the following code can be implemented:
-```python
-arrivals = get_arrivals(tiploc = "STEVNGE", filter = "KNGX")
+```py
+arrivals = get_arrivals(tiploc="STEVNGE", filter="KNGX")
 
 for service in arrivals:
     print(service.terminus)
@@ -148,8 +150,9 @@ London Kings Cross
 
 ## Get Station
 
-> [!CAUTION]
-> This method is not a fully working product, so may not return the desired data. This method is only available with complex mode.
+> [!NOTE]
+> 
+> I'm a new feature! If you notice any problems, please report them.
 
 The `get_station` method is a combination of `get_departures` and `get_arrivals`, so similarly takes between 1 and 5 arguments.
 
@@ -159,7 +162,7 @@ The `get_station` method is a combination of `get_departures` and `get_arrivals`
 - `time` (a string) - like "1250" (12:50)
 - `rows` (an integer) - like 15
 
-The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time (UTC) and the rows will default to the number of rows returned by the API. Rows cannot be specified if you're using complex mode.
+The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time and the rows will default to the number of rows returned by the API. `rows` will be ignored if you're using complex mode.
 
 The time you pass into the function should be an integer of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
@@ -167,17 +170,67 @@ The time you pass into the function should be an integer of the 24-hour time you
 The `get_station` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
-```
-get_station(tiploc = "KNGX", filter = "STEVNGE", date = "2024/11/16", time = "1250", rows = 20)
+```py
+get_station(tiploc="STEVNGE", filter="KNGX", date="2024/11/16", time="1250", rows=20)
 ```
 
-This request will return up to 20 rows of arrivals and departures for London King's Cross (KNGX) on 16/11/2024 around 12:50, provided they call or called at Stevenage (STEVNGE).
+This request will return up to 20 rows of arrivals and departures for Stevenage (STEVNGE) on 16/11/2024 around 12:50, provided they call or called at London King's Cross (KNGX).
 
 > [!TIP]
-> In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location).
-> However, it is recommended that you use the TIPLOC instead of the CRS.
+>
+> In the `tiploc` and `filter` fields, station CRS (Computer Reservation System) codes **can** be provided instead of a TIPLOC (Timing Point Location) code.
+> However, it is recommended that you use the TIPLOC codes instead of the CRS.
 > 
 > A list of TIPLOC and CRS codes can be found [here](http://www.railwaycodes.org.uk/crs/crs0.shtm). This site is **not** managed by realtime-trains-py.
+
+### Data Extraction
+
+To get departure and arrival data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
+
+Each request you make will return a list of objects, each with the following attributes:
+- x.gbtt_arrival -- (The arrival time of the service according to the timetable)
+- x.gbtt_departure -- (The arrival time of the service according to the timetable)
+- x.terminus -- (The terminus of the service)
+- x.origin -- (The origin of the service)
+- x.platform -- (The platform the service will depart from)
+- x.realtime_arrival -- (The expected arrival of the service)
+- x.realtime_departure -- (The expected departure of the service)
+- x.service_uid -- (The Unique ID of the service)
+
+For example, to get the terminus of each service the following code can be implemented:
+```py
+station = get_station(tiploc="STEVNGE", filter="KNGX")
+
+for service in station:
+    print(service.terminus)
+
+```
+
+And here's the example output for the above code:
+```
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+London Kings Cross
+```
 
 ---
 
@@ -188,70 +241,74 @@ The `get_service` method takes 1 or 2 arguments. These are:
 - `service_uid` (a string) - like "G54072"
 - `date` (a string) - like "2024/11/16" (Support for specific times will be added soon)
 
-The `date` argument is optional. It will be defaulted to the current date (UTC) if left blank.
+The `date` argument is optional. It will be defaulted to the current date if left blank.
 
 The `get_service` method returns the information for the specified. The amount of data returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
 
 Here is one request you could provide:
-```
-get_service(service_uid = "G54072", date = "2024/11/16")
+```py
+get_service(service_uid="G54072", date="2024/11/16")
 ```
 
 This request will return the service information for G54072 on 16/11/2024.
 
+### Data Extraction
+
+> [!IMPORTANT]
+> 
+> We've updated the documentation here. `all_calling_points` is now just `calling_points`. Please update your code accordingly.
+
+To get service data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
+
+Each request you make will return a list of objects, each with the following attributes:
+- x.train_id -- (The ID of the train)
+- x.service_uid -- (The Unique ID of the service)
+- x.operator -- (The operator of the service)
+- x.origin -- (The origin of the service)
+- x.destination -- (The destination of the service)
+- x.calling_points -- (A list of calling point objects. Should iterate through these too.)
+    - x.stop_name -- (The name of this stop)
+    - x.booked_arrival -- (The arrival time of the service according to the timetable)
+    - x.realtime_arrival -- (The expected arrival of the service)
+    - x.platform -- (The platform the service will depart from)
+    - x.line -- (The line the train will be taking) [Only available for advanced mode]
+    - x.booked_departure -- (The departure time of the service according to the timetable)
+    - x.realtime_departure -- (The expected departure of the service)
+- x.start_time -- (The start time of the service according to the timetable)
+- x.end_time -- (The end time of the service according to the timetable) [Only available for advanced mode]
+- x.power -- (The power type of the service) [Only available for advanced mode]
+- x.train_class -- (The train class of the service) [Only available for advanced mode]
+
+For example, to get the calling points of each service the following code can be implemented:
+```py
+service_details = get_service(service_uid="W23502")
+
+print(service_details.service_uid)
+for service in service_details.calling_points:
+    print(f"{service.stop_name}: {service.booked_arrival}")
+
+```
+
+And here's the example output for the above code:
+```
+W23502
+Cambridge: 
+Foxton: 07:05
+Shepreth: 07:08
+Meldreth: 07:11
+Royston: 07:16
+Ashwell & Morden: 07:21
+Baldock: 07:26
+Letchworth: 07:29
+Hitchin: 07:33
+Stevenage: 07:39
+Knebworth: 07:43
+Welwyn North: 07:46
+Welwyn Garden City: 07:50
+Hatfield: 07:55
+Potters Bar: 08:00
+Alexandra Palace: 08:09
+Finsbury Park: 08:14
+London Kings Cross: 08:22
+```
 ---
-
-## Errors:
-
-### Service UID not Recognised
-
-> ```
-> Service UID not recognised.
-> Status code: 404
-> ```
->
-> This error means that the Service UID you entered doesn't match any service on the server. The Service UID should be a 6-character string. It should start with one (1) letter (not case-sensitive) followed by five (5) integers. For example G54072 - which is the Service UID for 9J35. The package will return the error shown above if you provide the headcode (9J35 in this case). Due to API limitations, Service UIDs must be provided instead.
-
-### Access Blocked
-
-> ```
-> Access blocked: check your credentials.
-> Status code: 401 | 403
-> ```
->
-> This error means that the credentials you provided when you initialised the package were unable to be verified by the API server. If your credentials are correct and you are unable to access the API, you should contact the API support via the [api portal](https://api.rtt.io/). This error is unlikely to be a problem with realtime-trains-py.
-> If you have recently registered it may take a while for your details to be verified before you can access the API.
-> If this problem persists, visit the [api portal](https://api.rtt.io/) for support. You can also [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
-
-### Invalid Date
-
-> ```
-> Date provided did not meet requirements or fall into the valid date range.
-> ```
->
-> This error means that a date you provided was not accepted by the system. Your date should be provided in the form dd/mm/yyyy, and not be more than eight (8) days before the current date or more than 80 days after the current date.
-> For example, on the 9th of January 2025 (09/01/2025), the earliest date that can be requested is the 2nd of January 2025 (02/01/2025) and the latest date is the 30th of March 2025 (30/03/2025)
-
-> [!TIP]
-> Turn on complex mode to bypass this error. Complex mode allows you to access more data.
-
-> [!WARNING]
-> Dates requested that are more than two (2) weeks after the current date are unlikely to be representative or accurate of the timetable on that day.
-
-### Missing Details
-
-> ```
-> Missing details. Both username and password must be provided. Only one field was provided.
-> ```
->
-> This error means that you didn't pass in a username and a password when you initialised the package. Make sure you read the [setup guide](https://github.com/realtime-trains-lang/realtime-trains-py/#setup) before running your code.
-> If this problem persists and you have correctly followed the setup guide, [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
-
-### Complexity not Recognised
-
-> ```
-> Complexity not recognised. Select a valid type.
-> ```
->
-> This error means that you didn't select a valid complexity type when you initialised the package. Make sure you read the [setup guide](https://github.com/realtime-trains-lang/realtime-trains-py/#setup) before running your code.
-> If this problem persists and you have correctly followed the setup guide, [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.

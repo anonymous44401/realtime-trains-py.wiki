@@ -2,15 +2,15 @@
 
 Depending on how you want to run the package, there are a few things that you need to do before you can start using the package. To get help that's specific to your needs, click one of the links below to get directed to the right place.
 
-## Let's get started!
+### Let's get started!
 
 Before you start, you need to make sure the package is installed on your machine. Make sure you're running the latest version for the most optimised experience. To install, simply run:
 ```
 pip install --upgrade realtime-trains-py
 ```
-You can run this in your termianal.
+You can run this in your terminal.
 
-You will need to install some external required packages for the package to work. These include:
+You may need to install some external required packages for the package to work. These include:
 - tabulate (required)
 - requests (required)
 
@@ -42,10 +42,14 @@ Running the realtime-trains-py package locally will require you to implement a f
 
 To start, you need to initialise the package in your file. To do this, you'll need to create a new Python file called `[your_file].py`. In this file, you'll need to import `realtime_trains_py` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below.
 
-```python
+```py
 from realtime_trains_py import RealtimeTrainsPy
 
-[your_var] = RealtimeTrainsPy()
+rtt = RealtimeTrainsPy(
+    username="<your_username>"
+    password="<your_password>"
+    complexity="<your_complexity>"
+)
 ```
 
 When you initialise RealtimeTrainsPy(), you can provide between 0 and 3 arguments. These are:
@@ -71,10 +75,14 @@ When you initialise RealtimeTrainsPy(), you can provide between 0 and 3 argument
 ---
 
 Finally, to start using the package locally, it is recommended that you create a separate folder called `tests` for your code. You should start any new file you create with:
-```python
+```py
 from realtime_trains_py import RealtimeTrainsPy
 
-[your_var] = RealtimeTrainsPy()
+rtt = RealtimeTrainsPy(
+    username="<your_username>"
+    password="<your_password>"
+    complexity="<your_complexity>"
+)
 ```
 This will allow you to begin using the package. View our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this.
 
@@ -88,14 +96,14 @@ That's all you need to know to set up the package locally on your device. Any ot
 When you open your terminal, make sure you're running `python`, or you won't be able to do anything. You can do this by simply typing `python` and pressing enter.
 
 Start by typing the following line into your terminal. Make sure you click enter afterwards.
-```python
+```py
 from realtime_trains_py import RealtimeTrainsPy
 ```
 For the next part, you'll need a username and password. [I don't have a username or password](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password).
 
 Run the command below - make sure you change the credentials to your ones or you'll get an error when you try running the code later. 
-```python
-rtt = RealtimeTrainsPy(username = "[your_username]", password = "[your_password]", complexity = "[select_type]")
+```py
+rtt = RealtimeTrainsPy(username="[your_username]", password="[your_password]", complexity="[select_type]")
 ```
 
 When you initialise the package, you can provide between 0 and 3 arguments. These are:
@@ -127,10 +135,14 @@ Running the realtime-trains-py package using pip will require you to implement a
 
 To start, you need to initialise the package in your file. To do this, you'll need to create a new Python file called `[your_file].py`. In this file, you'll need to import `realtime_trains_py` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below.
 
-```python
+```py
 from realtime_trains_py import RealtimeTrainsPy
 
-[your_var] = RealtimeTrainsPy()
+rtt = RealtimeTrainsPy(
+    username="<your_username>"
+    password="<your_password>"
+    complexity="<your_complexity>"
+)
 ```
 
 When you initialise the package, you can provide between 0 and 3 arguments. These are:

@@ -1,0 +1,156 @@
+# Version 2025.2.0
+
+## Release Notes
+**Version 2025.2.0** (Launched on 01/02/2025 for all modes).
+
+This release introduced a new `get_station` method which returns a combined departure + arrival board.
+
+Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.2.0) for this release.
+
+### Code Changes:  
+
+> [!WARNING]
+> 
+> This release features a breaking change. See the Refactoring section in the release notes.
+
+- **New features**
+    - Added an API connection tester.
+        - Checks your username and password before you send API requests.
+    - Implemented `get_station` for all modes.
+        - This provides you with a combined departure and arrival board.
+    - New error format.
+
+- Code Enhancements
+    - A full, ordered station board can now be returned. 
+        - Added merge_sort for `get_station`.
+    - Added new simple + advanced classes for `get_service`.
+    - Implementation of `get_station` for advanced, simple & complex modes.
+
+- Error Handling
+    - All errors now provide status codes.
+    - Errors are now more specific to the actual error.
+        - Example error: `400: Complexity not recognised. Select a valid type.`
+    - Errors can be found in the errors page.
+
+- Performance Improvements
+    - Code removals.
+        - Redundant code has been removed.
+    - Enhanced efficiency across multiple areas.
+        - Added new classes for data handling.
+        - Removed some unneeded loops.
+
+- Refactoring
+    - Added new comments.
+    - Moved empty objects to a `details.py` file.
+    - Some classes have been renamed.
+        - Some attributes inside classes have been renamed.
+            - **Breaking Change**: `all_calling_points` is now just `calling points`.
+    - Some files have been renamed.
+    - Some functions have been renamed.
+    - Some older comments have been updated.
+    - Some variables have been renamed.
+    - Updated in-code documentation.
+
+### Wiki Changes:
+- Added a footer to the wiki.
+- Added an errors page to the wiki.
+- Added extra details to methods in various files.
+- Added more data extraction documentation.
+- Added new code examples.
+- All pages have received minor and major changes. 
+    - Updated 
+- Corrected various spelling and grammar mistakes.
+- Updated terminology to reflect the new update.
+- Updated old code examples.
+
+### Other Changes:
+- Added new example code for simple and complex modes.
+    - You can find these [here](https://github.com/realtime-trains-lang/realtime-trains-py/tree/main/examples)
+- Release notes now have a new format.
+    - You can see it here.
+- Updated the README file.
+    - Corrected spelling.
+    - Updated code examples.
+- Updated the supported versions in the security policy.
+    - V1.x.xbx has been removed from the supported list.
+    - V2025.x.xbx has been added to the supported list.
+
+## Bugs
+### Fixes:
+- Fixed a bug causing imports to fail.
+- Fixed a bug causing no data to be returned when providing only a time and TIPLOC in `get_station`, `get_arrivals` and `get_departures`.
+- Fixed a bug causing times in `get_station` to order incorrectly.
+    - 00:xx times will always show at the top of the board regardless.
+- Fixed a bug causing times to validate incorrectly.
+- Fixed some code formatting bugs.
+
+### Awaiting Allocation:
+- [Bug #10 - Low Efficiency for `get_station`](https://github.com/realtime-trains-lang/realtime-trains-py/issues/10) -- Low priority
+
+## What's Changed
+* Version 2025.2.0 [BETA 3] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/11
+* Version 2025.2.0 [BETA 2] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/9
+* Version 2025.2.0 [BETA 1] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/8
+
+**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.1.0...v2025.2.0
+
+
+## Other Associated Releases
+
+[V2025.2.0 [Release Candidate 1]]()
+[V2025.2.0 [BETA 3]]()
+[V2025.2.0 [BETA 2]]()
+[V2025.2.0 [BETA 1]]()
+
+
+-----
+
+# Version 2025.1.0
+
+## Release Notes
+**Version 2025.1.0** (Launched on 02/01/2025 for all modes).
+
+This release introduced realtime-trains-py for the first time.
+
+Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.1.0) for this release.
+
+### Code Changes:
+- **New features**
+    - Implemented `get_departures` for all modes.
+        - This provides you with a departure board.
+    - Implemented `get_arrivals` for all modes.
+        - This provides you with an arrival board.
+    - Implemented `get_service` for all modes.
+        - This provides you with service information.
+
+- Code Enhancements
+    - None
+
+- Error Handling
+    - None
+
+- Performance Improvements
+    - None
+
+- Refactoring
+    - Added comments.
+    - Added in-code documentation.
+
+### Wiki Changes:
+- Added new pages.
+
+### Other Changes:
+- Added example code for some modes.
+- Added the license file.
+- Added the README file.
+- Added the security policy.
+
+## Bugs
+### Fixes:
+- None
+
+### Awaiting Allocation:
+- None
+
+## What's Changed
+* https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v1.1.10-beta
