@@ -31,7 +31,7 @@ To use simple mode, you can use `complexity="s"` in your initialising code. Howe
 > [!TIP]
 > Simple mode also comes with the addition of "prettier" and "normal" formatting options. You can use `complexity="s.p"` or `complexity="s.n"` respectively. The default mode when using `complexity="s"` is prettier. 
 >
-> This feature only changes your formatting settings and makes things easier for you to read.
+> This feature only changes your formatting settings and makes things easier for you to read. [Learn more](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity#formatting).
 
 
 ## Advanced Mode  
@@ -85,3 +85,7 @@ Complex mode also ignores some data provided in the queries. For example, the `r
 For those who appreciate the full complexity of the railway data ecosystem and are comfortable navigating `json` files, Complex Mode delivers the ultimate "nerdy train stuff" experience. Just be prepared to handle the raw data and craft your own workflows to extract the insights you need!  
 
 To use complex mode, use `complexity="c"` in your initialising code.
+
+
+## Formatting
+

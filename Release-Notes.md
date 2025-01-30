@@ -49,6 +49,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
     - Some functions have been renamed.
     - Some older comments have been updated.
     - Some variables have been renamed.
+    - Updated file directory.
     - Updated in-code documentation.
 
 ### Wiki Changes:
@@ -60,8 +61,12 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - All pages have received minor and major changes. 
     - Updated 
 - Corrected various spelling and grammar mistakes.
-- Updated terminology to reflect the new update.
+- Updated error formatting.
 - Updated old code examples.
+- Updated release notes for Version 2025.2.0.
+- Updated sidebar links.
+- Updated terminology to reflect the new update.
+- Updated the setup guides.
 
 ### Other Changes:
 - Added new example code for simple and complex modes.

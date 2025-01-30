@@ -7,11 +7,11 @@ They're all arranged in alphabetical order, so you shouldn't have trouble findin
 
 ## Access Blocked
 ```
-Exception: Access blocked: check your credentials (401).
+Exception: 401: Access blocked. Check your credentials.
 ```
 or 
 ```
-Exception: Access blocked: check your credentials (403).
+Exception: 403: Access blocked. Check your credentials.
 ```
 
 This error is extremely unlikely to come up. If you experience this error, it might be a problem with your authentication details. 
@@ -24,11 +24,11 @@ If this problem persists, visit the [api portal](https://api.rtt.io/) for suppor
 
 ## An Error Occurred 
 ```
-Exception: An error occurred while fetching service data (500). This is likely because the API response didn't provide the desired data.
+Exception: 500: An error occurred while fetching service data. This is likely because the API response didn't provide the desired data.
 ```
 or 
 ```
-Exception: An unexpected error occurred handling your request (500). Try again in a few minutes.
+Exception: 500: An unexpected error occurred handling your request. Try again in a few minutes.
 ```
 
 This error means that there's been a problem on the API side, or realtime-trains-py tried to get non-existent data. Double check your spelling and the data you requested. If this problem persists, [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
@@ -38,7 +38,7 @@ Make sure you read the [documentation](https://github.com/realtime-trains-lang/r
 
 ## Complexity not Recognised
 ```
-ValueError: Complexity not recognised (400). Select a valid type.
+ValueError: 400: Complexity not recognised. Select a valid type.
 ```
 
 This error means that you didn't select a valid complexity type when you initialised the package. Make sure you read the [setup guide](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup) before running your code.
@@ -48,7 +48,7 @@ If this problem persists and you have correctly followed the setup guide, [repor
 
 ## Couldn't Verify your Username or Password.
 ```
-PermissionError: Couldn't verify your username or password (401). Check your details and try again.
+PermissionError: 401: Couldn't verify your username or password. Check your details and try again.
 ```
 
 This error means that you didn't pass in a username and a password when you initialised the package. Make sure you read the [setup guide](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup) before running your code.
@@ -58,7 +58,7 @@ If this problem persists and you have correctly followed the setup guide, [repor
 
 ## Failed to Connect
 ```
-Exception: Failed to connect to the RTT API server (error_code). Try again in a few minutes.
+Exception: (error_code) Failed to connect to the RTT API server. Try again in a few minutes.
 ```
 
 This error means that there's been a problem on the API side. Double check your spelling and the data you requested. If this problem persists, [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
@@ -68,7 +68,7 @@ Make sure you read the [documentation](https://github.com/realtime-trains-lang/r
 
 ## Invalid Date
 ```
-ValueError: Invalid date (400). The date provided did not meet requirements or fall into the valid date range.
+ValueError: 400: Invalid date. The date provided did not meet requirements or fall into the valid date range.
 ```
 
 This error means that a date you provided was not accepted by the system. Your date should be provided in the form dd/mm/yyyy.
@@ -81,7 +81,7 @@ Dates requested that are more than two weeks after the current date are unlikely
 
 ## Invalid Time
 ```
-ValueError: Invalid time (400). The time provided did not meet requirements or fall into the valid time range.
+ValueError: 400: Invalid time. The time provided did not meet requirements or fall into the valid time range.
 ```
 
 This error means that a date you provided was not accepted by the system. Your date should be provided in the form dd/mm/yyyy.
@@ -91,7 +91,7 @@ Make sure you read the [documentation](https://github.com/realtime-trains-lang/r
 
 ## Missing Authentication Details
 ```
-ValueError: Missing authentication details (400). Both username and password must be provided. Not all required fields were provided.
+ValueError: 400: Missing authentication details. Both username and password must be provided. Not all required fields were provided.
 ```
 
 This error means that you didn't pass in a username and a password when you initialised the package. Make sure you read the [setup guide](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup) before running your code.
@@ -101,11 +101,11 @@ If this problem persists and you have correctly followed the setup guide, [repor
 
 ## No Data Found 
 ```
-Exception: The data you requested could not be found (404).
+Exception: 404: The data you requested could not be found.
 ```
 or 
 ```
-ValueError: No data found (404).
+ValueError: 404: No data found.
 ```
 
 This error means that the API didn't provide the data you requested. Try checking your spelling and double check the data you requested.
@@ -115,7 +115,7 @@ Make sure you read the [documentation](https://github.com/realtime-trains-lang/r
 
 ## Service Type Not Recognised
 ```
-Exception: The service type of this service wasn't recognised (501).
+Exception: 501: The service type of this service wasn't recognised.
 ```
 
 This error means that the service type wasn't validated correctly. If you're requesting a ship departure, it won't be handled by realtime-trains-py as we currently don't support ship departures. Double check your spelling and the data you requested. If this problem persists, [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
@@ -125,7 +125,7 @@ Make sure you read the [documentation](https://github.com/realtime-trains-lang/r
 
 ## Service UID not Recognised
 ```
-ValueError: Invalid Service UID (400). The service UID provided did not meet requirements or fall into the valid range.
+ValueError: 400: Invalid Service UID. The service UID provided did not meet requirements or fall into the valid range.
 ```
 
 This error means that the Service UID you entered doesn't match any service on the server. The Service UID should be a 6-character string. It should start with one letter (not case-sensitive) followed by five integers. For example: G54072 - which is the Service UID for 9J35. The package will return the error shown above if you provide the headcode (9J35 in this case). Due to API limitations, Service UIDs must be provided instead.
