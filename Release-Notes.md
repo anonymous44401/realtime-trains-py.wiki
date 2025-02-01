@@ -18,7 +18,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
         - Checks your username and password before you send API requests.
     - Implemented `get_station` for all modes.
         - This provides you with a combined departure and arrival board.
-    - New error format.
+    - New status and error formats.
 
 - Code Enhancements
     - A full, ordered station board can now be returned. 
@@ -29,15 +29,19 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - Error Handling
     - All errors now provide status codes.
     - Errors are now more specific to the actual error.
-        - Example error: `400: Complexity not recognised. Select a valid type.`
+        - Example: `400: Complexity not recognised. Select a valid type.`
     - Errors can be found in the errors page.
+    - Status information has a new format
+        - Example: `200: Service data returned successfully.`
 
 - Performance Improvements
     - Code removals.
         - Redundant code has been removed.
     - Enhanced efficiency across multiple areas.
+        - Added clearing in some methods for removing data that is no longer needed. 
         - Added new classes for data handling.
         - Removed some unneeded loops.
+        - Removed some unneeded variables.
 
 - Refactoring
     - Added new comments.
@@ -59,7 +63,6 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - Added more data extraction documentation.
 - Added new code examples.
 - All pages have received minor and major changes. 
-    - Updated 
 - Corrected various spelling and grammar mistakes.
 - Updated error formatting.
 - Updated old code examples.
@@ -102,6 +105,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 ## Other Associated Releases
 
+* [V2025.2.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0)
 * [V2025.2.0 [Release Candidate 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0-rc.1)
 * [V2025.2.0 [BETA 3]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0-beta.3)
 * [V2025.2.0 [BETA 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0-beta.2)
