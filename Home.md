@@ -9,9 +9,9 @@ This wiki is regularly updated with the latest information and guides whenever a
 
 ---
 
-### What You’ll Find Here  
+### What You'll Find Here  
 
-Here’s what you can explore in this wiki:  
+Here's what you can explore in this wiki:  
 
 - [**Getting Started**](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup): A step-by-step guide to installing and setting up the package.
 - [**Comprehensive Documentation**](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation): Detailed explanations of all the features, modules, and functions within the **realtime-trains-py** package.   
@@ -20,13 +20,15 @@ Here’s what you can explore in this wiki:
 - [**Release Notes**](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes): An in-depth summary of the key changes and new features in each release.
 
 ---
-### Latest Wiki Updates (#W005)
+### Latest Wiki Updates 2025.2.0 (#W006)
 - Added extra details to methods in various files.
 - Corrected various spelling and grammar mistakes.
 - Updated error formatting.
+- Updated punctuation.
 - Updated release notes for Version 2025.2.0.
 - Updated sidebar links.
 - Updated the setup guides.
+- Updated versioning
 
 
 ### How to Contribute  
