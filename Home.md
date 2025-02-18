@@ -20,15 +20,8 @@ Here's what you can explore in this wiki:
 - [**Release Notes**](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes): An in-depth summary of the key changes and new features in each release.
 
 ---
-### Latest Wiki Updates 2025.2.0 (#W006)
-- Added extra details to methods in various files.
-- Corrected various spelling and grammar mistakes.
-- Updated error formatting.
-- Updated punctuation.
-- Updated release notes for Version 2025.2.0.
-- Updated sidebar links.
-- Updated the setup guides.
-- Updated versioning
+### Latest Wiki Updates 2025.2.1 (#W007)
+- Added release notes for Version 2025.2.1
 
 
 ### How to Contribute  
