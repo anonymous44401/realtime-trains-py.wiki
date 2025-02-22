@@ -3,7 +3,7 @@
 ## Release Notes
 **Version 2025.2.1** (Launched on 18/02/2025 for all modes).
 
-This release introduced a new `get_station` method which returns a combined departure + arrival board.
+This release fixed a bug causing departures and arrivals to duplicate on some boards in the get_station method.
 
 Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.2.0) for this release.
 
