@@ -1,11 +1,50 @@
+# Version 2025.2.2
+
+## Release Notes
+**Version 2025.2.2** (Launched on 03/03/2025 for all modes).
+
+This release updated the display order of information in the `get_station` method.
+
+Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.2.2) for this release.
+
+### Code Changes:  
+
+- Refactoring
+    - Added new display order for `get_station`.
+    - Removed some redundant code.
+
+### Wiki Changes:
+- None
+
+### Other Changes:
+- None
+
+## Bugs
+### Fixes:
+- None
+
+### Awaiting Allocation:
+- [Bug #10 - Low Efficiency for `get_station`](https://github.com/realtime-trains-lang/realtime-trains-py/issues/10) -- Low priority
+
+## What's Changed
+
+**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.2.1...v2025.2.2
+
+
+## Other Associated Releases
+None
+
+
+-----
+
 # Version 2025.2.1
 
 ## Release Notes
 **Version 2025.2.1** (Launched on 18/02/2025 for all modes).
 
-This release fixed a bug causing departures and arrivals to duplicate on some boards in the get_station method.
+This release fixed a bug causing departures and arrivals to duplicate on some boards in the `get_station` method.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.2.0) for this release.
+Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.2.1) for this release.
 
 ### Code Changes: 
 
