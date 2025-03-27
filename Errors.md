@@ -2,7 +2,7 @@
 
 When running **realtime-trains-py**, you might run into some errors. Here, we've provided a list of errors you might encounter and how to fix them.
 
-They're all arranged in alphabetical order, so you shouldn't have trouble finding them. You can search for the error using Ctrl + F (on Windows and Linux) or Cmd + F (on Mac).
+They're all arranged in alphabetical order, so you shouldn't have trouble finding them. You can also search for the error using Ctrl + F (on Windows and Linux) or Cmd ⌘ + F (on Mac).
 
 
 ## Access Blocked
@@ -71,7 +71,7 @@ Make sure you read the [documentation](https://github.com/realtime-trains-lang/r
 ValueError: 400: Invalid date. The date provided did not meet requirements or fall into the valid date range.
 ```
 
-This error means that a date you provided was not accepted by the system. Your date should be provided in the form dd/mm/yyyy.
+This error means that a date you provided was not accepted by the system. Your date should be provided in the form yyyy/mm/dd.
 
 Make sure you read the [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) if you're unsure.
 
@@ -84,7 +84,7 @@ Dates requested that are more than two weeks after the current date are unlikely
 ValueError: 400: Invalid time. The time provided did not meet requirements or fall into the valid time range.
 ```
 
-This error means that a date you provided was not accepted by the system. Your date should be provided in the form dd/mm/yyyy.
+This error means that a date you provided was not accepted by the system. Your date should be provided in the form yyyy/mm/dd.
 
 Make sure you read the [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) if you're unsure.
 
