@@ -87,5 +87,5 @@ For those who appreciate the full complexity of the railway data ecosystem and a
 To use complex mode, use `complexity="c"` in your initialising code.
 
 
-## Formatting
+<!-- ## Formatting -->
 

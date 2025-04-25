@@ -13,14 +13,14 @@ py -m pip install --upgrade realtime-trains-py
 You can run this in your terminal.
 
 You may need to install some external required packages for the package to work. These include:
-- tabulate (required)
-- requests (required)
+- tabulate
+- requests
 
 To install these, run:
 ```
 py -m pip install --upgrade tabulate; py -m pip install --upgrade requests
 ```
-You can also run this command in your terminal
+You can also run this command in your terminal.
 
 ---
 # Initialising
@@ -69,7 +69,7 @@ We recommended that you create a separate folder called `tests/` for your code.
 
 Make sure you change the `username` and `password` fields for your own authentication details!
 
-When you initialise RealtimeTrainsPy(), you can provide 2 or 3 arguments. These are:
+When you initialise `RealtimeTrainsPy`, you can provide 2 or 3 arguments. These are:
 
 - Your [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) (optional)
 
@@ -78,9 +78,6 @@ When you initialise RealtimeTrainsPy(), you can provide 2 or 3 arguments. These 
 - Your password (required)
 
 [Don't have a username or password?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
-
-> [!CAUTION]
-> Keep your username and password private.
 
 
 This will allow you to begin using the package. Check out our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Examples).
@@ -115,11 +112,6 @@ When you initialise the package, you can provide 2 or 3 arguments. These are:
 
 [Don't have a username or password?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
-> [!IMPORTANT]
-> Make sure you provide both your username and password together or you'll get an error.
-
-> [!CAUTION]
-> Keep your username and password private.
 
 This will allow you to begin using the package. Check out our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Examples).
 
@@ -154,11 +146,6 @@ When you initialise the package, you can provide 2 or 3 arguments. These are:
 
 [Don't have a username or password?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
-> [!IMPORTANT]
-> Make sure you provide both your username and password together or you won't be able to access the API.
-
-> [!CAUTION]
-> Keep your username and password private.
 
 This will allow you to begin using the package. Check out our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Examples).
 

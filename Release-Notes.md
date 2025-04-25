@@ -1,3 +1,96 @@
+# Contents
+### [Version 2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202530)
+### [Version 2025.2.2](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202522)
+### [Version 2025.2.1](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202521)
+### [Version 2025.2.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202520)
+### [Version 2025.1.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202510)
+
+
+---
+
+# Version 2025.3.0
+
+## Release Notes
+**Version 2025.3.0** Expected release: May 2025 <!--(Launched on xx/xx/2025 for all modes).-->
+
+This release introduced a new `get_live` method.
+
+Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.3.0) for this release.
+
+
+### Code Changes:  
+
+- **New features**
+    - Implemented `get_live` for all modes.
+        - This provides you with a live departure board for a requested location.
+
+- Code Enhancements
+    - `get_live` has been implemented.
+        - Details such as the platform number, departure time, expected departure and destination are shown.
+        - If no departures are found, a "check timetable for services" screen is shown.
+        - Information shown has been altered slightly.
+        - Text formatting colours have been updated.
+            - "Cancelled" is written in red.
+            - "On time" is written in green.
+            - All other delays are written in yellow.
+            - The board heading is written in blue.
+            - The board is now written in white.
+        - The board will show the next 3 departures at the station.
+
+- Error Handling
+    - Minor preparation for new error handling has started.
+
+- Performance Improvements
+    - Code removals.
+        - Removed a lot of repeated code.
+        - Removed some unneeded loops.
+        - Removed some unneeded variables. 
+        - Redundant code has been removed.
+
+- Refactoring
+    - Added new comments.
+    - Removed some duplicated code.
+    - Removed some older comments.
+    - Some older comments have been updated.
+    - Some variables have been renamed.
+    - Updated file directory.
+    - Updated in-code documentation.
+    - Updated some errors.
+
+### Wiki Changes:
+- Added new documentation `get_live`. 
+- Added new examples for `get_live`.
+- Updated `rows` documentation for `get_station`.
+
+### Other Changes:
+- Added new example code for `get_live`.
+    - You can find these [here](https://github.com/realtime-trains-lang/realtime-trains-py/tree/main/examples).
+
+## Bugs
+### Fixes:
+- None
+
+### Awaiting Allocation:
+- None
+
+## What's Changed
+<!-- * Version 2025.3.0 [BETA 3] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/15-->
+* Version 2025.3.0 [BETA 2] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/14
+* Version 2025.3.0 [BETA 1] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/13
+
+**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.2.0...v2025.3.0
+
+
+## Other Associated Releases
+<!-- * [V2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0) -->
+<!-- * [V2025.3.0 [Release Candidate 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.1) -->
+<!-- * [V2025.3.0 [BETA 3]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.3) -->
+* [V2025.3.0 [BETA 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.2)
+* [V2025.3.0 [BETA 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.1)
+
+
+----
+
 # Version 2025.2.2
 
 ## Release Notes

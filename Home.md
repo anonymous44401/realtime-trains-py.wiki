@@ -1,6 +1,6 @@
 # Wiki for **realtime-trains-py**
 
-Welcome to the official wiki for **realtime-trains-py**, a Python package for accessing and working with the RealTime Trains API! Whether you're a developer, data analyst, or train enthusiast, this wiki has everything you need to get started and make the most of the package.
+Welcome to the official wiki for **realtime-trains-py**, a Python package for accessing and working with the Realtime Trains API! Whether you're a developer, data analyst, or train enthusiast, this wiki has everything you need to get started and make the most of the package.
 
 ---
 
@@ -20,9 +20,10 @@ Here's what you can explore in this wiki:
 - [**Release Notes**](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes): An in-depth summary of the key changes and new features in each release.
 
 ---
-### Latest Wiki Updates 2025.2.2 (#W011)
-- Updated error documentation
-- Updated some wording
+### Latest Wiki Updates 2025.3.0 (#W013)
+- Added a release notes link to the sidebar
+- Updated `get_station` documentation
+- Updated some spelling
 
 
 ### How to Contribute  

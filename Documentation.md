@@ -160,6 +160,12 @@ The `get_station` method is a combination of `get_departures` and `get_arrivals`
 
 The `filter`, `time`, `date` and `rows` arguments are all optional. If left blank, a filter will not be applied, the date and time will be defaulted to the current date and time and the rows will default to the number of rows returned by the API. `rows` will be ignored if you're using complex mode.
 
+### Rows
+Rows is the maximum number of rows to return. The API may return twice the number of rows requested, so if you want 10 rows, you should set rows to 5. This is because the API returns both departures and arrivals. 
+
+If you set rows to 10, the API will return up to 10 departures and 10 arrivals. These are then sorted and combined into a single list, so you may not actually receive 20 rows of data.
+
+### TIme
 The time you pass into the function should be a string of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, the time will be 1655.
 
 The `get_station` method returns the arrivals for the station you specified. The amount of data and how it is formatted returned will depend on the [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) you specified upon initialising the package. 
@@ -306,4 +312,37 @@ Alexandra Palace: 08:09
 Finsbury Park: 08:14
 London Kings Cross: 08:22
 ```
+
 ---
+
+## Get Live
+> [!IMPORTANT]
+>
+> I'm a new BETA only feature! Report any bugs by [opening an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues).
+
+The `get_live` method takes 1 argument. This are:
+
+- `tiploc` (Timing location point) (a string) - like "KNGX"
+
+The `tiploc` argument is mandatory.
+
+The `get_live` method displays a live departure board for the specified tiploc. The board will update every 60 seconds to prevent API overuse. This method does not change based on your selected complexity; it is meant to replicate a real life station departure board. 
+
+This method will run infinitely until there is a connection or you cancel the board by pressing Ctrl + C.
+
+Here is one request you could provide:
+```py
+get_live(tiploc="ELYY")
+```
+
+This request will return the live departure board for Ely.
+
+And here's the example output for the above code:
+```
+Ely Live:
+16:54 Stansted Airport 2 On time
+Calling at: Cambridge, Stansted Airport
+16:56 Kings Lynn 1 On time
+17:00 Peterborough 1 On time
+     16:52:30
+```

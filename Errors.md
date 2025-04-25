@@ -1,5 +1,9 @@
 # Errors
 
+> [!IMPORTANT]
+>
+> We're looking to update this page in the near future. Keep an eye out for a release around improved error handling.
+
 When running **realtime-trains-py**, you might run into some errors. Here, we've provided a list of errors you might encounter and how to fix them.
 
 They're all arranged in alphabetical order, so you shouldn't have trouble finding them. You can also search for the error using Ctrl + F (on Windows and Linux) or Cmd ⌘ + F (on Mac).
