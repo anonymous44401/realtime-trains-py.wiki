@@ -255,10 +255,6 @@ This request will return the service information for G54072 on 16/11/2024.
 
 ### Data Extraction
 
-> [!IMPORTANT]
-> 
-> We've updated the documentation here. `all_calling_points` is now just `calling_points`. Please update your code accordingly.
-
 To get service data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
 
 Each request you make will return a list of objects, each with the following attributes:
