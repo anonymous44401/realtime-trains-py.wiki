@@ -1,17 +1,17 @@
 # Contents
-### [Version 2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202530)
+### [Version 2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202530-1)
 ##### Introduced new `get_live` method. Released xx/05/2025
 
-### [Version 2025.2.2](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202522)
+### [Version 2025.2.2](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202522-1)
 ##### Updated display order of information in `get_station`. Released 03/03/2025
 
-### [Version 2025.2.1](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202521)
+### [Version 2025.2.1](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202521-1)
 ##### Fixed a bug causing departures and arrivals to duplicate in `get_station`. Released 18/02/2025
 
-### [Version 2025.2.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202520)
+### [Version 2025.2.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202520-1)
 ##### Introduced new `get_station` method. Released 01/02/2025
 
-### [Version 2025.1.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202510)
+### [Version 2025.1.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202510-1)
 ##### Introduced realtime-trains-py. Released 02/01/2025
 
 
