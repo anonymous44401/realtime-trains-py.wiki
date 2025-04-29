@@ -92,7 +92,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 ## Other Associated Releases
 <!-- * [V2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0) -->
-<!-- * [V2025.3.0 [Release Candidate 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.1) -->
+* [V2025.3.0 [Release Candidate 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.1)
 * [V2025.3.0 [BETA 3]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.3)
 * [V2025.3.0 [BETA 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.2)
 * [V2025.3.0 [BETA 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.1)
