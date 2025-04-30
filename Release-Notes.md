@@ -20,7 +20,7 @@
 # Version 2025.3.0
 
 ## Release Notes
-**Version 2025.3.0** (Expected on 01/05/2025 for all modes).
+**Version 2025.3.0** (Expected on 30/04/2025 for all modes).
 
 This release introduced a new `get_live` method.
 
@@ -37,6 +37,8 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
     - `get_live` has been implemented.
         - Details such as the platform number, departure time, expected departure and destination are shown.
         - If no departures are found, a "check timetable for services" screen is shown.
+        - If there is only one calling point after the requested station, the board will show "only" after the destination.
+            - For example, at Huntingdon a service to Peterborough would say: `Calling at: Peterborough only.`
         - Information shown has been altered slightly.
         - Text formatting colours have been updated.
             - "Cancelled" is written in red.
@@ -77,6 +79,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 ## Bugs
 ### Fixes:
+- Fixed a crash when the API returned an error in `get_live`.
 - Fixed a TypeError causing a crash in `get_arrivals`.
 - Fixed destination showing at the start of the calling points in `get_live`. 
 
@@ -92,7 +95,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 
 ## Other Associated Releases
-<!-- * [V2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0) -->
+* [V2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0)
 * [V2025.3.0 [Release Candidate 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.2)
 * [V2025.3.0 [Release Candidate 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.1)
 * [V2025.3.0 [BETA 3]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.3)
