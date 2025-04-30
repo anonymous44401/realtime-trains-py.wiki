@@ -20,7 +20,7 @@
 # Version 2025.3.0
 
 ## Release Notes
-**Version 2025.3.0** Expected release: May 2025 <!--(Launched on xx/xx/2025 for all modes).-->
+**Version 2025.3.0** (Expected on 01/05/2025 for all modes).
 
 This release introduced a new `get_live` method.
 
@@ -77,7 +77,8 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 ## Bugs
 ### Fixes:
-- Fixed a TypeError causing a crash in 'get_arrivals'.
+- Fixed a TypeError causing a crash in `get_arrivals`.
+- Fixed destination showing at the start of the calling points in `get_live`. 
 
 ### Awaiting Allocation:
 - None
@@ -92,6 +93,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 ## Other Associated Releases
 <!-- * [V2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0) -->
+* [V2025.3.0 [Release Candidate 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.2)
 * [V2025.3.0 [Release Candidate 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.1)
 * [V2025.3.0 [BETA 3]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.3)
 * [V2025.3.0 [BETA 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.2)
