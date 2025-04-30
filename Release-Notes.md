@@ -1,6 +1,6 @@
 # Contents
 ### [Version 2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202530-1)
-##### Introduced new `get_live` method. Released xx/05/2025
+##### Introduced new `get_live` method. Released 30/04/2025
 
 ### [Version 2025.2.2](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202522-1)
 ##### Updated display order of information in `get_station`. Released 03/03/2025
