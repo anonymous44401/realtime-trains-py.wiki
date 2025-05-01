@@ -1,10 +1,17 @@
 # Documentation
 
+## Contents 
+### [Get Departures](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation#get-departures)
+### [Get Arrivals](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation#get-arrivals)
+### [Get Station](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation#get-station)
+### [Get Service](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation#get-service)
+### [Get Live](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation#get-live)
+
 ## Get Departures
 
 The `get_departures` method takes between 1 and 5 arguments. These are:
 
-- `tiploc` (Timing location point) (a string) - like "KNGX"
+- `tiploc` (Timing point location code) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
 - `date` (a string) - like "2024/11/16"
 - `time` (a string) - like "1250" (12:50)
@@ -77,7 +84,7 @@ Harrogate
 
 Similar to `get_departures`, the `get_arrivals` method takes between 1 and 5 arguments. These are:
 
-- `tiploc` (Timing location point) (a string) - like "KNGX"
+- `tiploc` (Timing point location code) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
 - `date` (a string) - like "2024/11/16"
 - `time` (a string) - like "1250" (12:50)
@@ -152,7 +159,7 @@ London Kings Cross
 
 The `get_station` method is a combination of `get_departures` and `get_arrivals`, so similarly takes between 1 and 5 arguments.
 
-- `tiploc` (Timing location point) (a string) - like "KNGX"
+- `tiploc` (Timing point location code) (a string) - like "KNGX"
 - `filter` (a string) - like "STEVNGE"
 - `date` (a string) - like "2024/11/16"
 - `time` (a string) - like "1250" (12:50)
@@ -318,7 +325,7 @@ London Kings Cross: 08:22
 
 The `get_live` method takes 1 argument. This are:
 
-- `tiploc` (Timing location point) (a string) - like "KNGX"
+- `tiploc` (Timing point location code) (a string) - like "KNGX"
 
 The `tiploc` argument is mandatory.
 
