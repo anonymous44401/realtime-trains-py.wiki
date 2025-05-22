@@ -1,5 +1,8 @@
 # Contents
 
+### [Version 2025.3.2](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202532-1)
+#####  Updated dependency specification. Released 22/05/2025
+
 ### [Version 2025.3.1](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202531-1)
 #####  Updated the `get_live` method. Released 01/05/2025
 
@@ -17,6 +20,57 @@
 
 ### [Version 2025.1.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202510-1)
 ##### Introduced realtime-trains-py. Released 02/01/2025
+
+
+---
+
+# Version 2025.3.2 
+
+## Release Notes
+**Version 2025.3.2** (Launched on 22/05/2025 for all modes).
+
+This release updated dependency specification in `pyproject.toml`.
+
+Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.3.2) for this release.
+
+
+### Code Changes:  
+
+- **New features**
+    - None
+
+- Code Enhancements
+    - `None`
+
+- Error Handling
+    - Minor preparation for new error handling has started.
+
+- Performance Improvements
+    - None
+
+- Refactoring
+    - Updated some type notation.
+
+### Wiki Changes:
+- Updated documentation for setup. 
+
+### Other Changes:
+- None
+
+## Bugs
+### Fixes:
+- None
+
+### Awaiting Allocation:
+- None
+
+## What's Changed
+* Add dependency specification to pyproject.toml by @whi-tw in https://github.com/realtime-trains-lang/realtime-trains-py/pull/17
+
+## New Contributors
+* @whi-tw made their first contribution in https://github.com/realtime-trains-lang/realtime-trains-py/pull/17
+
+**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.3.1...v2025.3.2
 
 
 ---

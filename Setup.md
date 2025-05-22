@@ -12,15 +12,10 @@ py -m pip install --upgrade realtime-trains-py
 ```
 You can run this in your terminal.
 
-You may need to install some external required packages for the package to work. These include:
+Some external required packages will be automatically installed when you install `realtime-trains-py`. These include:
 - tabulate
 - requests
 
-To install these, run:
-```
-py -m pip install --upgrade tabulate; py -m pip install --upgrade requests
-```
-You can also run this command in your terminal.
 
 ---
 # Initialising
