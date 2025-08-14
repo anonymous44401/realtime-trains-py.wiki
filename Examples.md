@@ -117,7 +117,7 @@ The above command was run at 18:12 (UTC) on 10/01/2025 and provided the followin
 ╰──────────────────┴────────────────────┴──────────────────────┴────────────┴──────────────────┴───────────────╯
 ```
 
-### Simple (Normal)
+## Simple (Normal)
 ```py
 # Import the package
 from realtime_trains_py import RealtimeTrainsPy
@@ -132,7 +132,7 @@ rtt = RealtimeTrainsPy(
 # Get the arrivals
 arrivals = rtt.get_arrivals(tiploc = "LEEDS", date = "2025/01/10")
 
-for arrival in arrivals:
+for arrival in arrivals.board:
     # Print the details
     print(f"{arrival.service_uid} | {arrival.gbtt_arrival} | {arrival.origin} to {arrival.terminus}")
 ```

@@ -43,23 +43,29 @@ This request will return up to 20 rows of departures for London King's Cross (KN
 To get departure data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
 
 Each request you make will return a list of objects, each with the following attributes:
-- x.gbtt_departure -- (The departure time of the service according to the timetable)
-- x.terminus -- (The terminus of the service)
-- x.platform -- (The platform the service will depart from)
-- x.realtime_departure -- (The expected departure of the service)
-- x.service_uid -- (The Unique ID of the service)
+- x.location -- (The requested location)
+- x.board -- (The contents of the departure board)
+    - x.gbtt_departure -- (The departure time of the service according to the timetable)
+    - x.terminus -- (The terminus of the service)
+    - x.platform -- (The platform the service will depart from)
+    - x.realtime_departure -- (The expected departure of the service)
+    - x.service_uid -- (The Unique ID of the service)
 
 For example, to get the terminus of each service the following code can be implemented:
 ```py
 departures = get_departures(tiploc="KNGX", filter="STEVNGE")
 
-for service in departures:
+print(f"Departures for {departures.location}:\n")
+
+for service in departures.board:
     print(service.terminus)
 
 ```
 
 And here's the example output for the above code:
 ```
+Departures for London Kings Cross:
+
 Cambridge
 Lincoln Central
 Cambridge
@@ -116,24 +122,30 @@ This request will return up to 20 rows of arrivals for Stevenage (STEVNGE) on 16
 To get arrival data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
 
 Each request you make will return a list of objects, each with the following attributes:
-- x.gbtt_arrival -- (The arrival time of the service according to the timetable)
-- x.terminus -- (The terminus of the service)
-- x.origin -- (The origin of the service)
-- x.platform -- (The platform the service will depart from)
-- x.realtime_arrival -- (The expected arrival of the service)
-- x.service_uid -- (The Unique ID of the service)
+- x.location -- (The requested location)
+- x.board -- (The contents of the arrivals board)
+    - x.gbtt_arrival -- (The arrival time of the service according to the timetable)
+    - x.terminus -- (The terminus of the service)
+    - x.origin -- (The origin of the service)
+    - x.platform -- (The platform the service will depart from)
+    - x.realtime_arrival -- (The expected arrival of the service)
+    - x.service_uid -- (The Unique ID of the service)
 
 For example, to get the terminus of each service the following code can be implemented:
 ```py
 arrivals = get_arrivals(tiploc="STEVNGE", filter="KNGX")
 
-for service in arrivals:
+print(f"Arrivals for {arrivals.location}:\n")
+
+for service in arrivals.board:
     print(service.terminus)
 
 ```
 
 And here's the example output for the above code:
 ```
+Arrivals for London Kings Cross:
+
 London Kings Cross
 London Kings Cross
 London Kings Cross
@@ -196,26 +208,32 @@ This request will return up to 20 rows of arrivals and departures for Stevenage 
 To get departure and arrival data out of the objects you'll get returned you'll need to iterate through them. You can only do this if you're using advanced (normal) mode or simple (normal) mode.
 
 Each request you make will return a list of objects, each with the following attributes:
-- x.gbtt_arrival -- (The arrival time of the service according to the timetable)
-- x.gbtt_departure -- (The arrival time of the service according to the timetable)
-- x.terminus -- (The terminus of the service)
-- x.origin -- (The origin of the service)
-- x.platform -- (The platform the service will depart from)
-- x.realtime_arrival -- (The expected arrival of the service)
-- x.realtime_departure -- (The expected departure of the service)
-- x.service_uid -- (The Unique ID of the service)
+- x.location -- (The requested location)
+- x.board -- (The contents of the station board)
+    - x.gbtt_arrival -- (The arrival time of the service according to the timetable)
+    - x.gbtt_departure -- (The arrival time of the service according to the timetable)
+    - x.terminus -- (The terminus of the service)
+    - x.origin -- (The origin of the service)
+    - x.platform -- (The platform the service will depart from)
+    - x.realtime_arrival -- (The expected arrival of the service)
+    - x.realtime_departure -- (The expected departure of the service)
+    - x.service_uid -- (The Unique ID of the service)
 
 For example, to get the terminus of each service the following code can be implemented:
 ```py
 station = get_station(tiploc="STEVNGE", filter="KNGX")
 
-for service in station:
+print(f"Arrivals and departures for {station.location}:\n")
+
+for service in station.board:
     print(service.terminus)
 
 ```
 
 And here's the example output for the above code:
 ```
+Arrivals and departures for London Kings Cross:
+
 London Kings Cross
 London Kings Cross
 London Kings Cross
@@ -319,10 +337,6 @@ London Kings Cross: 08:22
 ---
 
 ## Get Live
-> [!IMPORTANT]
->
-> I'm a new BETA only feature! Report any bugs by [opening an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues).
-
 The `get_live` method takes 1 argument. This are:
 
 - `tiploc` (Timing point location code) (a string) - like "KNGX"

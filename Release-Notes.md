@@ -24,6 +24,82 @@
 
 ---
 
+# Version 2025.3.3
+
+## Release Notes
+
+**Version 2025.3.3** (Launched on 14/08/2025 for all modes).
+
+This release added a way to get the requested location.
+
+Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.3.3) for this release.
+
+> [!WARNING]
+> Breaking Change:
+> 
+> Boards (`get_departures`, `get_arrivals`, `get_station`) now require extra data unpacking. 
+> 
+> See below:
+> ```py
+> arrivals = rtt.get_arrivals(tiploc="LDS", rows=5)
+>
+> print(arrivals.location) # Use me to get the requested location ("Leeds" in this case).
+>
+> for arrival in arrivals.board: # Use me to get the board details.
+> #                       ^^^^^
+> #                       Add .board 
+>     print(f"{arrival.gbtt_arrival} | {arrival.origin} to {arrival.terminus} | {arrival.platform} | {arrival.realtime_arrival} | {arrival.service_uid}")
+> ```
+
+Official documentation has been updated to reflect this change.
+
+In most cases, adding `.board` (as shown above) will fix any problems you run into.
+
+### Code Changes:  
+
+- **New features**
+    - Added a way to request the requested location for departure boards (#20)
+
+- Code Enhancements
+    - Updated formatting to reflect changes in #18 
+
+- Error Handling
+    - None
+
+- Performance Improvements
+    - None
+
+- Refactoring
+    - Minor code updates.
+    - Removed some unneeded code.
+    - Updated some type notation.
+
+### Wiki Changes:
+- Updated documentation for setup. 
+
+### Other Changes:
+- None
+
+## Bugs
+### Fixes: 
+- #20 
+
+### Awaiting Allocation:
+- None
+
+## What's Changed
+* Update boards.py by @ww9980 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/18
+
+## New Contributors
+* @ww9980 made their first contribution in https://github.com/realtime-trains-lang/realtime-trains-py/pull/18
+
+**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.3.2...v2025.3.3-beta.1
+
+## Other associated releases  
+None
+
+---
+
 # Version 2025.3.2 
 
 ## Release Notes
