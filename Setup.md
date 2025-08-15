@@ -84,7 +84,7 @@ That's all you need to know to set up the package locally on your device. Any ot
 ---
 ## Setting up the package in your terminal
 
-When you open your terminal, make sure you're running `python`, or you won't be able to do anything. On Windows, can do this by simply typing `py` and pressing enter. 
+When you open your terminal, make sure you're running `python`, or you won't be able to do anything. On Windows, you can do this by simply typing `py` and pressing enter. 
 
 Start by typing the following line into your terminal. Make sure you click enter afterwards.
 ```py

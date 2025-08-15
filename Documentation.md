@@ -343,9 +343,9 @@ The `get_live` method takes 1 argument. This are:
 
 The `tiploc` argument is mandatory.
 
-The `get_live` method displays a live departure board for the specified tiploc. The board will update every 60 seconds to prevent API overuse. This method does not change based on your selected complexity; it is meant to replicate a real life station departure board. 
+The `get_live` method displays a live departure board for the specified tiploc. The board will automatically update every 60 seconds to prevent API overuse. This method does not change based on your selected complexity; it is meant to replicate a real life station departure board. 
 
-This method will run infinitely until there is a connection or you cancel the board by pressing Ctrl + C.
+This method will run infinitely until there is a connection error or you close the board by pressing Ctrl + C.
 
 Here is one request you could provide:
 ```py

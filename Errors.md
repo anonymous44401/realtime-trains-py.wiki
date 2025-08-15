@@ -23,7 +23,7 @@ This error is extremely unlikely to come up. If you experience this error, it mi
 This error means that the credentials you provided when you initialised the package were unable to be verified by the API server. If your credentials are correct and you are unable to access the API, you should contact the API support via the [api portal](https://api.rtt.io/). This error is unlikely to be a problem with realtime-trains-py.
 
 If you have recently registered, it may take a while for your details to be verified before you can access the API.
-If this problem persists, visit the [api portal](https://api.rtt.io/) for support. You can also [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our system for any issues.
+If this problem persists, visit the [api portal](https://api.rtt.io/) for support. You can also [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub.
 
 
 ## An Error Occurred 

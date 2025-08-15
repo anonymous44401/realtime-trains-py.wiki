@@ -1,5 +1,8 @@
 # Contents
 
+### [Version 2025.3.3](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202533-1)
+#####  Updated dependency specification. Released 14/08/2025
+
 ### [Version 2025.3.2](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202532-1)
 #####  Updated dependency specification. Released 22/05/2025
 
