@@ -39,7 +39,7 @@ Installing this package using pip is the recommended option, as pip will have th
 > If you would like to contribute to this project by submitting a pull request, please ensure that your local copy of the repository is thoroughly reviewed and free of any sensitive or personal information. This includes, but is not limited to, usernames, passwords, API keys, or any other credentials that might compromise your security or the integrity of the repository.  
 > 
 > Keep in mind that all pull requests are public and can be viewed by anyone on the internet once submitted. To protect your privacy and maintain the security of your systems, double-check your code and configuration files before making any changes public.  
-> Not all submitted pull requests will be merged into the main branch
+> Not all submitted pull requests will be merged into the main branch. Any pull requests that contain sensitive or personal information will NOT be merged into the main branch
 > 
 > By following these guidelines, you help keep the project secure and maintain a professional standard for collaboration within the community. If you are unsure about the process or need assistance, feel free to check the [GitHub documentation on pull requests](https://docs.github.com/pull-requests) or reach out to the repository maintainers for guidance.
 ---
@@ -150,6 +150,11 @@ That's all you need to know to set up the package in a file. Any other queries y
 
 ---
 ## I don't have a username or password
+
+> [!IMPORTANT]
+> As of 25/11/2025, new registrations for the Realtime Trains API are not available. There is currently no indication as to when they will be available again. This is outside of the control of realtime-trains-lang.
+>
+> We apologise for any inconvenience this may cause. 
 
 To get a username and password, head over to the [api portal](https://api.rtt.io/) and select register. Follow the appropriate steps on the site.
 Once logged in, you'll be directed to the API home page. This page shows you your API auth credentials - these are the details you'll use to access the API.
