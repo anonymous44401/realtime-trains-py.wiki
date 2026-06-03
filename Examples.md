@@ -6,25 +6,24 @@
 
 A few examples are provided here:
 
-## Advanced (Prettier)
+## Simple (Prettier)
 ```py
 # Import the package
 from realtime_trains_py import RealtimeTrainsPy
 
 # Configure the package
 rtt = RealtimeTrainsPy(
-    username="<your_username>"
-    password="<your_password>"
-    complexity="a.p"
+    request_token="<YOUR_REQUEST_TOKEN>",
+    complexity="simple"
 )
 
 # Get the departures
-rtt.get_departures(tiploc = "KNGX")
+rtt.get_departures(tiploc="KNGX")
 ```
 
 ### Example Output
 
-The above command was run at 18:12 (UTC) on 10/01/2025 and provided the following output:
+Below is the following output for the above command:
 ```
 ╭──────────────────┬────────────────────┬──────────────────────┬────────────┬──────────────────┬───────────────╮
 │ Booked Arrival   │ Destination        │ Origin               │ Platform   │ Actual Arrival   │ Service UID   │
@@ -124,23 +123,22 @@ from realtime_trains_py import RealtimeTrainsPy
 
 # Configure the package
 rtt = RealtimeTrainsPy(
-    username="<your_username>"
-    password="<your_password>"
-    complexity="s.n"
+    request_token="<YOUR_REQUEST_TOKEN>",
+    complexity="simple_normal"
 )
 
 # Get the arrivals
-arrivals = rtt.get_arrivals(tiploc = "LEEDS", date = "2025/01/10")
+departures = rtt.get_departures(tiploc="LEEDS", date="2025-01-10")
 
-for arrival in arrivals.board:
+for departures in departures.board:
     # Print the details
-    print(f"{arrival.service_uid} | {arrival.gbtt_arrival} | {arrival.origin} to {arrival.terminus}")
+    print(f"{departures.service_uid} | {departures.scheduled_arrival} | {departures.origin} to {departures.terminus}")
 ```
 
 
 ### Example Output
 
-The above command was run at 18:15 (UTC) on 10/01/2025 and provided the following output:
+Below is the following output for the above command:
 ```
 W47683 | 23:54 | York to Leeds
 W45825 | 00:03 | Blackpool North to Leeds
