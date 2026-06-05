@@ -2,4 +2,4 @@ All of our data is kindly provided by [Realtime Trains](https://www.realtimetrai
 
 ### Correct at version 2027.1.0
 
-### Wiki version: #W027 | xx/06/2026
+### Wiki version: #W027 | 05/06/2026
