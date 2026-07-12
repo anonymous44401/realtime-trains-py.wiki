@@ -4,7 +4,7 @@ Depending on how you want to run the package, there are a few things that you ne
 
 ### Let's get started!
 
-Before you start, you need to make sure the package is installed on your machine. Make sure you're running the latest version for the most optimised experience. You'll also need a compatible version of python. **realtime-trains-py** is compatible with Python 3.8 and newer. We recommend Python 3.13 for the best experience.
+Before you start, you need to make sure the package is installed on your machine. Make sure you're running the latest version for the most optimised experience. You'll also need a compatible version of python. **realtime-trains-py** is compatible with Python 3.8 and newer. Python 3.14 is recommended for the best experience.
 
 To install, simply run:
 ```
@@ -21,15 +21,15 @@ Some external required packages will be automatically installed when you install
 ---
 # Initialising
 
-[I've forked, cloned or downloaded this repository onto my device](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#setting-up-the-package-locally)
+[I've forked, cloned or downloaded this repository onto my device](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-locally)
 
 Forking, cloning or downloading this repository onto your device allows you to edit the code to suit your own needs. This also allows you to contribute to the repository by submitting a pull request. This setup option is recommended for users who have a very good understanding of Python. 
 
-[I'm using the package in my terminal](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#setting-up-the-package-in-your-terminal)
+[I'm using the package in my terminal](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-in-your-terminal)
 
 Installing this package using pip in your terminal is a great option, as the pip will have the most up-to-date code and be 100% what you see on this repository. This setup option is recommended for users who have a good understanding of Python.
 
-[I'm using the package in a file](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#setting-up-the-package-in-a-file)
+[I'm using the package in a file](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-in-a-file)
 
 Installing this package using pip is the recommended option, as pip will have the most up-to-date code and be 100% what you see on this repository. This setup option is recommended for users who do not have a good understanding of Python.
 
@@ -60,22 +60,21 @@ rtt = RealtimeTrainsPy(
     complexity="<your_complexity>" # Remember, complexity is optional
 )
 ```
-We recommended that you create a separate folder called `tests/` for your code. 
 
 Make sure you change the `request_token` field for your own authentication details!
 
 When you initialise `RealtimeTrainsPy`, you can provide 1 or 2 arguments. These are:
 
-- Your [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) (optional)
+- Your [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) (optional)
 
 - Your request token (required)
 
-[Don't have a request token?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-request-token)
+[Don't have a request token?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-request-token)
 
 
-This will allow you to begin using the package. Check out our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Examples).
+This will allow you to begin using the package. Check out our [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/anonymous44401/realtime-trains-py/wiki/Examples).
 
-Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub.
 
 That's all you need to know to set up the package locally on your device. Any other queries you have will likely have answers already on this wiki. If you're still unsure, head to either the discussions or issues page to check for community-created answers.
 
@@ -88,7 +87,7 @@ Start by typing the following line into your terminal. Make sure you click enter
 ```py
 from realtime_trains_py import RealtimeTrainsPy
 ```
-For the next part, you'll need a username and password. [I don't have a username or password](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-request-token).
+For the next part, you'll need a username and password. [I don't have a username or password](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-request-token).
 
 Run the command below - make sure you change the credentials to your ones or you'll get an error when you press enter. 
 ```py
@@ -100,16 +99,16 @@ rtt = RealtimeTrainsPy(
 
 When you initialise the package, you can provide 1 or 2 arguments. These are:
 
-- Your [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) (optional)
+- Your [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) (optional)
 
 - Your request token (required)
 
-[Don't have a username or password?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
+[Don't have a username or password?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
 
-This will allow you to begin using the package. Check out our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Examples).
+This will allow you to begin using the package. Check out our [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/anonymous44401/realtime-trains-py/wiki/Examples).
 
-Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub.
 
 That's all you need to know to set up the package in a file. Any other queries you have will likely have answers already on this wiki. If you're still unsure, head to either the discussions or issues page to check for community-created answers.
 
@@ -131,16 +130,16 @@ rtt = RealtimeTrainsPy(
 
 When you initialise the package, you can provide 1 or 2 arguments. These are:
 
-- Your [complexity](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Complexity) (optional)
+- Your [complexity](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity) (optional)
 
 - Your request token (required)
 
-[Don't have a username or password?](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
+[Don't have a username or password?](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#i-dont-have-a-username-or-password)
 
 
-This will allow you to begin using the package. Check out our [documentation](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Examples).
+This will allow you to begin using the package. Check out our [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) for step-by-step guides on how to do this. You can also have a look at the [examples](https://github.com/anonymous44401/realtime-trains-py/wiki/Examples).
 
-Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/realtime-trains-lang/realtime-trains-py/issues) with realtime-trains-py on GitHub so that we can check our systems.
+Your final step is the try running the program. If you have followed this setup guide correctly, you shouldn't receive any [errors](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors). If you receive an error, re-read the setup guide and [report an issue](https://github.com/anonymous44401/realtime-trains-py/issues) with realtime-trains-py on GitHub.
 
 That's all you need to know to set up the package in a file. Any other queries you have will likely have answers already on this wiki. If you're still unsure, head to either the discussions or issues page to check for community-created answers.
 

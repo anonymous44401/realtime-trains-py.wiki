@@ -1,27 +1,106 @@
 # Contents
 
 ## 2026 Releases 
-|Version | Description|
-|----------------|------------|
-| [2027.1.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202710-1) | Introduced full support for the Next Generation Realtime Trains API. Released xx/06/2026 |
-| 2026.1.0 | Cancelled |
+| Version        | Description | Date |
+|----------------|-------------|------|
+| [2027.1.1](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202711) | Minor performance improvements | 12/07/2026 |
+| [2027.1.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202710) | Introduced full support for the Next Generation Realtime Trains API | 03/06/2026 |
 
 
 ## 2025 Releases
 
-|Version | Description|
-|----------------|------------|
-| [2025.3.3](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202533-1) | Added a way to get the requested location. Released 14/08/2025 |
-| [2025.3.2](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202532-1) | Updated dependency specification. Released 22/05/2025 |
-| [2025.3.1](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202531-1) | Updated the `get_live` method. Released 01/05/2025 |
-| [2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202530-1) | Introduced the `get_live` method. Released 30/04/2025 |
-| [2025.2.2](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202522-1) | Updated display order of information in `get_station`. Released 03/03/2025 |
-| [2025.2.1](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202521-1) | Fixed a bug causing departures and arrivals to duplicate in `get_station`. Released 18/02/2025 |
-| [2025.2.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202520-1) | Introduced new `get_station` method. Released 01/02/2025 |
-| [2025.1.0](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Release-Notes#version-202510-1) | Introduced realtime-trains-py. Released 02/01/2025 |
+| Version        | Description | Date |
+|----------------|-------------|------|
+| [2025.3.3](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202533) | Added a way to get the requested location | 14/08/2025 |
+| [2025.3.2](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202532) | Updated dependency specification | 22/05/2025 |
+| [2025.3.1](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202531) | Updated the `get_live` method | 01/05/2025 |
+| [2025.3.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202530) | Introduced the `get_live` method | 30/04/2025 |
+| [2025.2.2](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202522) | Updated display order of information in `get_station` | 03/03/2025 |
+| [2025.2.1](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202521) | Fixed a bug causing departures and arrivals to duplicate in `get_station` | 18/02/2025 |
+| [2025.2.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202520) | Introduced new `get_station` method | 01/02/2025 |
+| [2025.1.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202510) | Introduced realtime-trains-py | 02/01/2025 |
+
 
 ---
-For those that like to keep up with the latest features, our beta and release candidate releases will now be published to the realtime-trains-py Test PyPi. Check it out [here](https://test.pypi.org/project/realtime-trains-py/).
+For those that like to keep up with the latest features, our beta and release candidate releases will be published to the realtime-trains-py Test PyPi. Check it out [here](https://test.pypi.org/project/realtime-trains-py/).
+
+Release notes for beta and release candidate releases can be found in the [release notes](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes) section in the repository.
+
+Check out the [roadmap](https://github.com/anonymous44401/realtime-trains-py/wiki/Roadmap) to see what's coming to realtime-trains-py in the future.
+
+---
+
+# Version 2027.1.1
+
+## Release Notes
+
+**Version 2027.1.1** (Launched on 12/07/2026 for all modes).
+
+This release brings a few minor performance improvements to realtime-trains-py.
+
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2027.1.1) for this release.
+
+### Code Changes:  
+
+- **New features**
+    - Implemented `requests` sessions for the `get_live` method
+    
+- Code Enhancements
+    - Added a TIPLOC validator
+    - Updated the time validator
+        - Times can now be provided with colons ("16:55" and "1655" are now both valid)
+
+- Error Handling
+    - Added an `InvalidTIPLOCProvided` error
+    - Updated the `InvalidTimeProvided` error
+
+- Performance Improvements
+    - Implemented `requests` sessions for the `get_live` method
+
+- Refactoring
+    - Condensed some code that was being passed over multiple times
+    - Condensed some smaller if statements into one line
+    - Minor code + formatting updates
+    - Minor display updates to `get_live`
+    - Renamed some variables for better readability
+    - Simplified internal code by eliminating unnecessary temporary variables
+    - Some minor readability changes
+    - Updated comments
+    - Updated validation for service UIDs to allow freight UIDs
+    - Updated variable names
+
+### Wiki Changes:
+- Added a roadmap page
+- Added links to the footer
+- Updated documentation across the whole wiki
+- Updated links in Release Notes
+- Updated older documentation containing the wrong information
+
+### Other Changes:
+- Added issue templates
+- Updated example code
+- Updated example data files
+
+
+## Bugs
+### Fixes: 
+- Fixed a bug causing CRS codes to be validated incorrectly
+- Fixed a bug causing services with stops to pick up passengers only to raise errors
+- Fixed a bug causing services with stops to set down passengers only to raise errors
+
+### Awaiting Allocation:
+- None
+
+## What's Changed
+
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2027.1.0...v2027.1.1
+
+## Other associated releases  
+- [Version 2027.1.1](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.1)
+- [Version 2027.1.1 [RELEASE CANDIDATE 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.1-rc.1)
+- [Version 2027.1.1 [BETA 3]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.1-beta.3)
+- [Version 2027.1.1 [BETA 2]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.1-beta.2)
+- [Version 2027.1.1 [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.1-beta.1)
 
 ---
 
@@ -33,13 +112,13 @@ For those that like to keep up with the latest features, our beta and release ca
 
 This release introduces full support for the Next Generation Realtime Trains API, replacing the legacy API implementation. 
 
-We've implemented **a lot** of new features in this update to improve performance and make realtime-trains-py easier to use. The introduction of data classes has meant we've had to remove support for Python 3.8 and Python 3.9. If you're still using either of these versions, upgrade to Python 3.10 or newer to use the latest version of realtime-trains-py.
+**A lot** of new features have been implemented in this update to improve performance and make realtime-trains-py easier to use. The introduction of data classes has meant support for Python 3.8 and Python 3.9 has been removed. If you're still using either of these versions, upgrade to Python 3.10 or newer to use the latest version of realtime-trains-py.
 
 > [!WARNING]
 >
 > **Multiple Breaking Changes**
 >
-> Unfortunately, due to the API data requirements changing, we've had to make a number of internal code changes to support these. We've also made a number of changes to improve performance.
+> Unfortunately, due to the API data requirements changing, a number of internal code changes have been made to support these. A number of changes have also been made to improve performance.
 > 
 > These include:
 > - Advanced mode has been removed since the data provided by the API is too basic to warrant a different mode for it. 
@@ -58,19 +137,14 @@ We've implemented **a lot** of new features in this update to improve performanc
 >
 > - Updated supported python versions (Python 3.8 and 3.9 no longer supported).
 >
-> We apologise for any inconvenience these changes have made. 
+>  Apologies for any inconvenience these changes have made. 
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2027.1.0) for this release.
-
-### A Quick Message...
-We've noticed a lot of new downloads recently, which means realtime-trains-py is getting used in a lot more projects! We'd love to hear your suggestions for the future of realtime-trains-py, whatever your use case is. We've got some ideas of where to go from here, but your feedback will be invaluable in helping shape the future of this API wrapper. 
-
-If you have any suggestions, please create an issue or email us at **[anonymous4401.ad@gmail.com](mailto:anonymous4401.ad@gmail.com)**.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2027.1.0) for this release.
 
 ### Code Changes:  
 
 - **New features**
-    - Added new [error handlers](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors)
+    - Added new [error handlers](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors)
     - Added support for the next generation RTT API 
     - Added three customisation options for Live Boards:
         - **LCD** (Liquid Crystal Display) - default
@@ -89,7 +163,7 @@ If you have any suggestions, please create an issue or email us at **[anonymous4
     - Moved setting up complex mode to a separate method
 
 - Error Handling
-    - Added new [errors](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Errors)
+    - Added new [errors](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors)
 
 - Performance Improvements
     - Implemented data classes for faster access
@@ -141,16 +215,16 @@ If you have any suggestions, please create an issue or email us at **[anonymous4
 
 ## What's Changed
 
-**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.3.3...v2027.1.0
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2025.3.3...v2027.1.0
 
 ## Other associated releases  
-- [Version 2027.1.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2027.1.0)
-- [Version 2027.1.0 [RELEASE CANDIDATE]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2027.1.0-rc.1)
-- [Version 2027.1.0 [BETA 3]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2027.1.0-beta.3)
-- [Version 2027.1.0 [BETA 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2027.1.0-beta.2)
-- [Version 2027.1.0 [BETA 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2027.1.0-beta.1)
-- [Version 2026.1.0 [BETA 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2026.1.0-beta.2)
-- [Version 2026.1.0 [BETA 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2026.1.0-beta.1)
+- [Version 2027.1.0](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.0)
+- [Version 2027.1.0 [RELEASE CANDIDATE]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.0-rc.1)
+- [Version 2027.1.0 [BETA 3]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.0-beta.3)
+- [Version 2027.1.0 [BETA 2]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.0-beta.2)
+- [Version 2027.1.0 [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.1.0-beta.1)
+- [Version 2026.1.0 [BETA 2]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2026.1.0-beta.2)
+- [Version 2026.1.0 [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2026.1.0-beta.1)
 
 Version 2026.1.0 was cancelled, so beta versions of version 2026.1.0 are included as associated releases.
 
@@ -180,7 +254,7 @@ complexity="c"    ->  complexity="complex"
 ```
 
 #### Data Within Objects Changed
-Check individual [**documentation**](https://github.com/realtime-trains-lang/realtime-trains-py/wiki/Documentation) for each method for changes.
+Check individual [**documentation**](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) for each method for changes.
 
 #### The `get_arrivals` and `get_station` methods removed
 ```py
@@ -222,7 +296,7 @@ rtt = RealtimeTrainsPy(
 
 This release added a way to get the requested location.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.3.3) for this release.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2025.3.3) for this release.
 
 > [!WARNING]
 > Breaking Change:
@@ -278,12 +352,12 @@ In most cases, adding `.board` (as shown above) will fix any problems you run in
 - None
 
 ## What's Changed
-* Update boards.py by @ww9980 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/18
+* Update boards.py by @ww9980 in https://github.com/anonymous44401/realtime-trains-py/pull/18
 
 ## New Contributors
-* @ww9980 made their first contribution in https://github.com/realtime-trains-lang/realtime-trains-py/pull/18
+* @ww9980 made their first contribution in https://github.com/anonymous44401/realtime-trains-py/pull/18
 
-**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.3.2...v2025.3.3
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2025.3.2...v2025.3.3
 
 ## Other associated releases  
 None
@@ -297,7 +371,7 @@ None
 
 This release updated dependency specification in `pyproject.toml`.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.3.2) for this release.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2025.3.2) for this release.
 
 
 ### Code Changes:  
@@ -331,12 +405,12 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - None
 
 ## What's Changed
-* Add dependency specification to pyproject.toml by @whi-tw in https://github.com/realtime-trains-lang/realtime-trains-py/pull/17
+* Add dependency specification to pyproject.toml by @whi-tw in https://github.com/anonymous44401/realtime-trains-py/pull/17
 
 ## New Contributors
-* @whi-tw made their first contribution in https://github.com/realtime-trains-lang/realtime-trains-py/pull/17
+* @whi-tw made their first contribution in https://github.com/anonymous44401/realtime-trains-py/pull/17
 
-**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.3.1...v2025.3.2
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2025.3.1...v2025.3.2
 
 
 ---
@@ -348,7 +422,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 This release updated the `get_live` method.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.3.1) for this release.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2025.3.1) for this release.
 
 
 ### Code Changes:  
@@ -398,7 +472,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 ### Other Changes:
 - Added information for `get_live` in the README file.
 - Added new example code for `get_live`.
-    - You can find these [here](https://github.com/realtime-trains-lang/realtime-trains-py/tree/main/examples).
+    - You can find these [here](https://github.com/anonymous44401/realtime-trains-py/tree/main/examples).
 
 ## Bugs
 ### Fixes:
@@ -409,7 +483,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 ## What's Changed
 
-**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.3.0...v2025.3.1
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2025.3.0...v2025.3.1
 
 
 ## Other Associated Releases
@@ -425,7 +499,7 @@ None
 
 This release introduced a new `get_live` method.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.3.0) for this release.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2025.3.0) for this release.
 
 
 ### Code Changes:  
@@ -476,7 +550,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 ### Other Changes:
 - Added information for `get_live` in the README file.
 - Added new example code for `get_live`.
-    - You can find these [here](https://github.com/realtime-trains-lang/realtime-trains-py/tree/main/examples).
+    - You can find these [here](https://github.com/anonymous44401/realtime-trains-py/tree/main/examples).
 
 ## Bugs
 ### Fixes:
@@ -488,20 +562,20 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - None
 
 ## What's Changed
-* Version 2025.3.0 [BETA 3] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/15
-* Version 2025.3.0 [BETA 2] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/14
-* Version 2025.3.0 [BETA 1] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/13
+* Version 2025.3.0 [BETA 3] Pull Request by @anonymous44401 in https://github.com/anonymous44401/realtime-trains-py/pull/15
+* Version 2025.3.0 [BETA 2] Pull Request by @anonymous44401 in https://github.com/anonymous44401/realtime-trains-py/pull/14
+* Version 2025.3.0 [BETA 1] Pull Request by @anonymous44401 in https://github.com/anonymous44401/realtime-trains-py/pull/13
 
-**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.2.2...v2025.3.0
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2025.2.2...v2025.3.0
 
 
 ## Other Associated Releases
-* [V2025.3.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0)
-* [V2025.3.0 [Release Candidate 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.2)
-* [V2025.3.0 [Release Candidate 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-rc.1)
-* [V2025.3.0 [BETA 3]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.3)
-* [V2025.3.0 [BETA 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.2)
-* [V2025.3.0 [BETA 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.3.0-beta.1)
+* [V2025.3.0](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.3.0)
+* [V2025.3.0 [Release Candidate 2]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.3.0-rc.2)
+* [V2025.3.0 [Release Candidate 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.3.0-rc.1)
+* [V2025.3.0 [BETA 3]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.3.0-beta.3)
+* [V2025.3.0 [BETA 2]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.3.0-beta.2)
+* [V2025.3.0 [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.3.0-beta.1)
 
 
 ----
@@ -513,7 +587,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 This release updated the display order of information in the `get_station` method.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.2.2) for this release.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2025.2.2) for this release.
 
 ### Code Changes:  
 
@@ -532,11 +606,11 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - None
 
 ### Awaiting Allocation:
-- [Bug #10 - Low Efficiency for `get_station`](https://github.com/realtime-trains-lang/realtime-trains-py/issues/10) -- Low priority
+- [Bug #10 - Low Efficiency for `get_station`](https://github.com/anonymous44401/realtime-trains-py/issues/10) -- Low priority
 
 ## What's Changed
 
-**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.2.1...v2025.2.2
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2025.2.1...v2025.2.2
 
 
 ## Other Associated Releases
@@ -552,7 +626,7 @@ None
 
 This release fixed a bug causing departures and arrivals to duplicate on some boards in the `get_station` method.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.2.1) for this release.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2025.2.1) for this release.
 
 ### Code Changes: 
 
@@ -575,11 +649,11 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - Fixed a bug causing departures and arrivals to duplicate on some boards (#12).
 
 ### Awaiting Allocation:
-- [Bug #10 - Low Efficiency for `get_station`](https://github.com/realtime-trains-lang/realtime-trains-py/issues/10) -- Low priority
+- [Bug #10 - Low Efficiency for `get_station`](https://github.com/anonymous44401/realtime-trains-py/issues/10) -- Low priority
 
 ## What's Changed
 
-**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.2.0...v2025.2.1
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2025.2.0...v2025.2.1
 
 
 ## Other Associated Releases
@@ -595,7 +669,7 @@ None
 
 This release introduced a new `get_station` method which returns a combined departure + arrival board.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.2.0) for this release.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2025.2.0) for this release.
 
 ### Code Changes:  
 
@@ -663,7 +737,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 ### Other Changes:
 - Added new example code for simple and complex modes.
-    - You can find these [here](https://github.com/realtime-trains-lang/realtime-trains-py/tree/main/examples)
+    - You can find these [here](https://github.com/anonymous44401/realtime-trains-py/tree/main/examples)
 - Release notes now have a new format.
     - You can see it here.
 - Updated the README file.
@@ -683,23 +757,23 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - Fixed some code formatting bugs.
 
 ### Awaiting Allocation:
-- [Bug #10 - Low Efficiency for `get_station`](https://github.com/realtime-trains-lang/realtime-trains-py/issues/10) -- Low priority
+- [Bug #10 - Low Efficiency for `get_station`](https://github.com/anonymous44401/realtime-trains-py/issues/10) -- Low priority
 
 ## What's Changed
-* Version 2025.2.0 [BETA 3] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/11
-* Version 2025.2.0 [BETA 2] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/9
-* Version 2025.2.0 [BETA 1] Pull Request by @anonymous44401 in https://github.com/realtime-trains-lang/realtime-trains-py/pull/8
+* Version 2025.2.0 [BETA 3] Pull Request by @anonymous44401 in https://github.com/anonymous44401/realtime-trains-py/pull/11
+* Version 2025.2.0 [BETA 2] Pull Request by @anonymous44401 in https://github.com/anonymous44401/realtime-trains-py/pull/9
+* Version 2025.2.0 [BETA 1] Pull Request by @anonymous44401 in https://github.com/anonymous44401/realtime-trains-py/pull/8
 
-**Full Changelog**: https://github.com/realtime-trains-lang/realtime-trains-py/compare/v2025.1.0...v2025.2.0
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2025.1.0...v2025.2.0
 
 
 ## Other Associated Releases
 
-* [V2025.2.0](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0)
-* [V2025.2.0 [Release Candidate 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0-rc.1)
-* [V2025.2.0 [BETA 3]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0-beta.3)
-* [V2025.2.0 [BETA 2]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0-beta.2)
-* [V2025.2.0 [BETA 1]](https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v2025.2.0-beta.1)
+* [V2025.2.0](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.2.0)
+* [V2025.2.0 [Release Candidate 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.2.0-rc.1)
+* [V2025.2.0 [BETA 3]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.2.0-beta.3)
+* [V2025.2.0 [BETA 2]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.2.0-beta.2)
+* [V2025.2.0 [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2025.2.0-beta.1)
 
 
 -----
@@ -711,7 +785,7 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 
 This release introduced realtime-trains-py for the first time.
 
-Check out the [source code](https://github.com/realtime-trains-lang/realtime-trains-py/tree/v2025.1.0) for this release.
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2025.1.0) for this release.
 
 ### Code Changes:
 - **New features**
@@ -752,4 +826,4 @@ Check out the [source code](https://github.com/realtime-trains-lang/realtime-tra
 - None
 
 ## What's Changed
-* https://github.com/realtime-trains-lang/realtime-trains-py/releases/tag/v1.1.10-beta
+* https://github.com/anonymous44401/realtime-trains-py/releases/tag/v1.1.10-beta
