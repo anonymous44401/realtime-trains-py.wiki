@@ -65,10 +65,10 @@ Make sure you read the [documentation](https://github.com/anonymous44401/realtim
 realtime-trains-py error:
 The time you provided didn't meet the requirements or fall into a valid range. 
 Given: "{invalid_item}" 
-Expected: HHMM format (like "1800").
+Expected: HHMM or HH:MM format (like "1800" or "18:00")..
 ```
 
-This error means that the time you provided was not valid. Your time should be provided in the form HHMM.
+This error means that the time you provided was not valid. Your time should be provided in the form HHMM or HH:MM.
 
 Make sure you read the [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) if you're unsure.
 
