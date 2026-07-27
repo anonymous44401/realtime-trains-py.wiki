@@ -4,7 +4,7 @@ Depending on how you want to run the package, there are a few things that you ne
 
 ### Let's get started!
 
-Before you start, you need to make sure the package is installed on your machine. Make sure you're running the latest version for the most optimised experience. You'll also need a compatible version of python. **realtime-trains-py** is compatible with Python 3.8 and newer. Python 3.14 is recommended for the best experience.
+Before you start, you need to make sure the package is installed on your machine. Make sure you're running the latest version for the most optimised experience. You'll also need a compatible version of python. **realtime-trains-py** is compatible with Python 3.10 and newer. Python 3.14 is recommended for the best experience.
 
 To install, simply run:
 ```
@@ -13,7 +13,6 @@ py -m pip install --upgrade realtime-trains-py
 You can run this in your terminal.
 
 Some external required packages will be automatically installed when you install `realtime-trains-py`. These include:
-- **NEW**: alive-progress
 - requests
 - tabulate
 

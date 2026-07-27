@@ -65,7 +65,7 @@ Make sure you read the [documentation](https://github.com/anonymous44401/realtim
 realtime-trains-py error:
 The time you provided didn't meet the requirements or fall into a valid range. 
 Given: "{invalid_item}" 
-Expected: HHMM or HH:MM format (like "1800" or "18:00")..
+Expected: HHMM or HH:MM format (like "1800" or "18:00").
 ```
 
 This error means that the time you provided was not valid. Your time should be provided in the form HHMM or HH:MM.
@@ -78,10 +78,10 @@ Make sure you read the [documentation](https://github.com/anonymous44401/realtim
 realtime-trains-py error:
 The TIPLOC you provided didn't meet the requirements or fall into a valid range. 
 Given: "{invalid_item}" 
-Expected: A string with length 4-7 characters (like "KNGX" or "CLPHMJN").
+Expected: A string with length 3-7 characters (like "KNGX" or "CLPHMJN").
 ```
 
-This error means that the TIPLOC you provided was not valid. Your TIPLOC should have between 4 and 7 characters.
+This error means that the TIPLOC you provided was not valid. Your TIPLOC should have between 3 and 7 characters.
 
 Make sure you read the [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) if you're unsure.
 
@@ -91,10 +91,10 @@ Make sure you read the [documentation](https://github.com/anonymous44401/realtim
 realtime-trains-py error:
 The Service UID you provided didn't meet the requirements or fall into a valid range. 
 Given: "{invalid_item}"
-Expected: A string with 5 digits (starting with a capital letter in some cases) (like "A12345" or "12345").
+Expected: A string with 5 digits, preceded with a capital letter in most cases. (like "A12345" or "12345").
 ```
 
-This error means that the Service UID you entered was not valid. The Service UID should be a 6-character string and should start with one letter (not case-sensitive) followed by five integers. For example: G54072. The package will return the error shown above if you provide the headcode (eg 9J35). Due to API limitations, Service UIDs must be provided instead.
+This error means that the Service UID you entered was not valid. The Service UID should be a 5- or 6-character string and should start with one letter - in most cases (not case-sensitive). A TIPLOC always has five integers. For example: G54072 or 99660. The package will return the error shown above if you provide the headcode (eg 9J35). Due to API limitations, Service UIDs must be provided instead.
 
 Make sure you read the [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) if you're unsure.
 
