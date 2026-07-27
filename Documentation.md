@@ -168,7 +168,7 @@ London Kings Cross: 08:22
 ---
 
 ## Get Live
-The `get_live` method displays a live departure board for the specified tiploc. The board will automatically update every minute, on the minute, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board. 
+The `get_live` method displays a live departure board for the specified tiploc. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board. 
 
 The `get_live` method takes up to 2 arguments. These are:
 

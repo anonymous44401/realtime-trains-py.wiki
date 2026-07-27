@@ -21,7 +21,7 @@ Here's what you can explore in this wiki:
 - [**Release Notes**](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes): An in-depth summary of the key changes and new features in each release.
 
 ---
-### Latest Wiki Updates 2027.1.1 (#W029)
+### Latest Wiki Updates 2027.1.2 (#W030)
 - Updated older documentation containing incorrect information
 
 

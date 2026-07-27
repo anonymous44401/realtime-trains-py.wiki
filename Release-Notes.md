@@ -3,6 +3,7 @@
 ## 2026 Releases 
 | Version        | Description | Date |
 |----------------|-------------|------|
+| [2027.1.2](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202712) | Updated `get_live` refresh time | 27/07/2026 |
 | [2027.1.1](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202711) | Minor performance improvements | 12/07/2026 |
 | [2027.1.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202710) | Introduced full support for the Next Generation Realtime Trains API | 03/06/2026 |
 
@@ -27,6 +28,47 @@ For those that like to keep up with the latest features, our beta and release ca
 Release notes for beta and release candidate releases can be found in the [release notes](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes) section in the repository.
 
 Check out the [roadmap](https://github.com/anonymous44401/realtime-trains-py/wiki/Roadmap) to see what's coming to realtime-trains-py in the future.
+
+---
+
+# Version 2027.1.2
+
+## Release Notes
+
+**Version 2027.1.2** (Launched on 27/07/2026 for all modes).
+
+This release updated the refresh frequency of the `get_live` method.
+
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2027.1.2) for this release.
+
+### Code Changes:  
+    
+- Code Enhancements
+    - Updated refresh frequency for `get_live`: now every **90 seconds** instead of every 60 seconds.
+
+- Refactoring
+    - Improved internal file structure
+
+### Wiki Changes:
+- Updated older documentation containing the wrong information
+
+### Other Changes:
+- None
+
+
+## Bugs
+### Fixes: 
+- None
+
+### Awaiting Allocation:
+- None
+
+## What's Changed
+
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2027.1.1...v2027.1.2
+
+## Other associated releases  
+- None
 
 ---
 

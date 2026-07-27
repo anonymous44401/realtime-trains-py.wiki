@@ -41,11 +41,6 @@ Formed of 8 coaches
 This feature is currently in development and is expected to be released in Autumn 2026.
 
 ---
-### Improved file structure across the project
-A backend cleanup project that will involve reorganising files and folders into more logical locations for better accessibility.
-
-This wouldn't alter much (if any) frontend.
-
 
 ## Coming further down the line
 
