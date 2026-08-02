@@ -3,6 +3,7 @@
 ## 2026 Releases 
 | Version        | Description | Date |
 |----------------|-------------|------|
+| [2027.2.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202720) | This release introduced the `watch_service` and `lookup` features | xx/xx/2026 |
 | [2027.1.2](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202712) | Updated `get_live` refresh time | 27/07/2026 |
 | [2027.1.1](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202711) | Minor performance improvements | 12/07/2026 |
 | [2027.1.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202710) | Introduced full support for the Next Generation Realtime Trains API | 03/06/2026 |
@@ -23,11 +24,77 @@
 
 
 ---
-For those that like to keep up with the latest features, our beta and release candidate releases will be published to the realtime-trains-py Test PyPi. Check it out [here](https://test.pypi.org/project/realtime-trains-py/).
+For those that like to keep up with the latest features, our beta and release candidate releases are published to the realtime-trains-py Test PyPi. Check it out [here](https://test.pypi.org/project/realtime-trains-py/).
 
 Release notes for beta and release candidate releases can be found in the [release notes](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes) section in the repository.
 
 Check out the [roadmap](https://github.com/anonymous44401/realtime-trains-py/wiki/Roadmap) to see what's coming to realtime-trains-py in the future.
+
+---
+
+# Version 2027.2.0
+
+## DRAFT Release Notes - NOT FINAL
+
+**Version 2027.2.0** (Launched on xx/xx/2026 for all modes).
+
+This release introduced the `watch_service` and `lookup` features. 
+
+Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2027.2.0) for this release.
+
+### Code Changes:  
+
+- **New features**
+    - **NEW** Watch Service method [Check out the documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#watch-service)
+    - **NEW** Lookup station method 
+    - Added three customisation options for Watch Service:
+        - **LCD** (Liquid Crystal Display) - default
+        - **DMI (Yellow)** (Display Machine Interface - Yellow) 
+        - **DMI (White)** (Display Machine Interface - White)
+    - **[BETA]** Added the `raw` argument for selected methods
+
+    [Check out the updated documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#watch-service)
+    
+- Code Enhancements
+    - Added a format dictionary for `get_live` and `watch_service`
+
+- Error Handling
+    - Added a new `TooManuArguments` [error](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors)
+
+- Performance Improvements
+    - Implemented data classes for faster access
+    - Removed some duplicated code
+
+- Refactoring
+    - Minor code + formatting updates
+    - Updated example code and example data
+    - Updated some comments
+    - Updated type notation
+
+### Wiki Changes:
+- Added new documentation for `lookup` and `watch_service`
+- Updated complexity documentation
+- Updated documentation for `get_departures` and `get_service`
+- Various QOL updates to the wiki
+- Various readability updates to documentation
+- Various spelling & grammar changes
+
+### Other Changes:
+- Updated example code
+- Updated supported versions
+
+## Bugs
+### Fixes: 
+
+### Awaiting Allocation:
+- None
+
+## What's Changed
+
+**Full Changelog**:<!-- https://github.com/anonymous44401/realtime-trains-py/compare/v2027.1.2...v2027.2.0 -->
+
+## Other associated releases  
+- [Version 2027.2.- [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.0-beta.1)
 
 ---
 

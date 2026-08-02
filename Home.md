@@ -21,9 +21,22 @@ Here's what you can explore in this wiki:
 - [**Release Notes**](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes): An in-depth summary of the key changes and new features in each release.
 
 ---
-### Latest Wiki Updates 2027.1.2 (#W030)
-- Updated older documentation containing incorrect information
+> [!WARNING]
+>
+> The wiki has been updated for the changes in version 2027.2.0 [BETA], however none of these changes are in a stable version yet. New changes are clearly marked with `VERSION 2027.2.0 [BETA]`.
+>
+> The draft release notes for version 2027.2.0 are available. The release notes are **not** final and subjects to change.
+>
+> Do not attempt to use any of the new features in stable versions of realtime-trains-py!
 
+
+### Latest Wiki Updates `VERSION 2027.2.0 [BETA]` (#W031)
+- Added new documentation for `lookup` and `watch_service`
+- Updated complexity documentation
+- Updated documentation for `get_departures` and `get_service`
+- Various QOL updates to the wiki
+- Various readability updates to documentation
+- Various spelling & grammar changes
 
 ### How to Contribute  
 This wiki thrives on community collaboration! If you spot an issue, have suggestions, or want to contribute examples or tutorials, feel free to submit a [pull request](https://github.com/anonymous44401/realtime-trains-py/pulls) or [open an issue](https://github.com/anonymous44401/realtime-trains-py/issues) on our [repository](https://github.com/anonymous44401/realtime-trains-py).  

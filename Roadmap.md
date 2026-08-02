@@ -3,42 +3,33 @@
 You can suggest features by [creating an issue](https://github.com/anonymous44401/realtime-trains-py/issues) and adding the enhancement tag.
 
 ## Coming in the next few months:
-### New `watch_service` feature 
-This feature will be similar to `get_live`, except it'll show you the live information for any service. 
+### Complexity per Method
 
-Preview:
+We've already started to roll out a trial for complexity per method in the form of the `raw` argument in `get_departures`.
+
+It'll work like the below snippet:
+```py
+rtt.get_departures(
+  tiploc = "KNGX",
+  filter_to = "PBRO",
+  raw = True
+)
 ```
-03:23 Peterborough to London King's Cross
-  │ 
-  ├─ 03:23 Peterborough (P1)
-  │ 
-  ├─ 03:38 Huntingdon (P2)
-  │
-  ├─ 03:45 St Neots (P4)
-  │ 
-  ├─ 03:53 Sandy (P1)
-  │ 
-  ├─ 03:57 Biggleswade (P1)
-  │ 
-  ├─ 04:02 Arlesey (P1)
-  │ 
-  ├─ 04:11 Hitchin (P1)
-  │ 
-  ▼  04:17 Stevenage (P1) 
-  │
-  ├─ 04:45 Finsbury Park (P1)
-  │ 
-  ╰─ 04:51 London King's Cross (P1)
 
-             
-Operated by Thameslink
-Formed of 8 coaches
+Instead of having to completely reset your complexity for each request, you can now specify if you'd like raw data - a new .json file - per method. 
 
-04:16:17
-```
-> Not final product - will feature colours
+You can still use `complexity = "{YOUR_CHOICE}"`, but if you use `complexity = "complex"` this will set the complexity *globally*. If you send a request with `raw = False`, the complex mode will take precedence and overrule it. 
 
-This feature is currently in development and is expected to be released in Autumn 2026.
+However, if you use `complexity = "simple"` or `complexity = "simple_normal"` and then send a request with `raw = False`, the raw will take precedence and overrule it. 
+
+This is still an experimental feature, so any feedback would be greatly appreciated.
+
+|  Complexity            |  Precedence  |
+|------------------------|--------------|
+| `complexity="complex"` | 1 (Highest)  |
+| `raw=True`             | 2            |
+| `raw=False`            | 3            |
+| `complexity="simple"`  | 4 (Lowest)   | 
 
 ---
 
@@ -59,9 +50,8 @@ Other bits on the roadmap:
 - Automated tests 
 - Better file management for complex mode
 - CLI support
-- Complexity per method
 - More API features (such as Network Rail specific endpoints)
 - Reimplementation of `get_arrivals` and `get_station`
-- Station lookup to find CRS and vice versa
+- **NEW** Support for detailed and allocation data filtering
 
 A few of the above features will come once `realtime-trains-rs` releases.

@@ -58,6 +58,25 @@ For those who appreciate the full complexity of the railway data ecosystem and a
 
 To use complex mode, use `complexity="complex"` in your initialising code.
 
+#### TRIAL PERIOD - `VERSION 2027.2.0 [BETA]`
+
+We're currently trialling a new *complexity per method* initiative which allows you select a specific complexity for each method. This is available for `get_departures` and `get_service`. You can add `raw=True` like below:
+```python
+rtt.get_departures(
+    tiploc = "KNGX",
+    raw = True
+)
+
+rtt.get_service(
+    service_uid = "G54072",
+    raw = True
+)
+```
+
+More information about this can be found on the roadmap.
+
+---
+
 
 ## Formatting
 

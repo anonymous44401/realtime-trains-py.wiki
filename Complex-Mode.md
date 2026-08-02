@@ -41,6 +41,26 @@ rtt = RealtimeTrainsPy(
 > [!CAUTION]
 > Keep your request token private.
 
+---
+#### TRIAL PERIOD - `VERSION 2027.2.0 [BETA]`
+
+We're currently trialling a new *complexity per method* initiative which allows you select a specific complexity for each method. This is available for `get_departures` and `get_service`. You can add `raw=True` like below:
+```python
+rtt.get_departures(
+    tiploc = "KNGX",
+    raw = True
+)
+
+rtt.get_service(
+    service_uid = "G54072",
+    raw = True
+)
+```
+
+More information about this can be found on the roadmap.
+
+---
+
 Once you've done this, you can run your file to make sure you don't run into any errors. If you run into any errors, check out the [errors page](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors) to find a solution to them.
 
 When you run complex mode for the first time, you'll see a new folder appear called `realtime_trains_py_data`. Don't worry though - this is intentional. The package saves all your API requests in this folder, giving you easy access to your data.

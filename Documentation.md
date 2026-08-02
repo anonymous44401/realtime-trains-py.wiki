@@ -12,7 +12,7 @@
 ## Get Departures
 The `get_departures` method returns the departures and arrivals for the station you specified. 
 
-The `get_departures` method takes up to 6 arguments. These are:
+The `get_departures` method takes up to 7 arguments. These are:
 
 - `tiploc` (Timing point location code) (a string) - like "KNGX"
 - `filter_from` (a string) - like "STEVNGE"
@@ -20,10 +20,13 @@ The `get_departures` method takes up to 6 arguments. These are:
 - `date` (a string) - like "2024-11-16"
 - `rows` (an integer) - like 15
 - `time` (a string) - like "1250" or "12:50"
+- **TRIAL** `raw` (a boolean) - like "True" or "False"
 
-A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `date` and `rows`<sup>1</sup> arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API. 
+A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `date`, `rows`<sup>1</sup> and `raw` arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API. 
 
 The time you pass into the function should be a string of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, you can enter "1655" or "16:55".
+
+`raw` is similar to selecting `complexity="complex"`. [Read the complex mode documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity#complex-mode).
 
 Here is one request you could provide:
 ```py
@@ -206,6 +209,103 @@ Calling at: Cambridge, Stansted Airport
 17:00 Peterborough 1 On time
      16:52:30
 ```
+
+---
+
+## Watch Service - `VERSION 2027.2.0 [BETA]`
+The `watch_service` method displays a live service board for the specified service. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board. 
+
+The `watch_service` method takes up to 2 arguments. These are:
+
+- `service_uid` (Timing point location code) (a string) - like "KNGX"
+- `mode` (a string) - like "LCD"
+
+The `service_uid` argument is mandatory.
+The `mode` argument is optional.
+
+Types of mode:
+- **LCD** (Liquid Crystal Display) 
+    - A board style that uses a variety of colours for different information on the board. This is the default mode if not provided. Use `mode="LCD"`.
+- **DMI (Yellow)** (Display Machine Interface) 
+    - A board style that shows all text in yellow. Use `mode="DMI_yellow"`.
+- **DMI (White)** (Display Machine Interface) 
+    - A board style that shows all text in white. Use `mode="DMI_white"`.
+
+The departure board will **run infinitely** until there is a connection error or you close the board by pressing Ctrl + C.
+
+Your request token expires after approximately 20 minutes. realtime-trains-py will automatically generate a new one when it expires.
+
+Here are some requests you could provide:
+```py
+watch_service(service_uid="W84807") # Live service board for W84807.
+
+watch_service(service_uid="W84807", mode="DMI_white") # Live service board for W84807 - DMI White mode.
+```
+
+And here's the example output for watching W84807:
+```
+W84807: 11:54 Liverpool Lime Street to Hull
+  │
+  ├─ 11:54 Cancelled Liverpool Lime Street P3 
+  │
+  ├─ 12:06 Cancelled Lea Green P1 
+  │
+  ├─ 12:30 Cancelled Manchester Victoria P4 
+  │
+  ├─ 12:40 Cancelled Stalybridge P4 
+  │
+  ├─ 13:01 Cancelled Huddersfield P3 
+  │
+  ├─ 13:27 Cancelled Leeds P15 
+  │
+  ├─ 13:50 Cancelled Selby P1 
+  │
+  ├─ 14:11 Cancelled Brough P1 
+  │
+  ╰─ 14:25 Cancelled Hull P5 
+
+Operated by Transpennine Express
+
+         14:00:00
+```
+
+## Lookup - `VERSION 2027.2.0 [BETA]`
+The `lookup` feature allows you to find the CRS codes and TIPLOCs of a given location as well as find the location(s) of a given CRS code or TIPLOC.
+
+The `lookup` method takes one or zero arguments. These are:
+
+- `code` (a string) - like "KNGX" or "KGX"
+- `location` (a string) - like "London Kings Cross"
+
+You can **only** provide one argument of the above arguments. Valid implementations are shown below:
+
+```python
+# Creates a file called `locations_ungrouped_data.json` .
+# The file contains all CRS codes and TIPLOCs across the UK.
+rtt.lookup() 
+
+
+# Prints a list of locations for "KGX"
+rtt.lookup(
+    code = "KGX"
+)
+
+# Prints a list of CRS codes and/or TIPLOCs for "London Kings Cross"
+rtt.lookup(
+    location = "London Kings Cross"
+)
+```
+
+> [!WARNING]
+> ### Invalid Implementation
+>
+> This implementation will return a `TooManyArguments` error
+> ```python
+> rtt.lookup(
+>    location = "London Kings Cross"
+>    code = "KGX"
+>)
+>```
 
 ## Footnotes
 
