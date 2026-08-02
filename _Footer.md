@@ -4,4 +4,4 @@ All of our data is kindly provided by [Realtime Trains](https://www.realtimetrai
 
 ### Wiki version: #W031 | xx/08/2026
 
-[anonymous44401](https://github.com/anonymous44401) ● [realtime-trains-py](https://github.com/anonymous44401/realtime-trains-py) <!-- ● [realtime-trains-rs](https://github.com/anonymous44401/link-soon) -->
+[anonymous44401](https://github.com/anonymous44401) ● [Discord](https://discord.gg/Kv2FAn7SVf) ● [realtime-trains-py](https://github.com/anonymous44401/realtime-trains-py) <!-- ● [realtime-trains-rs](https://github.com/anonymous44401/link-soon) -->
