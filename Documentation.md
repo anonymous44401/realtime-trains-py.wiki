@@ -1,16 +1,20 @@
 # Documentation
 
 ## Contents
-| Method | Description |
-|--------|-------------|
-| [Get Departures](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#get-departures) | Get the departures for a given station. |
-| [Get Service](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#get-service) | Get the service information for a given service. |
-| [Get Live](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#get-live) | Get a live departure board for a given station. |
-| [Watch Service](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#watch-service) | Coming Autumn 2026 |
 
+| Method                                                                                                             | Description                                                        |
+| ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| [Get Departures](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#get-departures)           | Get the departures for a given station.                            |
+| [Get Service](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#get-service)                 | Get the service information for a given service.                   |
+| [Get Live](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#get-live)                       | Get a live departure board for a given station.                    |
+| [Get Live Async](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#get-live-async)           | Get a live departure board for a given station (async version).    |
+| [Watch Service](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#watch-service)             | Get a live service board for a given service.                      |
+| [Watch Service Async](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#watch-service-async) | Get a live service board for a given service (async version).      |
+| [Lookup](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#lookup)                           | Find codes of a given location & find location(s) of a given code. |
 
 ## Get Departures
-The `get_departures` method returns the departures and arrivals for the station you specified. 
+
+The `get_departures` method returns the departures and arrivals for the station you specified.
 
 The `get_departures` method takes up to 7 arguments. These are:
 
@@ -20,15 +24,16 @@ The `get_departures` method takes up to 7 arguments. These are:
 - `date` (a string) - like "2024-11-16"
 - `rows` (an integer) - like 15
 - `time` (a string) - like "1250" or "12:50"
-- **TRIAL** `raw` (a boolean) - like "True" or "False"
+- `raw` (a boolean) - like "True" or "False"
 
-A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `date`, `rows`<sup>1</sup> and `raw` arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API. 
+A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `date`, `rows`<sup>1</sup> and `raw` arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API.
 
 The time you pass into the function should be a string of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, you can enter "1655" or "16:55".
 
-`raw` is similar to selecting `complexity="complex"`. [Read the complex mode documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Complexity#complex-mode).
+`raw` is also optional and will default to `False` if left blank.
 
 Here is one request you could provide:
+
 ```py
 get_departures(tiploc="KNGX", filter_to="STEVNGE", date="2024-11-16", time="1250", rows=20)
 ```
@@ -36,9 +41,9 @@ get_departures(tiploc="KNGX", filter_to="STEVNGE", date="2024-11-16", time="1250
 This request will return **up to** 20 rows of departures for London King's Cross (KNGX) on 16-11-2024 around 12:50, provided they call at Stevenage (STEVNGE).
 
 > [!TIP]
-> 
+>
 > In the `tiploc`, `filter_to` and `filter_from` fields, station CRS _(Computer Reservation System)_ codes **can** be provided instead of a TIPLOC _(Timing Point Location)_ code.
-> 
+>
 > A list of TIPLOC and CRS codes can be found [here](http://www.railwaycodes.org.uk/crs/crs0.shtm). This site is **not** managed by anonymous44401.
 
 ### Data Extraction - Normal Mode
@@ -46,19 +51,21 @@ This request will return **up to** 20 rows of departures for London King's Cross
 To get departure data out of the objects, you'll need to iterate through them. Remember you can only do this if you're using normal mode.
 
 Each request you make will return an object, with the following attributes:
+
 - **.location** - _The requested location_
 - **.board** - _The contents of the departure board_
-    - **.scheduled_arrival** - _The arrival time of the service according to the timetable_
-    - **.scheduled_departure** - _The departure time of the service according to the timetable_
-    - **.terminus** - _The terminus of the service_
-    - **.origin** - _The origin of the service_
-    - **.platform** - _The platform the service will depart from_
-    - **.expected_arrival** - _The expected arrival time of the service_
-    - **.expected_departure** - _The expected departure time of the service_
-    - **.service_uid** - _The Unique ID of the service_
-    - **.coaches** - _The number of coaches the service has_
+  - **.scheduled_arrival** - _The arrival time of the service according to the timetable_
+  - **.scheduled_departure** - _The departure time of the service according to the timetable_
+  - **.terminus** - _The terminus of the service_
+  - **.origin** - _The origin of the service_
+  - **.platform** - _The platform the service will depart from_
+  - **.expected_arrival** - _The expected arrival time of the service_
+  - **.expected_departure** - _The expected departure time of the service_
+  - **.service_uid** - _The Unique ID of the service_
+  - **.coaches** - _The number of coaches the service has_
 
 For example, to get the terminus of each service the following code can be implemented:
+
 ```py
 departures = get_departures(tiploc="KNGX", filter_to="STEVNGE")
 
@@ -70,6 +77,7 @@ for service in departures.board:
 ```
 
 And here's the example output for the above code:
+
 ```
 Departures for London Kings Cross:
 
@@ -94,16 +102,19 @@ Harrogate
 ---
 
 ## Get Service
-The `get_service` method returns the information for the specified service. 
+
+The `get_service` method returns the information for the specified service.
 
 The `get_service` method takes up to 2 arguments. These are:
 
 - `service_uid` (a string) - like "G54072"
-- `date` (a string) - like "2024-11-16" 
+- `date` (a string) - like "2024-11-16"
+- `raw` (a boolean) - like "True" or "False"
 
-A `service_uid` is required. The `date` argument is optional; it will default to the current date if left blank.
+A `service_uid` is required. The `date` argument is optional; it will default to the current date if left blank. `raw` is also optional and will default to `False` if left blank.
 
 Here is one request you could provide:
+
 ```py
 get_service(service_uid="G54072", date="2024-11-16")
 ```
@@ -115,27 +126,28 @@ This request will return the service information for G54072 on 16-11-2024.
 To get service data out of the objects, you'll need to iterate through them. You can only do this if you're using normal mode.
 
 Each request you make will return an object, with the following attributes:
-- **.service_uid** - _The Unique ID of the service_ 
-- **.operator** - _The operator of the service_ 
+
+- **.service_uid** - _The Unique ID of the service_
+- **.operator** - _The operator of the service_
 - **.origin** - _The origin of the service_
 - **.destination** - _The destination of the service_
 - **.calling_points** - _A list of calling point objects._
-    - **.stop_name** - _The name of this stop_ 
-    - **.scheduled_arrival** - _The arrival time of the service according to the timetable_
-    - **.expected_arrival** - _The expected arrival time of the service_
-    - **.platform** - _The platform the service will depart from_
-    - **.line** - _The line the train will be taking_ 
-    - **.scheduled_departure** - _The departure time of the service according to the timetable_
-    - **.expected_departure** - _The expected departure time of the service_
-    - **.coaches** - _The number of coaches the service has_<sup>2</sup>
+  - **.stop_name** - _The name of this stop_
+  - **.scheduled_arrival** - _The arrival time of the service according to the timetable_
+  - **.expected_arrival** - _The expected arrival time of the service_
+  - **.platform** - _The platform the service will depart from_
+  - **.line** - _The line the train will be taking_
+  - **.scheduled_departure** - _The departure time of the service according to the timetable_
+  - **.expected_departure** - _The expected departure time of the service_
+  - **.coaches** - _The number of coaches the service has_<sup>2</sup>
 - **.start_time** - _The start time of the service according to the timetable_
 - **.end_time** - _The end time of the service according to the timetable_
 - **.coaches** - _The number of coaches the service has_<sup>2</sup>
 
-
 You should iterate through the calling points to get the data out of the objects.
 
 For example, to get the calling points of each service the following code can be implemented:
+
 ```py
 service_details = get_service(service_uid="W23502")
 
@@ -145,10 +157,11 @@ for calling_point in service_details.calling_points:
 ```
 
 And here's the example output for the above code:
+
 ```
 Service: W23502
 
-Cambridge: 
+Cambridge:
 Foxton: 07:05
 Shepreth: 07:08
 Meldreth: 07:11
@@ -171,7 +184,8 @@ London Kings Cross: 08:22
 ---
 
 ## Get Live
-The `get_live` method displays a live departure board for the specified tiploc. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board. 
+
+The `get_live` method displays a live departure board for the specified tiploc. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
 
 The `get_live` method takes up to 2 arguments. These are:
 
@@ -182,18 +196,20 @@ The `tiploc` argument is mandatory.
 The `mode` argument is optional.
 
 Types of mode:
-- **LCD** (Liquid Crystal Display) 
-    - A board style that uses a variety of colours for different information on the board. This is the default mode if not provided. Use `mode="LCD"`.
-- **DMI (Yellow)** (Display Machine Interface) 
-    - A board style that shows all text in yellow. Use `mode="DMI_yellow"`.
-- **DMI (White)** (Display Machine Interface) 
-    - A board style that shows all text in white. Use `mode="DMI_white"`.
+
+- **LCD** (Liquid Crystal Display)
+  - A board style that uses a variety of colours for different information on the board. This is the default mode if not provided. Use `mode="LCD"`.
+- **DMI (Yellow)** (Display Machine Interface)
+  - A board style that shows all text in yellow. Use `mode="DMI_yellow"`.
+- **DMI (White)** (Display Machine Interface)
+  - A board style that shows all text in white. Use `mode="DMI_white"`.
 
 The departure board will **run infinitely** until there is a connection error or you close the board by pressing Ctrl + C.
 
 Your request token expires after approximately 20 minutes. realtime-trains-py will automatically generate a new one when it expires.
 
 Here are some requests you could provide:
+
 ```py
 get_live(tiploc="ELYY") # Live board for Ely.
 
@@ -201,6 +217,7 @@ get_live(tiploc="PBRO", mode="DMI_yellow") # Live board for Peterborough - DMI Y
 ```
 
 And here's the example output for the Live Board for Ely:
+
 ```
 Ely Live:
 16:54 Stansted Airport 2 On time
@@ -212,8 +229,71 @@ Calling at: Cambridge, Stansted Airport
 
 ---
 
+## Get Live Async
+
+The `get_live_async` method displays a live departure board for the specified tiploc. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
+
+The `get_live_async` method takes up to 2 arguments. These are:
+
+- `tiploc` (Timing point location code) (a string) - like "KNGX"
+- `mode` (a string) - like "LCD"
+
+The `tiploc` argument is mandatory.
+The `mode` argument is optional.
+
+Types of mode:
+
+- **LCD** (Liquid Crystal Display)
+  - A board style that uses a variety of colours for different information on the board. This is the default mode if not provided. Use `mode="LCD"`.
+- **DMI (Yellow)** (Display Machine Interface)
+  - A board style that shows all text in yellow. Use `mode="DMI_yellow"`.
+- **DMI (White)** (Display Machine Interface)
+  - A board style that shows all text in white. Use `mode="DMI_white"`.
+
+The departure board will **run infinitely** until there is a connection error or you close the board by pressing Ctrl + C.
+
+Your request token expires after approximately 20 minutes. realtime-trains-py will automatically generate a new one when it expires.
+
+Since this method uses async, you'll need to import `asyncio` when you start your file:
+
+```py
+import asyncio
+```
+
+Here are some requests you could provide:
+
+```py
+await get_live(tiploc="ELYY") # Live board for Ely.
+
+await get_live(tiploc="PBRO", mode="DMI_yellow") # Live board for Peterborough - DMI Yellow mode.
+```
+
+And here's the example output for the Live Board for Ely:
+
+```
+Ely Live:
+16:54 Stansted Airport 2 On time
+Calling at: Cambridge, Stansted Airport
+16:56 Kings Lynn 1 On time
+17:00 Peterborough 1 On time
+     16:52:30
+```
+
+### Why Use Async
+
+The `get_live-async` method retrieves real-time departure information, which involves making requests that can take time to complete. Using asynchronous programming allows `realtime-trains-py` to perform these requests without blocking the rest of the program while it waits for a response.
+
+The async method allows the departure data to be requested in a non-blocking way, while await pauses that specific operation until the response is available without stopping other asynchronous tasks from running.
+
+This is useful for `get_live_async` because the method refreshes the departure board every 90 seconds. If requests were performed synchronously, the application could become unresponsive while waiting for the API to respond. With asynchronous execution, `realtime-trains-py` can remain responsive and continue performing other tasks while the data is being retrieved.
+
+Separating the asynchronous functionality into its own method also improves the structure of the program. The method is responsible for retrieving the latest departure information, while other parts of the application can focus on processing and displaying that information.
+
+---
+
 ## Watch Service - `VERSION 2027.2.0 [BETA]`
-The `watch_service` method displays a live service board for the specified service. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board. 
+
+The `watch_service` method displays a live service board for the specified service. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
 
 The `watch_service` method takes up to 2 arguments. These are:
 
@@ -224,18 +304,20 @@ The `service_uid` argument is mandatory.
 The `mode` argument is optional.
 
 Types of mode:
-- **LCD** (Liquid Crystal Display) 
-    - A board style that uses a variety of colours for different information on the board. This is the default mode if not provided. Use `mode="LCD"`.
-- **DMI (Yellow)** (Display Machine Interface) 
-    - A board style that shows all text in yellow. Use `mode="DMI_yellow"`.
-- **DMI (White)** (Display Machine Interface) 
-    - A board style that shows all text in white. Use `mode="DMI_white"`.
+
+- **LCD** (Liquid Crystal Display)
+  - A board style that uses a variety of colours for different information on the board. This is the default mode if not provided. Use `mode="LCD"`.
+- **DMI (Yellow)** (Display Machine Interface)
+  - A board style that shows all text in yellow. Use `mode="DMI_yellow"`.
+- **DMI (White)** (Display Machine Interface)
+  - A board style that shows all text in white. Use `mode="DMI_white"`.
 
 The departure board will **run infinitely** until there is a connection error or you close the board by pressing Ctrl + C.
 
 Your request token expires after approximately 20 minutes. realtime-trains-py will automatically generate a new one when it expires.
 
 Here are some requests you could provide:
+
 ```py
 watch_service(service_uid="W84807") # Live service board for W84807.
 
@@ -243,33 +325,116 @@ watch_service(service_uid="W84807", mode="DMI_white") # Live service board for W
 ```
 
 And here's the example output for watching W84807:
+
 ```
 W84807: 11:54 Liverpool Lime Street to Hull
   │
-  ├─ 11:54 Cancelled Liverpool Lime Street P3 
+  ├─ 11:54 Cancelled Liverpool Lime Street P3
   │
-  ├─ 12:06 Cancelled Lea Green P1 
+  ├─ 12:06 Cancelled Lea Green P1
   │
-  ├─ 12:30 Cancelled Manchester Victoria P4 
+  ├─ 12:30 Cancelled Manchester Victoria P4
   │
-  ├─ 12:40 Cancelled Stalybridge P4 
+  ├─ 12:40 Cancelled Stalybridge P4
   │
-  ├─ 13:01 Cancelled Huddersfield P3 
+  ├─ 13:01 Cancelled Huddersfield P3
   │
-  ├─ 13:27 Cancelled Leeds P15 
+  ├─ 13:27 Cancelled Leeds P15
   │
-  ├─ 13:50 Cancelled Selby P1 
+  ├─ 13:50 Cancelled Selby P1
   │
-  ├─ 14:11 Cancelled Brough P1 
+  ├─ 14:11 Cancelled Brough P1
   │
-  ╰─ 14:25 Cancelled Hull P5 
+  ╰─ 14:25 Cancelled Hull P5
 
 Operated by Transpennine Express
 
          14:00:00
 ```
 
+---
+
+## Watch Service Async - `VERSION 2027.2.0 [BETA]`
+
+The `watch_service_async` method displays a live service board for the specified service. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
+
+The `watch_service` method takes up to 2 arguments. These are:
+
+- `service_uid` (Timing point location code) (a string) - like "KNGX"
+- `mode` (a string) - like "LCD"
+
+The `service_uid` argument is mandatory.
+The `mode` argument is optional.
+
+Types of mode:
+
+- **LCD** (Liquid Crystal Display)
+  - A board style that uses a variety of colours for different information on the board. This is the default mode if not provided. Use `mode="LCD"`.
+- **DMI (Yellow)** (Display Machine Interface)
+  - A board style that shows all text in yellow. Use `mode="DMI_yellow"`.
+- **DMI (White)** (Display Machine Interface)
+  - A board style that shows all text in white. Use `mode="DMI_white"`.
+
+The departure board will **run infinitely** until there is a connection error or you close the board by pressing Ctrl + C.
+
+Your request token expires after approximately 20 minutes. realtime-trains-py will automatically generate a new one when it expires.
+
+Since this method uses async, you'll need to import `asyncio` when you start your file:
+
+```py
+import asyncio
+```
+
+Here are some requests you could provide:
+
+```py
+await watch_service(service_uid="W84807") # Live service board for W84807.
+
+await watch_service(service_uid="W84807", mode="DMI_white") # Live service board for W84807 - DMI White mode.
+```
+
+And here's the example output for watching W84807:
+
+```
+W84807: 11:54 Liverpool Lime Street to Hull
+  │
+  ├─ 11:54 Cancelled Liverpool Lime Street P3
+  │
+  ├─ 12:06 Cancelled Lea Green P1
+  │
+  ├─ 12:30 Cancelled Manchester Victoria P4
+  │
+  ├─ 12:40 Cancelled Stalybridge P4
+  │
+  ├─ 13:01 Cancelled Huddersfield P3
+  │
+  ├─ 13:27 Cancelled Leeds P15
+  │
+  ├─ 13:50 Cancelled Selby P1
+  │
+  ├─ 14:11 Cancelled Brough P1
+  │
+  ╰─ 14:25 Cancelled Hull P5
+
+Operated by Transpennine Express
+
+         14:00:00
+```
+
+### Why Use Async
+
+The `watch_service_async` method retrieves real-time service information, which involves making requests that can take time to complete. Using asynchronous programming allows `realtime-trains-py` to perform these requests without blocking the rest of the program while it waits for a response.
+
+The async method allows the service data to be requested in a non-blocking way, while await pauses that specific operation until the response is available without stopping other asynchronous tasks from running.
+
+This is useful for `watch_service_async` because the method refreshes the service board every 90 seconds. If requests were performed synchronously, the application could become unresponsive while waiting for the API to respond. With asynchronous execution, `realtime-trains-py` can remain responsive and continue performing other tasks while the data is being retrieved.
+
+Separating the asynchronous functionality into its own method also improves the structure of the program. The method is responsible for retrieving the latest service information, while other parts of the application can focus on processing and displaying that information.
+
+---
+
 ## Lookup - `VERSION 2027.2.0 [BETA]`
+
 The `lookup` feature allows you to find the CRS codes and TIPLOCs of a given location as well as find the location(s) of a given CRS code or TIPLOC.
 
 The `lookup` method takes one or zero arguments. These are:
@@ -280,9 +445,8 @@ The `lookup` method takes one or zero arguments. These are:
 You can **only** provide one argument of the above arguments. Valid implementations are shown below:
 
 ```python
-# Creates a file called `locations_ungrouped_data.json` .
-# The file contains all CRS codes and TIPLOCs across the UK.
-rtt.lookup() 
+# returns json containing all CRS codes and TIPLOCs across the UK.
+rtt.lookup()
 
 
 # Prints a list of locations for "KGX"
@@ -297,20 +461,22 @@ rtt.lookup(
 ```
 
 > [!WARNING]
+>
 > ### Invalid Implementation
 >
 > This implementation will return a `TooManyArguments` error
+>
 > ```python
 > rtt.lookup(
 >    location = "London Kings Cross"
 >    code = "KGX"
->)
->```
+> )
+> ```
 
 ## Footnotes
 
 <sup>1</sup> `rows` will be ignored if you're using complex mode.
 
-<sup>2</sup> There are two coaches attributes for `get_service` as some services split at some stops, so their number of coaches will change. 
+<sup>2</sup> There are two coaches attributes for `get_service` as some services split at some stops, so their number of coaches will change.
 
 The number of coaches within the calling point shows the number of coaches the service has at that particular stop, whereas the number of coaches outside the calling point shows the number of coaches at the end of the service.

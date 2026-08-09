@@ -1,12 +1,13 @@
 > [!TIP]
-> 
-> For different example data, head over to the main branch on the repository and head to the `/examples` folder. 
-> 
-> In the folder, you'll be able to find a whole range of example code you can run and modify. 
+>
+> For different example data, head over to the main branch on the repository and head to the `/examples` folder.
+>
+> In the folder, you'll be able to find a whole range of example code you can run and modify.
 
 A few examples are provided here:
 
 ## Simple Prettier
+
 ```py
 # Import the package
 from realtime_trains_py import RealtimeTrainsPy
@@ -24,6 +25,7 @@ rtt.get_departures(tiploc="KNGX")
 ### Example Output
 
 Below is the following output for the above command:
+
 ```
 ╭──────────────────┬────────────────────┬──────────────────────┬────────────┬──────────────────┬───────────────╮
 │ Booked Arrival   │ Destination        │ Origin               │ Platform   │ Actual Arrival   │ Service UID   │
@@ -68,6 +70,7 @@ Below is the following output for the above command:
 ```
 
 ## Simple Normal
+
 ```py
 # Import the package
 from realtime_trains_py import RealtimeTrainsPy
@@ -86,10 +89,10 @@ for departures in departures.board:
     print(f"{departures.service_uid} | {departures.scheduled_arrival} | {departures.origin} to {departures.terminus}")
 ```
 
-
 ### Example Output
 
 Below is the following output for the above command:
+
 ```
 W47683 | 23:54 | York to Leeds
 W45825 | 00:03 | Blackpool North to Leeds
@@ -121,5 +124,5 @@ C58453 | 05:37 | Leeds Bradford Airport to Leeds
 P13060 | 05:40 | York to Manchester Victoria
 P12957 | 05:50 | Manchester Victoria to Scarborough
 C58459 | 06:07 | Leeds Bradford Airport to Leeds
-# -- snip -- 
+# -- snip --
 ```

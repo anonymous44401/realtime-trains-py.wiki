@@ -1,8 +1,9 @@
 # Complex Mode
 
-## Introduction 
+## Introduction
 
 ### Summary
+
 - Grants full, unrestricted access to all available API data
 - No restrictions on the data you can query
 - Data is returned in raw JSON format without any additional formatting
@@ -21,15 +22,16 @@ For those who appreciate the full complexity of the railway data ecosystem and a
 
 To use complex mode, use `complexity="complex"` in your initialising code.
 
-
 ---
+
 ## Using Complex Mode
 
-Complex mode offers you complete unrestricted access to the Realtime Trains API. However, it is not recommended for anyone with a limited understanding of Python and `json` files. Before you start using this mode, it is recommended that you understand how to use them, otherwise you may not reap all the benefits complex mode offers you. 
+Complex mode offers you complete unrestricted access to the Realtime Trains API. However, it is not recommended for anyone with a limited understanding of Python and `json` files. Before you start using this mode, it is recommended that you understand how to use them, otherwise you may not reap all the benefits complex mode offers you.
 
 Firstly, start by creating a new python file, with a name of your choice.
 
 To initialise complex mode, you need to assign your complexity as `"complex"`, as shown below:
+
 ```py
 from realtime_trains_py import RealtimeTrainsPy
 
@@ -38,13 +40,16 @@ rtt = RealtimeTrainsPy(
     complexity="complex"
 )
 ```
+
 > [!CAUTION]
 > Keep your request token private.
 
 ---
+
 #### TRIAL PERIOD - `VERSION 2027.2.0 [BETA]`
 
-We're currently trialling a new *complexity per method* initiative which allows you select a specific complexity for each method. This is available for `get_departures` and `get_service`. You can add `raw=True` like below:
+We're currently trialling a new _complexity per method_ initiative which allows you select a specific complexity for each method. This is available for `get_departures` and `get_service`. You can add `raw=True` like below:
+
 ```python
 rtt.get_departures(
     tiploc = "KNGX",
@@ -67,22 +72,26 @@ When you run complex mode for the first time, you'll see a new folder appear cal
 
 If you prefer, you can create this folder manually before running your file. The folder will be generated in the same directory where your code is executed. For example, if you're working in a project folder using VS Code, the folder will appear in your Explorer panel within that directory.
 
-If your code is error-free, the next step is to start running commands. You don't need to assign any variables to your commands with complex mode as all the data you request will automatically get added to a new `.json` file. realtime-trains-py does not handle any data for you - it does, however, format the `.json` for you. To use the data provided to its full extent, you'll need to create your own program. 
+If your code is error-free, the next step is to start running commands. You don't need to assign any variables to your commands with complex mode as all the data you request will automatically get added to a new `.json` file. realtime-trains-py does not handle any data for you - it does, however, format the `.json` for you. To use the data provided to its full extent, you'll need to create your own program.
 
 The reason realtime-trains-py don't handle this data for you is to allow you to get unrestricted access to everything the Realtime Trains API has to offer you. For easier access to the data, use simple mode.
 
-The line of code below will create a new `.json` file called `G54071_on_2024-11-16_service_data.json`. 
+The line of code below will create a new `.json` file called `G54071_on_2024-11-16_service_data.json`.
+
 ```py
 get_service(service_uid="G54071", date="2024-11-16")
 ```
 
 If you don't specify a date, the date today will be used. For example, if you run:
+
 ```py
 get_service(service_uid="G54071")
 ```
+
 On 22/11/2024, you'll get the service data for G54071 on 22/11/2024 and your file will be called `G54071_on_2024-11-22_service_data.json`.
 
 The same goes for using `get_departures`. For example:
+
 ```py
 get_departures(tiploc="PBRO", date="2024-11-16")
 ```
@@ -90,6 +99,7 @@ get_departures(tiploc="PBRO", date="2024-11-16")
 Before running the command, make sure there **isn't already a file with the same name in the destination directory.** Running the command creates a new `.json` file named `PBRO_on_2024-11-16_board_data.json`. Because duplicate filenames are not allowed, the command will fail with a file write error if a file with that name already exists.
 
 For example, if `PBRO_on_2024-11-16_board_data.json` is already present, you won't be able to run:
+
 ```py
 get_departures(tiploc="PBRO", date="2024-11-16")
 ```
@@ -102,6 +112,6 @@ More advanced file management options may be added in a future release.
 
 Check out the more detailed documentation [here](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation).
 
-Running `get_service` or `get_departures` with complex mode will create a new, formatted `.json` file in the `realtime_trains_py_data` folder with the response from the API. 
+Running `get_service` or `get_departures` with complex mode will create a new, formatted `.json` file in the `realtime_trains_py_data` folder with the response from the API.
 
-`get_live` and `watch_service` are meant to represent real life station boards, so your complexity choice is ignored. It doesn't format differently for each complexity. 
+`get_live` and `watch_service` are meant to represent real life station boards, so your complexity choice is ignored. It doesn't format differently for each complexity.
