@@ -2,12 +2,12 @@
 
 ## 2026 Releases
 
-| Version                                                                                            | Description                                                                                | Date       |
-| -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ---------- |
-| [2027.2.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202720) | This release introduced the `watch_service` and `lookup` features as well as async support | xx/xx/2026 |
-| [2027.1.2](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202712) | Updated `get_live` refresh time                                                            | 27/07/2026 |
-| [2027.1.1](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202711) | Minor performance improvements                                                             | 12/07/2026 |
-| [2027.1.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202710) | Introduced full support for the Next Generation Realtime Trains API                        | 03/06/2026 |
+| Version                                                                                            | Description                                                                         | Date       |
+| -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------- |
+| [2027.2.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202720) | This release introduced the `watch_service` and `lookup` features and async support | xx/xx/2026 |
+| [2027.1.2](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202712) | Updated `get_live` refresh time                                                     | 27/07/2026 |
+| [2027.1.1](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202711) | Minor performance improvements                                                      | 12/07/2026 |
+| [2027.1.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202710) | Introduced full support for the Next Generation Realtime Trains API                 | 03/06/2026 |
 
 ## 2025 Releases
 
@@ -38,13 +38,14 @@ Check out the [roadmap](https://github.com/anonymous44401/realtime-trains-py/wik
 
 **Version 2027.2.0** (Launched on xx/xx/2026 for all modes).
 
-This release introduced the `watch_service` and `lookup` features as well as async support.
+This release introduced the `watch_service` and `lookup` features and async support.
 
 Check out the [source code](https://github.com/anonymous44401/realtime-trains-py/tree/v2027.2.0) for this release.
 
 ### Code Changes:
 
 - **New features**
+  - **NEW** Added custom refresh times `get_live`, `watch_service` and their async counterparts
   - **NEW** Added the `raw` argument for selected methods
   - **NEW** Get Live (Async) method
   - **NEW** Lookup station method
@@ -52,8 +53,8 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
   - **NEW** Watch Service (Async) method
   - Added customisation options for Watch Service and Watch Service (Async):
     - **LCD** (Liquid Crystal Display) - default
-    <!-- - **DMI (Yellow)** (Display Machine Interface - Yellow)
-    - **DMI (White)** (Display Machine Interface - White) -->
+    - **DMI (Yellow)** (Display Machine Interface - Yellow)
+    - **DMI (White)** (Display Machine Interface - White)
 
   [Check out the updated documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation)
 
@@ -67,6 +68,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
   - Implemented async for `get_live_async` and `watch_service_async`
 
 - Refactoring
+  - Condensed some code into functions
   - Further separated parsing into parsing folder
   - Major code + formatting updates
   - Updated example code and example data
@@ -87,6 +89,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 ### Other Changes:
 
 - Added examples for `get_live_async`, `lookup`, `watch_service` and `watch_service_async`
+- Opened the [Discord server](https://discord.com/invite/Kv2FAn7SVf)
 - Updated example code
 - Updated supported versions
 
@@ -104,6 +107,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 ## Other associated releases
 
+- [Version 2027.2.0 [BETA 3]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.0-beta.3)
 - [Version 2027.2.0 [BETA 2]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.0-beta.2)
 - [Version 2027.2.0 [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.0-beta.1)
 

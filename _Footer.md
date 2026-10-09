@@ -2,6 +2,6 @@ All of our data is kindly provided by [Realtime Trains](https://www.realtimetrai
 
 ### Correct at `VERSION 2027.2.0 BETA`
 
-### Wiki version: #W032 | xx/08/2026
+### Wiki version: #W033 | 09/10/2026
 
 [anonymous44401](https://github.com/anonymous44401) ● [Discord](https://discord.gg/Kv2FAn7SVf) ● [realtime-trains-py](https://github.com/anonymous44401/realtime-trains-py) <!-- ● [realtime-trains-rs](https://github.com/anonymous44401/link-soon) -->

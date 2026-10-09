@@ -185,15 +185,16 @@ London Kings Cross: 08:22
 
 ## Get Live
 
-The `get_live` method displays a live departure board for the specified tiploc. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
+The `get_live` method displays a live departure board for the specified tiploc. The board will automatically update every 90 seconds (unless you provide a refresh time), to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
 
 The `get_live` method takes up to 2 arguments. These are:
 
 - `tiploc` (Timing point location code) (a string) - like "KNGX"
 - `mode` (a string) - like "LCD"
+- `refresh` (an integer) - like 90
 
 The `tiploc` argument is mandatory.
-The `mode` argument is optional.
+The `mode` and `refresh` arguments are optional.
 
 Types of mode:
 
@@ -231,15 +232,16 @@ Calling at: Cambridge, Stansted Airport
 
 ## Get Live Async
 
-The `get_live_async` method displays a live departure board for the specified tiploc. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
+The `get_live_async` method displays a live departure board for the specified tiploc. The board will automatically update every 90 seconds (unless you provide a refresh time), to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
 
 The `get_live_async` method takes up to 2 arguments. These are:
 
 - `tiploc` (Timing point location code) (a string) - like "KNGX"
 - `mode` (a string) - like "LCD"
+- `refresh` (an integer) - like 90
 
 The `tiploc` argument is mandatory.
-The `mode` argument is optional.
+The `mode` and `refresh` arguments are optional.
 
 Types of mode:
 
@@ -293,15 +295,16 @@ Separating the asynchronous functionality into its own method also improves the 
 
 ## Watch Service - `VERSION 2027.2.0 [BETA]`
 
-The `watch_service` method displays a live service board for the specified service. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
+The `watch_service` method displays a live service board for the specified service. The board will automatically update every 90 seconds (unless you provide a refresh time), to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
 
 The `watch_service` method takes up to 2 arguments. These are:
 
 - `service_uid` (Timing point location code) (a string) - like "KNGX"
 - `mode` (a string) - like "LCD"
+- `refresh` (an integer) - like 90
 
 The `service_uid` argument is mandatory.
-The `mode` argument is optional.
+The `mode` and `refresh` arguments are optional.
 
 Types of mode:
 
@@ -356,15 +359,16 @@ Operated by Transpennine Express
 
 ## Watch Service Async - `VERSION 2027.2.0 [BETA]`
 
-The `watch_service_async` method displays a live service board for the specified service. The board will automatically update every 90 seconds, to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
+The `watch_service_async` method displays a live service board for the specified service. The board will automatically update every 90 seconds (unless you provide a refresh time), to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
 
 The `watch_service` method takes up to 2 arguments. These are:
 
 - `service_uid` (Timing point location code) (a string) - like "KNGX"
 - `mode` (a string) - like "LCD"
+- `refresh` (an integer) - like 90
 
 The `service_uid` argument is mandatory.
-The `mode` argument is optional.
+The `mode` and `refresh` arguments are optional.
 
 Types of mode:
 
