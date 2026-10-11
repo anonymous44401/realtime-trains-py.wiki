@@ -6,7 +6,7 @@
 
 - Grants full, unrestricted access to all available API data
 - No restrictions on the data you can query
-- Data is returned in raw JSON format without any additional formatting
+- Data is returned in raw JSON format without any formatting
 - Best suited for advanced users familiar with .json files and looking for complete control over the data
 - Use `complexity="complex"`
 
@@ -21,6 +21,38 @@ Ensure you read through all documentation before you start using complex mode.
 For those who appreciate the full complexity of the railway data ecosystem and are comfortable navigating JSON files, Complex Mode delivers the ultimate "nerdy train stuff" experience. Just be prepared to handle the raw data and craft your workflows to extract the insights you need!
 
 To use complex mode, use `complexity="complex"` in your initialising code.
+
+### NEW for Version 2027.2.0 - Complex (Custom)
+
+Complex (Custom) gives you **exactly the same functionality** as complex mode, but allows you to select your own folder for files to be saved when using `get_departures` and `get_service`.
+
+The folder can be selected at two times
+
+```python
+
+# When you initialise...
+
+rtt = RealtimeTrainsPy(
+    request_token="<YOUR_REQUEST_TOKEN>",
+    complexity="complex_custom",
+    folder="path/to/folder"
+)
+
+# Or as a method argument...
+
+# Get Departures
+rtt.get_departures(tiploc="KNGX", folder="path/to/folder")
+
+# Get Service
+rtt.get_service(service_uid="W45687", folder="path/to/folder")
+
+```
+
+Providing a folder as a method argument overrides any folder selected when initialising.
+
+To prevent any confusion, the documentation in the documentation page will not provide any information about complex (custom) mode.
+
+To use complex (custom) mode, use `complexity="complex_custom"` in your initialising code.
 
 ---
 

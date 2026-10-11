@@ -46,12 +46,14 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 - **New features**
   - **NEW** Added custom refresh times `get_live`, `watch_service` and their async counterparts
+  - **NEW** Added the `detailed` argument for selected methods
   - **NEW** Added the `raw` argument for selected methods
+  - **NEW** Complex (Custom) complexity [Check it out](https://github.com/anonymous44401/realtime-trains-py/wiki/Complex-Mode)
   - **NEW** Get Live (Async) method
   - **NEW** Lookup station method
   - **NEW** Watch Service method
   - **NEW** Watch Service (Async) method
-  - Added customisation options for Watch Service and Watch Service (Async):
+  - **NEW** Added customisation options for Watch Service and Watch Service (Async):
     - **LCD** (Liquid Crystal Display) - default
     - **DMI (Yellow)** (Display Machine Interface - Yellow)
     - **DMI (White)** (Display Machine Interface - White)
@@ -60,6 +62,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 - Code Enhancements
   - Added a format dictionary for `get_live`, `watch_service` and their async counterparts
+  - Updated wording in station boards - now "Expected Arrival/Departure" instead of "Actual Arrival/Departure"
 
 - Error Handling
   - Added a new `TooManuArguments` error
@@ -96,6 +99,8 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 ## Bugs
 
 ### Fixes:
+
+- Fixed a bug causing `get_live` to crash when a station with no services was requested
 
 ### Awaiting Allocation:
 

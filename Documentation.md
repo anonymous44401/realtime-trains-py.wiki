@@ -25,12 +25,15 @@ The `get_departures` method takes up to 7 arguments. These are:
 - `rows` (an integer) - like 15
 - `time` (a string) - like "1250" or "12:50"
 - `raw` (a boolean) - like "True" or "False"
+- `detailed` (a boolean) - like "True" or "False"
 
-A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `date`, `rows`<sup>1</sup> and `raw` arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API.
+A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `date`, `rows`<sup>1</sup>, `raw` and `detailed` arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API.
 
 The time you pass into the function should be a string of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, you can enter "1655" or "16:55".
 
 `raw` is also optional and will default to `False` if left blank.
+
+`detailed` is optional and will default to `False` if left blank. This functionality may be limited to your authorisation token.
 
 Here is one request you could provide:
 
@@ -110,8 +113,11 @@ The `get_service` method takes up to 2 arguments. These are:
 - `service_uid` (a string) - like "G54072"
 - `date` (a string) - like "2024-11-16"
 - `raw` (a boolean) - like "True" or "False"
+- `detailed` (a boolean) - like "True" or "False"
 
 A `service_uid` is required. The `date` argument is optional; it will default to the current date if left blank. `raw` is also optional and will default to `False` if left blank.
+
+`detailed` is optional and will default to `False` if left blank. This functionality may be limited to your authorisation token.
 
 Here is one request you could provide:
 

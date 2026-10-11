@@ -92,12 +92,13 @@ To use complex mode, use `raw=True` in _method arguments_.
 >
 > The table below shows the precedence of each complexity method.
 >
-> | Complexity                   | Precedence  |
-> | ---------------------------- | ----------- |
-> | `raw=True`                   | 1 (Highest) |
-> | `complexity="complex"`       | 2           |
-> | `complexity="simple_normal"` | 3           |
-> | `complexity="simple"`        | 4 (Lowest)  |
+> | Complexity                    | Precedence  |
+> | ----------------------------- | ----------- |
+> | `raw=True`                    | 1 (Highest) |
+> | `complexity="complex_custom"` | 2           |
+> | `complexity="complex"`        | 3           |
+> | `complexity="simple_normal"`  | 4           |
+> | `complexity="simple"`         | 5 (Lowest)  |
 
 Raw mode is available for:
 
