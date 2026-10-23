@@ -64,6 +64,8 @@ Each request you make will return an object, with the following attributes:
   - **.platform** - _The platform the service will depart from_
   - **.expected_arrival** - _The expected arrival time of the service_
   - **.expected_departure** - _The expected departure time of the service_
+  - **.scheduled_pass** - _The passing time of the service according to the timetable_<sup>3</sup>
+  - **.expected_pass** - _The expected passing time of the service_<sup>3</sup>
   - **.service_uid** - _The Unique ID of the service_
   - **.coaches** - _The number of coaches the service has_
 
@@ -145,6 +147,8 @@ Each request you make will return an object, with the following attributes:
   - **.line** - _The line the train will be taking_
   - **.scheduled_departure** - _The departure time of the service according to the timetable_
   - **.expected_departure** - _The expected departure time of the service_
+  - **.scheduled_pass** - _The passing time of the service according to the timetable_<sup>3</sup>
+  - **.expected_pass** - _The expected passing time of the service_<sup>3</sup>
   - **.coaches** - _The number of coaches the service has_<sup>2</sup>
 - **.start_time** - _The start time of the service according to the timetable_
 - **.end_time** - _The end time of the service according to the timetable_
@@ -485,8 +489,10 @@ rtt.lookup(
 
 ## Footnotes
 
-<sup>1</sup> `rows` will be ignored if you're using complex mode.
+<sup>1</sup> `rows` will be ignored if you're using complex or complex (custom) mode.
 
-<sup>2</sup> There are two coaches attributes for `get_service` as some services split at some stops, so their number of coaches will change.
+<sup>2</sup> There are two coaches attributes for `get_service` as some services divide or join trains at some stops, so their number of coaches will change.
 
 The number of coaches within the calling point shows the number of coaches the service has at that particular stop, whereas the number of coaches outside the calling point shows the number of coaches at the end of the service.
+
+<sup>3</sup> `VERSION 2027.2.0 [BETA]`: This feature is only available if your API token has detailed entitlements and you enable detailed.
