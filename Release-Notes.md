@@ -4,7 +4,7 @@
 
 | Version                                                                                            | Description                                                                         | Date       |
 | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------- |
-| [2027.2.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202720) | This release introduced the `watch_service` and `lookup` features and async support | xx/10/2026 |
+| [2027.2.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202720) | This release introduced the `watch_service` and `lookup` features and async support | 24/10/2026 |
 | [2027.1.2](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202712) | Updated `get_live` refresh time                                                     | 27/07/2026 |
 | [2027.1.1](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202711) | Minor performance improvements                                                      | 12/07/2026 |
 | [2027.1.0](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes#version-202710) | Introduced full support for the Next Generation Realtime Trains API                 | 03/06/2026 |
@@ -34,9 +34,9 @@ Check out the [roadmap](https://github.com/anonymous44401/realtime-trains-py/wik
 
 # Version 2027.2.0
 
-## DRAFT Release Notes - NOT FINAL
+## Release Notes
 
-**Version 2027.2.0** (Launching October 2026 <!-- xx/10/2026 --> for all modes).
+**Version 2027.2.0** (Launched 24/10/2026 for all modes).
 
 This release introduced the `watch_service` and `lookup` features and async support.
 
@@ -46,9 +46,10 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 - **New features**
   - **NEW** Added custom refresh times using the `refresh` argument for `get_live`, `watch_service` and their async counterparts
+  - **NEW** Added method retrying if a 401 status code was received
   - **NEW** Added the `detailed` argument for selected methods
   - **NEW** Added the `raw` argument for selected methods
-  - **NEW** Complex (Custom) complexity [Check it out](https://github.com/anonymous44401/realtime-trains-py/wiki/Complex-Mode)
+  - **NEW** Complex (Custom) complexity [check it out](https://github.com/anonymous44401/realtime-trains-py/wiki/Complex-Mode)
   - **NEW** Get Live (Async) method
   - **NEW** Lookup station method
   - **NEW** Watch Service method
@@ -71,12 +72,15 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
   - Updated wording in station boards - now "Expected Arrival/Departure" instead of "Actual Arrival/Departure"
 
 - Error Handling
-  - Added a new `TooManuArguments` error
+  - Added a new `TooManyArguments` error
 
 - Performance Improvements
+  - Added retrying if the status code of the first response was 401
   - Implemented async for `get_live_async` and `watch_service_async`
 
 - Refactoring
+  - Added additional data checks before parsing to prevent crashes
+  - Added `date_to` and `time_to` parameters to `get_departures`
   - Condensed some code into functions
   - Further separated parsing into parsing folder
   - Major code + formatting updates
@@ -104,11 +108,14 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 ## Bugs
 
+- Please report any bugs by creating an issue
+
 ### Fixes:
 
 - Fixed a bug causing `get_live` to crash when a station with no services was requested
 - Fixed a bug causing `get_live_async` to display a `check timetable for services` message even when the request returned service data
 - Fixed a bug causing platforms to show as `P ` when no platform was available
+- Fixed a bug causing services with an empty `line` attribute to crash
 
 ### Awaiting Allocation:
 
@@ -116,10 +123,11 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 ## What's Changed
 
-**Full Changelog**:<!-- https://github.com/anonymous44401/realtime-trains-py/compare/v2027.1.2...v2027.2.0 -->
+**Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2027.1.2...v2027.2.0
 
 ## Other associated releases
 
+- [Version 2027.2.0](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.0)
 - [Version 2027.2.0 [RELEASE CANDIDATE 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.0-rc.1)
 - [Version 2027.2.0 [BETA 5]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.0-beta.5)
 - [Version 2027.2.0 [BETA 4]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.0-beta.4)

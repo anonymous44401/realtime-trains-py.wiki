@@ -22,12 +22,14 @@ The `get_departures` method takes up to 7 arguments. These are:
 - `filter_from` (a string) - like "STEVNGE"
 - `filter_to` (a string) - like "STEVNGE"
 - `date` (a string) - like "2024-11-16"
+- `date_to` (a string) - like "2024-11-16"
 - `rows` (an integer) - like 15
 - `time` (a string) - like "1250" or "12:50"
+- `time_to` (a string) - like "1250" or "12:50"
 - `raw` (a boolean) - like "True" or "False"
 - `detailed` (a boolean) - like "True" or "False"
 
-A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `date`, `rows`<sup>1</sup>, `raw` and `detailed` arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API.
+A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `time_to`, `date`, `date_to`, `rows`<sup>1</sup>, `raw` and `detailed` arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API.
 
 The time you pass into the function should be a string of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, you can enter "1655" or "16:55".
 
@@ -303,7 +305,7 @@ Separating the asynchronous functionality into its own method also improves the 
 
 ---
 
-## Watch Service - `VERSION 2027.2.0 [BETA]`
+## Watch Service
 
 The `watch_service` method displays a live service board for the specified service. The board will automatically update every 90 seconds (unless you provide a refresh time), to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
 
@@ -367,7 +369,7 @@ Operated by Transpennine Express
 
 ---
 
-## Watch Service Async - `VERSION 2027.2.0 [BETA]`
+## Watch Service Async
 
 The `watch_service_async` method displays a live service board for the specified service. The board will automatically update every 90 seconds (unless you provide a refresh time), to prevent API overuse. This method does not change its output based on your selected complexity; it is meant to replicate a real life station departure board.
 
@@ -447,7 +449,7 @@ Separating the asynchronous functionality into its own method also improves the 
 
 ---
 
-## Lookup - `VERSION 2027.2.0 [BETA]`
+## Lookup
 
 The `lookup` feature allows you to find the CRS codes and TIPLOCs of a given location as well as find the location(s) of a given CRS code or TIPLOC.
 
@@ -495,4 +497,4 @@ rtt.lookup(
 
 The number of coaches within the calling point shows the number of coaches the service has at that particular stop, whereas the number of coaches outside the calling point shows the number of coaches at the end of the service.
 
-<sup>3</sup> `VERSION 2027.2.0 [BETA]`: This feature is only available if your API token has detailed entitlements and you enable detailed.
+<sup>3</sup> This feature is only available if your API token has detailed entitlements and you enable detailed.

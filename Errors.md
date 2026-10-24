@@ -121,7 +121,7 @@ This error means that the API didn't provide any data for the parameters you use
 
 Make sure you read the [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) if you're unsure.
 
-## Too Many Arguments `VERSION 2027.2.0 [BETA]`
+## Too Many Arguments
 
 ```
 realtime-trains-py error:

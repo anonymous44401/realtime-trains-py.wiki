@@ -1,12 +1,14 @@
 # Setting up the **realtime-trains-py** package
 
-Depending on how you want to run the package, there are a few things that you need to do before you can start using the package. To get help that's specific to your needs, read through the section below, then click one of the links to get directed to the right place.
+Depending on how you want to run realtime-trains-py, there are a few things that you need to do before you can start using it. To get help that's specific to your needs, read through the section below, then click one of the links to get directed to the right place.
 
 ### Let's get started!
 
-Before you start, you need to make sure the package is installed on your machine. Make sure you're running the latest version for the most optimised experience. You'll also need a compatible version of python. **realtime-trains-py** is compatible with Python 3.10 and newer. Python 3.14 is recommended for the best experience.
+You can skip the step below if you've [forked, cloned or downloaded this repository onto your device](https://github.com/anonymous44401/realtime-trains-py/wiki/Setup#setting-up-the-package-locally).
 
-To install, simply run:
+Before you start, you need to make sure the package is installed on your machine. Make sure you're running the latest version for the most optimised experience. You'll also need a compatible version of python. realtime-trains-py is compatible with Python 3.10 and newer. Python 3.15 is recommended for the best experience.
+
+To install, run:
 
 ```
 py -m pip install --upgrade realtime-trains-py
@@ -14,7 +16,7 @@ py -m pip install --upgrade realtime-trains-py
 
 You can run this in your terminal.
 
-Some external required packages will be automatically installed when you install `realtime-trains-py`. These include:
+Some external required packages will be automatically installed when you install `realtime-trains-py`. These are:
 
 - requests
 - tabulate
@@ -42,7 +44,7 @@ Installing this package using pip is the recommended option, as pip will have th
 > [!WARNING]
 > If you would like to contribute to this project by submitting a pull request, please ensure that your local copy of the repository is thoroughly reviewed and free of any sensitive or personal information. This includes, but is not limited to, usernames, passwords, API keys, or any other credentials that might compromise your security or the integrity of the repository.
 >
-> Keep in mind that all pull requests are public and can be viewed by anyone on the internet once submitted. To protect your privacy and maintain the security of your systems, double-check your code and configuration files before making any changes public.  
+> Keep in mind that all pull requests are public and can be viewed by anyone on the internet once submitted. To protect your privacy and maintain your personal security, double-check your code and configuration files before making any changes public.  
 > Not all submitted pull requests will be merged into the main branch. Any pull requests that contain sensitive or personal information will NOT be merged into the main branch.
 >
 > By following these guidelines, you help keep the project secure and maintain a professional standard for collaboration within the community. If you are unsure about the process or need assistance, feel free to check the [GitHub documentation on pull requests](https://docs.github.com/pull-requests) or reach out to the repository maintainers for guidance.
@@ -52,6 +54,21 @@ Installing this package using pip is the recommended option, as pip will have th
 To start, you need to initialise the package in your file. To do this, you'll need to create a new Python file called `[your_file].py`. In this file, you'll need to import `__init__` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below. You should do this for any new python files you create.
 
 You'll also need to import `sys` and append the path to realtime-trains-py to ensure you're running code from the cloned repository as opposed to the code on pip.
+
+Next you need to install the requirements. To do this, run:
+
+```
+py -m pip install -r requirements.txt
+```
+
+You can run this in your terminal.
+
+Two external required packages will be automatically installed. These are:
+
+- requests
+- tabulate
+
+Your file should look like this:
 
 ```py
 import sys
@@ -154,7 +171,12 @@ That's all you need to know to set up the package in a file. Any other queries y
 ## I Don't have a Request Token
 
 To get a username and password, head over to the [api portal](https://api-portal.rtt.io/welcome/) and select register. Follow the appropriate steps on the site.
+
 Once logged in, you'll be directed to the API home page. This page shows you your API auth credentials - these are the details you'll use to access the API.
+
+You'll need to copy the token into the `request_token` field.
+
+The portal does mention that you should use that token to request an access token. `realtime-trains-py` will request an access token on your behalf and automatically request a new one when your current access token expires.
 
 > [!CAUTION]
 > Keep your request_token private.

@@ -26,12 +26,6 @@ However, if you use `complexity = "simple"` or `complexity = "simple_normal"` an
 
 This is still an experimental feature, so any feedback would be greatly appreciated.
 
-| Complexity             | Precedence  |
-| ---------------------- | ----------- |
-| `raw=True`             | 1 (Highest) |
-| `complexity="complex"` | 2           |
-| `complexity="simple"`  | 3 (Lowest)  |
-
 ---
 
 ## Coming further down the line
@@ -49,8 +43,8 @@ Expected to be released _at some point in 2027..._
 Other bits on the roadmap:
 
 - Automated tests
-- Better file management for complex mode
+- Better file management for complex mode (work in progress)
 - CLI support
 - More API features (such as Network Rail specific endpoints)
 - Reimplementation of `get_arrivals` and `get_station`
-- Support for detailed and allocation data filtering
+- Support for detailed and allocation data filtering (work in progress)

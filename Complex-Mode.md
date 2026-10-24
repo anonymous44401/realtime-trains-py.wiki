@@ -48,9 +48,9 @@ rtt.get_service(service_uid="W45687", folder="path/to/folder")
 
 ```
 
-Providing a folder as a method argument overrides any folder selected when initialising.
+Providing a folder as a method argument overrides **any folder** selected when initialising.
 
-To prevent any confusion, the documentation in the documentation page will not provide any information about complex (custom) mode.
+To prevent any confusion, the documentation in the documentation page will not provide any information about complex (custom) mode. You can only find information about this complexity mode on this page.
 
 To use complex (custom) mode, use `complexity="complex_custom"` in your initialising code.
 
@@ -58,11 +58,11 @@ To use complex (custom) mode, use `complexity="complex_custom"` in your initiali
 
 ## Using Complex Mode
 
-Complex mode offers you complete unrestricted access to the Realtime Trains API. However, it is not recommended for anyone with a limited understanding of Python and `json` files. Before you start using this mode, it is recommended that you understand how to use them, otherwise you may not reap all the benefits complex mode offers you.
+Complex modes offer you complete unrestricted access to the Realtime Trains API. However, they are not recommended for anyone with a limited understanding of Python and `json` files. Before you start using a complex mode, it is recommended that you understand how to use them, otherwise you may not reap all the benefits complex mode offers you.
 
 Firstly, start by creating a new python file, with a name of your choice.
 
-To initialise complex mode, you need to assign your complexity as `"complex"`, as shown below:
+To initialise complex mode, you need to assign your complexity as `"complex"` (or `"complex_custom"`), as shown below:
 
 ```py
 from realtime_trains_py import RealtimeTrainsPy
@@ -78,9 +78,9 @@ rtt = RealtimeTrainsPy(
 
 ---
 
-#### TRIAL PERIOD - `VERSION 2027.2.0 [BETA]`
+#### TRIAL PERIOD
 
-We're currently trialling a new _complexity per method_ initiative which allows you select a specific complexity for each method. This is available for `get_departures` and `get_service`. You can add `raw=True` like below:
+We're currently trialling a new complexity per method initiative which allows you select a specific complexity for each method. This is available for `get_departures` and `get_service`. You can add `raw=True` like below:
 
 ```python
 rtt.get_departures(
@@ -93,8 +93,6 @@ rtt.get_service(
     raw = True
 )
 ```
-
-More information about this can be found on the roadmap.
 
 ---
 
