@@ -29,9 +29,58 @@ The `get_departures` method takes up to 7 arguments. These are:
 - `raw` (a boolean) - like "True" or "False"
 - `detailed` (a boolean) - like "True" or "False"
 
-A `tiploc` is required. The `filter_from`, `filter_to`, `time`, `time_to`, `date`, `date_to`, `rows`<sup>1</sup>, `raw` and `detailed` arguments are all optional. If left blank, filters will not be applied, the date and time will default to the current date and time and the rows will default to the number of rows returned by the API.
+A `tiploc` is required. The `filter_from`, `filter_to`, `date`, `date_to`, `rows`<sup>1</sup>, `time`, `time_to`, `raw` and `detailed` arguments are all optional. If left blank, filters will not be applied, and the rows will default to the number of rows returned by the API. See below for additional information about dates and times.
 
-The time you pass into the function should be a string of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, you can enter "1655" or "16:55".
+#### Dates and Times:
+
+The date and time arguments can be slightly confusing since the default values are different when some arguments are provided together. The four date/time arguments are as follows:
+
+- `date` (The date you want to request services)
+- `time` (The time you want to request services)
+- `date_to` (The date you want to request services up until)
+- `time_to` (The time you want to request services up until)
+
+The time you pass into the function should be a string of the 24-hour time you need. For example, if you're looking for arrivals at 16:55, you can enter "1655" without the colon or "16:55" with the colon.
+
+history and time constraints are defined by your API key. You can find these restrictions on the API Portal.
+
+##### Date
+
+Providing **only** a `date` argument will show **all** departures and arrivals from 00:00 to 23:59 on that day.
+
+```py
+get_departures(tiploc="KNGX", date="2026-11-20")
+# Will show departures/arrivals from 00:00 until 23:59 on 2026-11-20
+```
+
+##### Time
+
+Providing **only** a `time` argument will show departures from the time you requested to 4 hours from that time.
+
+```py
+get_departures(tiploc="KNGX", time="23:00")
+# Will show departures/arrivals from 23:00 today until 03:00 the next morning
+```
+
+##### Date To
+
+Providing **only** a `date_to` argument will show departures from now until 00:00 on the date you provided.
+
+```py
+get_departures(tiploc="FNPK", date_to="2026-11-30")
+# Will show departures/arrivals from now until 00:00 on 2026-11-30
+```
+
+##### Time To
+
+Providing **only** a `time_to` argument will show departures from now until the time you provided on the same day.
+
+```py
+get_departures(tiploc="ALEXNDP", time_to="08:15")
+# Will show departures/arrivals from now until 08:15 on the same day.
+```
+
+##### Other Parameters
 
 `raw` is also optional and will default to `False` if left blank.
 
@@ -43,13 +92,13 @@ Here is one request you could provide:
 get_departures(tiploc="KNGX", filter_to="STEVNGE", date="2024-11-16", time="1250", rows=20)
 ```
 
-This request will return **up to** 20 rows of departures for London King's Cross (KNGX) on 16-11-2024 around 12:50, provided they call at Stevenage (STEVNGE).
+This request will return **up to** 20 rows of departures for London King's Cross (KNGX) on 16-11-2024 from 12:50, provided they call at Stevenage (STEVNGE).
 
 > [!TIP]
 >
 > In the `tiploc`, `filter_to` and `filter_from` fields, station CRS _(Computer Reservation System)_ codes **can** be provided instead of a TIPLOC _(Timing Point Location)_ code.
 >
-> A list of TIPLOC and CRS codes can be found [here](http://www.railwaycodes.org.uk/crs/crs0.shtm). This site is **not** managed by anonymous44401.
+> You can now use the [`Lookup` method](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#lookup) to find TIPLOCs and CRS codes.
 
 ### Data Extraction - Normal Mode
 
@@ -224,9 +273,11 @@ Your request token expires after approximately 20 minutes. realtime-trains-py wi
 Here are some requests you could provide:
 
 ```py
-get_live(tiploc="ELYY") # Live board for Ely.
+get_live(tiploc="ELYY")
+# Live board for Ely.
 
-get_live(tiploc="PBRO", mode="DMI_yellow") # Live board for Peterborough - DMI Yellow mode.
+get_live(tiploc="PBRO", mode="DMI_yellow")
+# Live board for Peterborough - DMI Yellow mode.
 ```
 
 And here's the example output for the Live Board for Ely:
@@ -277,9 +328,11 @@ import asyncio
 Here are some requests you could provide:
 
 ```py
-await get_live(tiploc="ELYY") # Live board for Ely.
+await get_live(tiploc="ELYY")
+# Live board for Ely.
 
-await get_live(tiploc="PBRO", mode="DMI_yellow") # Live board for Peterborough - DMI Yellow mode.
+await get_live(tiploc="PBRO", mode="DMI_yellow")
+# Live board for Peterborough - DMI Yellow mode.
 ```
 
 And here's the example output for the Live Board for Ely:
@@ -334,9 +387,11 @@ Your request token expires after approximately 20 minutes. realtime-trains-py wi
 Here are some requests you could provide:
 
 ```py
-watch_service(service_uid="W84807") # Live service board for W84807.
+watch_service(service_uid="W84807")
+# Live service board for W84807.
 
-watch_service(service_uid="W84807", mode="DMI_white") # Live service board for W84807 - DMI White mode.
+watch_service(service_uid="W84807", mode="DMI_white")
+# Live service board for W84807 - DMI White mode.
 ```
 
 And here's the example output for watching W84807:
@@ -404,9 +459,11 @@ import asyncio
 Here are some requests you could provide:
 
 ```py
-await watch_service(service_uid="W84807") # Live service board for W84807.
+await watch_service(service_uid="W84807")
+# Live service board for W84807.
 
-await watch_service(service_uid="W84807", mode="DMI_white") # Live service board for W84807 - DMI White mode.
+await watch_service(service_uid="W84807", mode="DMI_white")
+# Live service board for W84807 - DMI White mode.
 ```
 
 And here's the example output for watching W84807:
@@ -497,4 +554,4 @@ rtt.lookup(
 
 The number of coaches within the calling point shows the number of coaches the service has at that particular stop, whereas the number of coaches outside the calling point shows the number of coaches at the end of the service.
 
-<sup>3</sup> This feature is only available if your API token has detailed entitlements and you enable detailed.
+<sup>3</sup> This feature is only available if your API token has detailed entitlements **and** you enable detailed.

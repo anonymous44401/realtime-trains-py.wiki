@@ -31,17 +31,9 @@ Here's what you can explore in this wiki:
 >
 > Do not attempt to use any of the new features in stable versions of realtime-trains-py!
 
-### Latest Wiki Updates `VERSION 2027.2.0` (#W036)
+### Latest Wiki Updates `VERSION 2027.2.1 [BETA 1]` (#W037)
 
-- Added new documentation for `get_live_async`, `lookup`, `watch_service` and `watch_service_async`
-- Updated complexity documentation
-- Updated complex mode documentation
-- Updated documentation for `get_departures`, `get_live` and `get_service`
-- Updated the roadmap
-- Updated wiki formatting
-- Various QOL updates to the wiki
-- Various readability updates to documentation
-- Various spelling & grammar changes
+- Added release noted for Version 2027.2.1
 
 ### How to Contribute
 

@@ -4,27 +4,9 @@ You can suggest features by [creating an issue](https://github.com/anonymous4440
 
 ## Coming in the next few months:
 
-### Complexity per Method
+### Automated Tests
 
-We've already started to roll out a trial for complexity per method in the form of the `raw` argument in `get_departures`.
-
-It'll work like the below snippet:
-
-```py
-rtt.get_departures(
-  tiploc = "KNGX",
-  filter_to = "PBRO",
-  raw = True
-)
-```
-
-Instead of having to completely reset your complexity for each request, you can now specify if you'd like raw data - a new .json file - per method.
-
-You can still use `complexity = "{YOUR_CHOICE}"`, but if you use `complexity = "complex"` this will set the complexity _globally_. If you send a request with `raw = False`, the complex mode will take precedence and overrule it.
-
-However, if you use `complexity = "simple"` or `complexity = "simple_normal"` and then send a request with `raw = False`, the raw will take precedence and overrule it.
-
-This is still an experimental feature, so any feedback would be greatly appreciated.
+Automated tests are currently in the works.
 
 ---
 
@@ -36,15 +18,12 @@ A new package, based on `realtime-trains-py`, for [Rust](https://rust-lang.org) 
 
 Both projects will remain separate, but will share functionality and styles.
 
-Expected to be released _at some point in 2027..._
+Expected to release late 2027 to early 2028.
 
 ---
 
 Other bits on the roadmap:
 
-- Automated tests
-- Better file management for complex mode (work in progress)
 - CLI support
 - More API features (such as Network Rail specific endpoints)
 - Reimplementation of `get_arrivals` and `get_station`
-- Support for detailed and allocation data filtering (work in progress)

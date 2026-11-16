@@ -22,7 +22,7 @@ For those who appreciate the full complexity of the railway data ecosystem and a
 
 To use complex mode, use `complexity="complex"` in your initialising code.
 
-### NEW for Version 2027.2.0 - Complex (Custom)
+### Complex (Custom)
 
 Complex (Custom) gives you **exactly the same functionality** as complex mode, but allows you to select your own folder for files to be saved when using `get_departures` and `get_service`.
 
@@ -78,9 +78,9 @@ rtt = RealtimeTrainsPy(
 
 ---
 
-#### TRIAL PERIOD
+### Raw Option
 
-We're currently trialling a new complexity per method initiative which allows you select a specific complexity for each method. This is available for `get_departures` and `get_service`. You can add `raw=True` like below:
+Raw allows you get data from the API in text format, returned straight to you. This is available for `get_departures` and `get_service`. You can add `raw=True` to these methods like below:
 
 ```python
 rtt.get_departures(
