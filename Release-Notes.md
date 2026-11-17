@@ -46,6 +46,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 ### Code Changes:
 
 - **New features**
+  - Added `_VERSION`
   - Display colour changes to `watch_service` (and async):
     - Early stops are shown in cyan
     - On time stops are shown in green
@@ -85,7 +86,8 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 ### Fixes:
 
-- (#27) Fixed a bug causing `get_departures` to fail if certain date/time parameters weren't provided.
+- (#27) Fixed a bug causing `get_departures` to fail if certain date/time parameters weren't provided
+- Fixed a bug causing `watch_service` (and async) to show a platform descriptor (`P `) when no platform was actually given
 
 ### Awaiting Allocation:
 
@@ -97,6 +99,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 ## Other associated releases
 
+- [Version 2027.2.1 [RELEASE CANDIDATE 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.1-rc.1)
 - [Version 2027.2.1 [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.1-beta.1)
 
 ---

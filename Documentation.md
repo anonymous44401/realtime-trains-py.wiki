@@ -11,6 +11,7 @@
 | [Watch Service](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#watch-service)             | Get a live service board for a given service.                      |
 | [Watch Service Async](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#watch-service-async) | Get a live service board for a given service (async version).      |
 | [Lookup](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#lookup)                           | Find codes of a given location & find location(s) of a given code. |
+| [Additional Features](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation#additional-features) | Other features not listed above                                    |
 
 ## Get Departures
 
@@ -545,6 +546,12 @@ rtt.lookup(
 >    code = "KGX"
 > )
 > ```
+
+## Additional Features
+
+### Version
+
+To get the current version of realtime-trains-py, you can use `rtt._VERSION`. The output will be `xxxx.x.x [STABLE]` for stable versions or `xxxx.x.xbx [BETA]` for pre-releases on Test PyPi.
 
 ## Footnotes
 

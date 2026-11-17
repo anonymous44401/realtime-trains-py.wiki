@@ -27,13 +27,14 @@ Here's what you can explore in this wiki:
 >
 > The wiki gets updated changes in beta versions, however none of these changes are in a stable version yet. New changes are clearly marked with `[BETA]`.
 >
-> The draft release notes for the next version will be available, however the release notes are **not** final and subject to change.
+> The draft release notes for the next version will be available, however the release notes are **not** final and will be changed regularly.
 >
 > Do not attempt to use any of the new features in stable versions of realtime-trains-py!
 
-### Latest Wiki Updates `VERSION 2027.2.1 [BETA 1]` (#W037)
+### Latest Wiki Updates `VERSION 2027.2.1 [RELEASE CANDIDATE 1]` (#W038)
 
-- Added release noted for Version 2027.2.1
+- Added documentation for `_VERSION`
+- Added release notes for Version 2027.2.1
 
 ### How to Contribute
 
