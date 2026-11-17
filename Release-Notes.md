@@ -33,11 +33,11 @@ Check out the [roadmap](https://github.com/anonymous44401/realtime-trains-py/wik
 
 ---
 
-# Version 2027.2.1 -- DRAFT RELEASE NOTES
+# Version 2027.2.1
 
 ## Release Notes
 
-**Version 2027.2.1** (Launched xx/11/2026 for all modes).
+**Version 2027.2.1** (Launched 17/11/2026 for all modes).
 
 This release fixed a bug causing `get_departures` to fail when certain date or time parameters were provided.
 
@@ -56,6 +56,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 - Code Enhancements
   - Moved UID validation for `watch_service` (and async) to before messages are displayed on the board
+  - Updated examples
 
 - Error Handling
   - None
@@ -99,6 +100,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 
 ## Other associated releases
 
+- [Version 2027.2.1](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.1)
 - [Version 2027.2.1 [RELEASE CANDIDATE 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.1-rc.1)
 - [Version 2027.2.1 [BETA 1]](https://github.com/anonymous44401/realtime-trains-py/releases/tag/v2027.2.1-beta.1)
 
