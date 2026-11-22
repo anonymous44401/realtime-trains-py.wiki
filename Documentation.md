@@ -511,21 +511,35 @@ Separating the asynchronous functionality into its own method also improves the 
 
 The `lookup` feature allows you to find the CRS codes and TIPLOCs of a given location as well as find the location(s) of a given CRS code or TIPLOC.
 
-The `lookup` method takes one or zero arguments. These are:
+The `lookup` method takes up to 2 arguments. These are:
 
 - `code` (a string) - like "KNGX" or "KGX"
 - `location` (a string) - like "London Kings Cross"
+- `raw` (a boolean) - like "True" or "False"
 
-You can **only** provide one argument of the above arguments. Valid implementations are shown below:
+You can **only** provide one of `code` or `location`. Valid implementations are shown below:
 
 ```python
-# returns json containing all CRS codes and TIPLOCs across the UK.
+# Returns json containing all CRS codes and TIPLOCs across the UK
 rtt.lookup()
+# Or
+rtt.lookup(raw = True)
 
+# Returns a list of locations for "KGX"
+rtt.lookup(
+    code = "KGX",
+    raw = True
+)
 
 # Prints a list of locations for "KGX"
 rtt.lookup(
     code = "KGX"
+)
+
+# Returns a dictionary of CRS codes and/or TIPLOCs for "London Kings Cross"
+rtt.lookup(
+    location = "London Kings Cross",
+    raw = True
 )
 
 # Prints a list of CRS codes and/or TIPLOCs for "London Kings Cross"
@@ -551,7 +565,9 @@ rtt.lookup(
 
 ### Version
 
-To get the current version of realtime-trains-py, you can use `rtt._VERSION`. The output will be `xxxx.x.x [STABLE]` for stable versions or `xxxx.x.xbx [BETA]` for pre-releases on Test PyPi.
+To get the current version of `realtime-trains-py`, you can use `rtt._VERSION`. The output will be `xxxx.x.x [STABLE]` for stable versions or `xxxx.x.xbx [BETA] (B[numbers])` for pre-releases on Test PyPi.
+
+If you're unsure what version of `realtime-trains-py` you're running, run `print(rtt._VERSION)`. Copy the whole line if you're reporting a bug
 
 ## Footnotes
 

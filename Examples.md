@@ -1,6 +1,6 @@
 > [!TIP]
 >
-> For different example data, head over to the main branch on the repository and head to the `/examples` folder.
+> For more example data, head over to the main branch on the repository and head to the `/examples` folder.
 >
 > In the folder, you'll be able to find a whole range of example code you can run and modify.
 
@@ -9,7 +9,7 @@ A few examples are provided here:
 ## Simple Prettier
 
 ```py
-# Import the package
+# Import
 from realtime_trains_py import RealtimeTrainsPy
 
 # Configure the package
@@ -69,16 +69,16 @@ Below is the following output for the above command:
 ╰──────────────────┴────────────────────┴──────────────────────┴────────────┴──────────────────┴───────────────╯
 ```
 
-## Simple Normal
+## Advanced
 
 ```py
-# Import the package
+# Import
 from realtime_trains_py import RealtimeTrainsPy
 
-# Configure the package
+# Configure
 rtt = RealtimeTrainsPy(
     request_token="<YOUR_REQUEST_TOKEN>",
-    complexity="simple_normal"
+    complexity="advanced"
 )
 
 # Get the arrivals

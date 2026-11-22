@@ -14,7 +14,6 @@ When running **realtime-trains-py**, you might run into some errors. Here is a l
 | [Invalid TIPLOC Provided](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors#invalid-tiploc-provided) |
 | [Invalid UID Provided](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors#invalid-uid-provided)       |
 | [No Data Found](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors#no-data-found)                     |
-| [Too Many Arguments](https://github.com/anonymous44401/realtime-trains-py/wiki/Errors#too-many-arguments)           |
 
 ## API Response Error
 
@@ -118,33 +117,5 @@ No data found for the request made. Please check your parameters and try again.
 ```
 
 This error means that the API didn't provide any data for the parameters you used. Try checking your spelling and double check the data you provided.
-
-Make sure you read the [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) if you're unsure.
-
-## Too Many Arguments
-
-```
-realtime-trains-py error:
-Too too many arguments provided for this method.
- Method: 'lookup' only takes one argument. Remove one of:
-  - Code: '{code}'
-  - Location: '{location}'.
-
-```
-
-This error means that you provided too many arguments for the `lookup` method; you can't provide a location and a code together.
-
-The `lookup` method takes one or zero arguments. A few examples:
-
-```python
-# Creates a file called `locations_ungrouped_data.json` which contains all CRS codes and TIPLOCs across the UK.
-rtt.lookup()
-
-# Prints a list of CRS codes and/or TIPLOCs for "Stevenage"
-rtt.lookup(location = "Stevenage")
-
-# Prints a list of locations for "SVG"
-rtt.lookup(code = "SVG")
-```
 
 Make sure you read the [documentation](https://github.com/anonymous44401/realtime-trains-py/wiki/Documentation) if you're unsure.

@@ -8,18 +8,18 @@ You can skip the step below if you've [forked, cloned or downloaded this reposit
 
 Before you start, you need to make sure the package is installed on your machine. Make sure you're running the latest version for the most optimised experience. You'll also need a compatible version of python. realtime-trains-py is compatible with Python 3.10 and newer. Python 3.15 is recommended for the best experience.
 
-To install, run:
+To install, run the following code in your terminal.
 
 ```
 py -m pip install --upgrade realtime-trains-py
 ```
 
-You can run this in your terminal.
-
 Some external required packages will be automatically installed when you install `realtime-trains-py`. These are:
 
-- requests
-- tabulate
+- [requests](https://pypi.org/project/requests/)
+- [tabulate](https://pypi.org/project/tabulate/)
+
+`requests` is used to send API requests. `tabulate` is used to format tables for simple mode.
 
 ---
 
@@ -47,13 +47,13 @@ Installing this package using pip is the recommended option, as pip will have th
 > Keep in mind that all pull requests are public and can be viewed by anyone on the internet once submitted. To protect your privacy and maintain your personal security, double-check your code and configuration files before making any changes public.  
 > Not all submitted pull requests will be merged into the main branch. Any pull requests that contain sensitive or personal information will NOT be merged into the main branch.
 >
-> By following these guidelines, you help keep the project secure and maintain a professional standard for collaboration within the community. If you are unsure about the process or need assistance, feel free to check the [GitHub documentation on pull requests](https://docs.github.com/pull-requests) or reach out to the repository maintainers for guidance.
+> By following these guidelines, you help keep the project secure and maintain a professional standard for collaboration within the community. If you are unsure about the process or need assistance, feel free to check the [GitHub documentation on pull requests](https://docs.github.com/pull-requests) or reach out to the repository maintainers for guidance. You can also check out our contributing policy and join the discord server.
 
 ---
 
 To start, you need to initialise the package in your file. To do this, you'll need to create a new Python file called `[your_file].py`. In this file, you'll need to import `__init__` and assign `RealtimeTrainsPy()` to a variable of your choosing, like below. You should do this for any new python files you create.
 
-You'll also need to import `sys` and append the path to realtime-trains-py to ensure you're running code from the cloned repository as opposed to the code on pip.
+You may also need to import `sys` and append the path to realtime-trains-py to ensure you're running code from the cloned repository as opposed to the code on pip.
 
 Next you need to install the requirements. To do this, run:
 
