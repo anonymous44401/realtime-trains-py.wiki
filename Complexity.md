@@ -76,6 +76,8 @@ Using simple mode, data is formatted in a table to make it easier for you to rea
 
 ## Advanced Mode
 
+## `VERSION 2027.2.2 [BETA]`
+
 ### Summary
 
 - Ideal for users who want simple, but detailed information without overly complicated technical details

@@ -33,7 +33,7 @@ Here's what you can explore in this wiki:
 >
 > Do not attempt to use any of the new features in stable versions of `realtime-trains-py`!
 
-### Latest Wiki Updates `VERSION 2027.2.2 [BETA]` (#W040)
+### Latest Wiki Updates `VERSION 2027.2.2 [BETA]` (#W041)
 
 - Added draft release notes for Version 2027.2.2
 - Minor changes to wording across the wiki

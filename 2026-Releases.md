@@ -1,6 +1,6 @@
-# Release Notes 2026
-
 [Back to all releases](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes)
+
+# Release Notes 2026
 
 | Version                                                                                            | Description                                                                         | Date       |
 | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------- |

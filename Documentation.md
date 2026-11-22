@@ -509,9 +509,11 @@ Separating the asynchronous functionality into its own method also improves the 
 
 ## Lookup
 
+## CHANGED for `VERSION 2027.2.2 [BETA]`
+
 The `lookup` feature allows you to find the CRS codes and TIPLOCs of a given location as well as find the location(s) of a given CRS code or TIPLOC.
 
-The `lookup` method takes up to 2 arguments. These are:
+The `lookup` method takes up to 3 arguments. These are:
 
 - `code` (a string) - like "KNGX" or "KGX"
 - `location` (a string) - like "London Kings Cross"
@@ -536,13 +538,13 @@ rtt.lookup(
     code = "KGX"
 )
 
-# Returns a dictionary of CRS codes and/or TIPLOCs for "London Kings Cross"
+# Returns a dictionary of LocationData for "London Kings Cross"
 rtt.lookup(
     location = "London Kings Cross",
     raw = True
 )
 
-# Prints a list of CRS codes and/or TIPLOCs for "London Kings Cross"
+# Prints a list of LocationData for "London Kings Cross"
 rtt.lookup(
     location = "London Kings Cross"
 )
@@ -563,7 +565,7 @@ rtt.lookup(
 
 ## Additional Features
 
-### Version
+### Version `VERSION 2027.2.2 [BETA]`
 
 To get the current version of `realtime-trains-py`, you can use `rtt._VERSION`. The output will be `xxxx.x.x [STABLE]` for stable versions or `xxxx.x.xbx [BETA] (B[numbers])` for pre-releases on Test PyPi.
 

@@ -69,7 +69,7 @@ Below is the following output for the above command:
 ╰──────────────────┴────────────────────┴──────────────────────┴────────────┴──────────────────┴───────────────╯
 ```
 
-## Advanced
+## Advanced `VERSION 2027.2.2 [BETA]`
 
 ```py
 # Import
