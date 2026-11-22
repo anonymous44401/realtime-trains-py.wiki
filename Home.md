@@ -8,6 +8,12 @@ Welcome to the official wiki for **`realtime-trains-py`**, a Python API wrapper 
 
 This wiki is updated with the latest information and guides whenever a [new release](https://github.com/anonymous44401/realtime-trains-py/releases) of `realtime-trains-py` is published. It serves as the central hub for all documentation, ensuring you have access to accurate and up-to-date resources.
 
+> [!IMPORTANT]
+>
+> The wiki is currently undergoing a full review. Please bear with me while I update any incorrect information.
+>
+> `Progress: [#####---------------] 25%`
+
 ---
 
 ### What You'll Find Here
@@ -33,11 +39,11 @@ Here's what you can explore in this wiki:
 >
 > Do not attempt to use any of the new features in stable versions of `realtime-trains-py`!
 
-### Latest Wiki Updates `VERSION 2027.2.2 [BETA]` (#W041)
+### Latest Wiki Updates `VERSION 2027.2.2 [BETA]` (#W042)
 
 - Added draft release notes for Version 2027.2.2
 - Minor changes to wording across the wiki
-- Moved release notes into 2 pages for 2025 and 2026 releases
+- Moved release notes into 3 pages for 2025, 2026 and beta releases
 - Updated documentation to reflect changes in this update
   - Complexity changes
   - Error changes
