@@ -15,6 +15,10 @@
 
 ---
 
+> [!CAUTION]
+>
+> Releases on this page are for the previous generation RealtimeTrains API, which is no longer in use. The code from releases will not work.
+
 # Version 2025.3.3
 
 ## Release Notes

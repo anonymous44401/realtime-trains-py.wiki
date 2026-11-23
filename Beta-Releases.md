@@ -35,6 +35,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 ### Code Changes:
 
 - **New features**
+  - Added automated tests
   - Added returned data when using lookup
   - Complex mode now returns file names instead of printing them
   - Updated complexities
@@ -91,6 +92,11 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-py
 ## What's Changed
 
 **Full Changelog**: https://github.com/anonymous44401/realtime-trains-py/compare/v2027.2.1...v2027.2.2
+
+## New Contributors
+
+- @Bobtheaviator made their first contribution in https://github.com/anonymous44401/realtime-trains-py/pull/29
+- @Bobtheaviator made a contribution in https://github.com/anonymous44401/realtime-trains-py/pull/30
 
 ## Other associated releases
 
